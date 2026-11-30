@@ -791,7 +791,7 @@ class GrobidProcessor:
             # the single-citation fallback talks to the REST API directly
             with open(config_path, encoding='utf-8') as f:
                 self.server = (json.load(f).get('grobid_server')
-                               or 'http://localhost:8070').rstrip('/')
+                               or 'http://localhost:8080').rstrip('/')
 
             logging.debug(f"Grobid client initialized for thread {threading.get_ident()}")
             

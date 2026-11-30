@@ -1046,9 +1046,9 @@ Possible causes:
   ✗ Network/firewall issues
 
 Solutions:
-  ✓ Start GROBID server: docker run -d -p 8070:8070 grobid/grobid
+  ✓ Start GROBID server: docker run -d -p 8080:8070 grobid/grobid:0.9.1-full
   ✓ Check grobid_config.json URL
-  ✓ Test connection: curl http://localhost:8070/api/isalive
+  ✓ Test connection: curl http://localhost:8080/api/isalive
 ```
 
 #### Issue 4: Encoding Errors

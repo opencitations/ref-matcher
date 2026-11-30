@@ -219,7 +219,11 @@ class MatcherConfig:
     title_85_score: int = 12
     title_80_score: int = 11
     title_75_score: int = 10
-    year_exact_score: int = 1      
+    # partial_ratio finds the shorter title inside the longer one: a very short Meta
+    # title ("Re", "Preface") scores against any long reference title that contains it.
+    # False drops it from the title similarity (max of ratio, token_sort, token_set).
+    title_partial_ratio: bool = True
+    year_exact_score: int = 1
     year_adjacent_score: int = 0 # Kept for statistical purposes
     volume_match_score: int = 3 
     page_match_score: int = 8 
@@ -2019,7 +2023,7 @@ class OpenCitationsMatcherThreadSafe:
                     else:
                         title_score = max(
                             fuzz.ratio(record_title, result_title),
-                            fuzz.partial_ratio(record_title, result_title),
+                            fuzz.partial_ratio(record_title, result_title) if cfg.title_partial_ratio else 0,
                             fuzz.token_sort_ratio(record_title, result_title),
                             fuzz.token_set_ratio(record_title, result_title),
                         )
@@ -4729,6 +4733,10 @@ async def main():
     parser.add_argument('--grobid-page', action='store_true', default=_env_bool('GROBID_PAGE', False),
                        help="GROBID's starting page fills an empty Crossref page (changes results: "
                             "a few more matches on a dump sample).")
+    parser.add_argument('--no-title-partial-ratio', action='store_true',
+                       default=_env_bool('NO_TITLE_PARTIAL_RATIO', False),
+                       help='Title similarity without partial_ratio (changes results: on the paper\'s '
+                            'held-out it removes matches to very short Meta titles such as "Preface").')
     parser.add_argument('--validate-output', action='store_true',
                        default=_env_bool('VALIDATE_OUTPUT', False),
                        help='After each file, check that its output CSV/stats are not '
@@ -4846,6 +4854,7 @@ async def main():
         config.skip_initial_surnames = args.skip_initial_surnames
         config.surname_block_min = args.surname_block_min
         config.grobid_page = args.grobid_page
+        config.title_partial_ratio = not args.no_title_partial_ratio
         for v, first in ((args.author_view, 'name'), (args.author_title_view, 'name'),
                          (args.author_page_view, 'name'), (args.volume_view, 'vol'),
                          (args.volume_page_view, 'vol')):

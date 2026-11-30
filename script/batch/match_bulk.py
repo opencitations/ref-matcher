@@ -398,7 +398,7 @@ def grobid_block(G, texts):
     bibl = None
     if lines:
         data = urllib.parse.urlencode({'citations': lines}, doseq=True).encode('utf-8')
-        for _ in range(3):
+        for attempt in range(6):
             try:
                 req = urllib.request.Request(f'{G.server}/api/processCitationList', data=data,
                                              headers={'Accept': 'application/xml'})
@@ -409,7 +409,7 @@ def grobid_block(G, texts):
             except urllib.error.HTTPError as e:
                 if e.code != 503:                            # 503: GROBID busy, retry
                     break
-                time.sleep(G.client.config.get('sleep_time', 5))
+                time.sleep(min(60, 5 * 2 ** attempt))         # 5, 10, 20, 40, 60, 60 s
             except Exception:
                 break
     if bibl is None or len(bibl) != len(lines):
@@ -431,14 +431,34 @@ def grobid_block(G, texts):
     return out
 
 
-def grobid(G, texts, threads, block=0):
+GROBID_MIN_FIELDS = 0.97      # GROBID normally returns fields for ~99% of citation strings
+
+
+def grobid(G, texts, threads, block=0, rounds=5):
     """GROBID's results for `texts`, in the same order: one call a text (like the tool) or, with
-    block > 0, one request per block of `block` texts."""
+    block > 0, one request per block of `block` texts. A busy GROBID answers with errors that the
+    tool turns into results without fields: if more than 3% of the texts come back without fields,
+    those are sent again, one by one, after a pause (up to `rounds` times), instead of going on with
+    empty answers. With a healthy GROBID nothing changes."""
     with ThreadPoolExecutor(threads) as ex:
         if not block:
-            return list(ex.map(G.process_unstructured_reference, texts))
-        parts = [texts[s:s + block] for s in range(0, len(texts), block)]
-        return [r for p in ex.map(lambda p: grobid_block(G, p), parts) for r in p]
+            out = list(ex.map(G.process_unstructured_reference, texts))
+        else:
+            parts = [texts[s:s + block] for s in range(0, len(texts), block)]
+            out = [r for p in ex.map(lambda p: grobid_block(G, p), parts) for r in p]
+        n = sum(1 for t in texts if t and t.strip())
+        for r in range(rounds):
+            missing = [i for i, t in enumerate(texts) if t and t.strip() and not G._has_fields(out[i])]
+            if not n or len(missing) <= (1 - GROBID_MIN_FIELDS) * n:
+                break
+            pause = 30 * (r + 1)
+            print(f'  GROBID: {len(missing)} of {n} texts without fields ({100 * len(missing) / n:.1f}%), '
+                  f'GROBID probably busy: retrying them in {pause} s (round {r + 1}/{rounds})', flush=True)
+            time.sleep(pause)
+            for i, x in zip(missing, ex.map(G.process_unstructured_reference, [texts[i] for i in missing])):
+                if G._has_fields(x):
+                    out[i] = x
+    return out
 
 
 def accepted(b):
@@ -465,7 +485,11 @@ def process(con, a, G, part, t0):
                     r.doi = ''     # a DOI removed on purpose (discordant) must not come back from the text
                 merged[i] = T.normalize_reference_safe(r)   # like the tool: GROBID's fields (DOI included)
                                                             # are normalized at matching time
-        print(f'GROBID: {len(todo)} refs, {len(merged)} with fields, {time.time() - t:.0f} s', flush=True)
+        with_fields = sum(1 for g in gr.values() if G._has_fields(g))   # merged also holds empty answers
+        print(f'GROBID: {len(todo)} refs, {with_fields} with fields, {time.time() - t:.0f} s', flush=True)
+        if todo and with_fields < GROBID_MIN_FIELDS * len(todo):
+            print(f'  WARNING: GROBID returned fields for only {100 * with_fields / len(todo):.1f}% of the texts: '
+                  f'pass 2 is incomplete', flush=True)
         print('pass 2 (GROBID):', flush=True)
         b2 = match(con, merged, a.processes, a.chunk, a.temp)
     print(f'  end of batch: {time.time() - t0:.0f} s from the start', flush=True)
@@ -584,6 +608,8 @@ def main():
                     help='no stop at the first candidate reaching 26: the one with the most points over all the '
                          'queries wins (like the threshold-1000 runs behind the paper\'s held-out table). '
                          'Without it the choice is the tool\'s')
+    ap.add_argument('--no-title-partial-ratio', action='store_true',
+                    help='title similarity without partial_ratio (changes results; see the tool\'s option)')
     ap.add_argument('--batch-size', type=int, default=20000,
                     help='JSON input only: references per batch (candidates and queries)')
     ap.add_argument('--chunk', type=int, default=2000, help='references per chunk of the scores (handed to the processes)')
@@ -593,6 +619,7 @@ def main():
         MIN_ACCEPT = a.min_candidate_score
     global BEST
     BEST = a.best_candidate
+    cfg.title_partial_ratio = not a.no_title_partial_ratio      # M scores with this cfg
     t0 = time.time()
     con = duckdb.connect()
     con.execute(f"SET memory_limit='{a.memory}'")

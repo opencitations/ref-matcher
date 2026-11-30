@@ -1,0 +1,25 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2010,57,403,Andradottir,Fully sequential procedures for comparing constrained systems via simulation,,,,,,0,,,No,,No,Yes,0
+b2,2007,161,1663,Beume,SMS-EMOA: multiobjective selection based on dominated hypervolume,,,,,22,22,,21,No,,No,Yes,0
+b5,2005,,708,Branke,New developments in ranking and selection: an empirical comparison of the three main approaches,,,,,,0,,,No,,No,Yes,0
+b6,2007,,42,Branke,Efficient sampling in interactive multi-criteria selection,,,,,,0,,,No,,No,Yes,0
+b7,2015,,3589,Branke,A new myopic sequential sampling algorithm for multi-objective problems,,,,,22,22,,21,No,,No,Yes,0
+b8,2016,,859,Branke,Multiobjective ranking and selection based on hypervolume,,,,,17,17,,17,No,,No,Yes,0
+b10,2014,,21,Chau,Simulation optimization: a tutorial overview and recent developments in gradient-based methods,,,,,22,22,,21,No,,No,Yes,0
+b12,2010,,,Chen,,Stochastic simulation optimization: an optimal computing budget allocation,,,,,0,,,No,,No,Yes,0
+b16,2005,82,,Degroot,,Optimal statistical decisions,,,,,0,,,No,,No,Yes,0
+b18,2015,,3610,Feldman,Multi-objective simulation optimization on finite sets: optimal allocation via scalarization,,,,,22,22,,21,No,,No,Yes,0
+b21,2011,,4319,Frazier,Guessing preferences: A new approach to multi-attribute ranking and selection,,,,,22,22,,21,No,,No,Yes,0
+b23,2008,,27,Fu,Some topics for simulation optimization,,,,,22,22,,21,No,,No,Yes,0
+b24,2011,,,Gittins,,Multi-armed bandit allocation indices,,,,,0,,,No,,No,Yes,0
+b26,2015,,3749,Hunter,Optimal sampling laws for bi-objective simulation optimization on finite sets,,,,,22,22,,21,No,,No,Yes,0
+b29,1993,,,Keeney,,Decisions with multiple objectives: preferences and value trade-offs,,,,,0,,,No,,No,Yes,0
+b31,2007,,513,Lee,Finding the Pareto set for multi-objective simulation models by minimization of expected opportunity cost,,,,,22,22,,21,No,,No,Yes,0
+b34,2015,,3758,Lee,Computational improvements in bootstrap ranking & selection procedures via multiple comparison with the best,,,,,22,22,,21,No,,No,Yes,0
+b36,2006,,222,Morrice,Ranking and selection with multiple targets,,,,,22,22,,21,No,,No,Yes,0
+b37,1998,,719,Morrice,An approach to ranking and selection for multiple performance measures,,,,,17,17,,17,No,,No,Yes,0
+b38,2011,,4217,Park,Handling stochastic constraints in discrete optimization via simulation,,,,,22,22,,21,No,,No,Yes,0
+b40,2012,,1,Pujowidianto,Closed-form sampling laws for stochastically constrained simulation optimization on large finite sets,,,,,22,22,,21,No,,No,Yes,0
+b44,2017,,1998,Wan,Sequential probability ratio testing for multiple-objective ranking and selection,,,,,15,15,,,No,,No,Yes,0
+b46,2013,,1565,Zhang,S-race: a multi-objective racing algorithm,,,,,,0,,,No,,No,Yes,0
+b47,2015,,1383,Zhang,Sprint multi-objective model racing,,,,,22,22,,21,No,,No,Yes,0

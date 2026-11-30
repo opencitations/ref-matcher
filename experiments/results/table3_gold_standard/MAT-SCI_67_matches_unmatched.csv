@@ -1,0 +1,21 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,1989,,114,Alder,,Ghafosim: A Projection System for Natural Forest Growth and Yield in Ghana,,,,,0,,,No,,No,Yes,0
+b5,2011,,,Blaser,,Status of tropical forest management,,,,,0,,,No,,No,Yes,0
+b10,2011,,,,,Food and Agriculture Organization of the United Nations,,,,,0,,,No,,No,Yes,0
+b14,2014,,,Harilal,Adaptation of open source 2D DIC software Ncorr for solid mechanics applications,,,,,,0,,,No,,No,Yes,0
+b15,2018,,,Henning,,Package “fpc”,,,,,0,,,No,,No,Yes,0
+b16,2016,,,Itto,,Biennial Review and Assessment of the World Timber Situation,,,,,0,,,No,,No,Yes,0
+b18,2018,,832,Klaassen,Houtvademecum,,,,,,0,,,No,,No,Yes,0
+b19,2018,,,Legendre,,Package “lmodel2”,,,,,0,,,No,,No,Yes,0
+b21,2015,,,Li,Non-destructive monitoring of structure and moisture dynamics of plywood exposed outdoors to improve service life prediction and fit-for-purpose design,,,,,,0,,,No,,No,Yes,0
+b22,2003,,,Lindegaard,Natural durability of European wood species for exterior use above ground,,,,,,0,,,No,,No,Yes,0
+b23,2018,,,Maechler,,Package “cluster” for RStudio. Repository Cran,,,,,0,,,No,,No,Yes,0
+b27,2012,57,17,Moore,"rofessional papers growing fit-for-purpose structural timber, what is the target and how do we get there?",,,,,,0,,,No,,No,Yes,0
+b28,2018,,,Mouselimis,,Package “ClusterR” for RStudio. Repository Cran,,,,,0,,,No,,No,Yes,0
+b41,2010,22,389,Shukla,Dimensional stability of nine tropical hardwoods from Cameroon,,,,,16,16,,,No,,No,Yes,0
+b42,1988,,,Skaar,,Wood-Water Relations,,,,,0,,,No,,No,Yes,0
+b43,1964,,,Stamm,,Wood and Cellulose Science,,,,,0,,,No,,No,Yes,0
+b44,2004,,,Suchsland,,The Swelling and Shrinking of Wood: A Practical Technology Primer,,,,,0,,,No,,No,Yes,0
+b46,2011,,,Van Acker,Limited variability in biological durability of thermally modified timber using vacuum based technology,,,,,,0,,,No,,No,Yes,0
+b47,1989,10,219,Wheeler,IAWA list of microscopic features for hardwood identification,,,,,21,21,,21,No,,No,Yes,0
+b48,2009,,,Wickham,,ggplot2: Elegant Graphics for Data Analysis.,,,,,0,,,No,,No,Yes,0

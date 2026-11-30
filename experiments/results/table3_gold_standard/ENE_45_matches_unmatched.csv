@@ -1,0 +1,29 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2015,,,,,"Bundesamt für Energie BFE, Faktenblatt Nr. 5: energiestrategie 2050",,,,,0,,,No,,No,Yes,0
+b1,2016,,,,,Schweizerische Statistik der erneuerbaren Energien 2016,,,,,0,,,No,,No,Yes,0
+b3,1995,,,Kesselring,,World energy scenarios: a two-kilowatt society-plausible future or illusion,,,,,0,,,No,,No,Yes,0
+b4,2015,,,,,Schweizerische Gesamtenergiestatistik 2016,,,,,0,,,No,,No,Yes,0
+b8,2010,,1999,Froehlich,The design of eco-feedback technology,,,,,22,22,,21,No,,No,Yes,0
+b9,2016,,89,Bucher,Exploiting fitness apps for sustainable mobility - challenges deploying the goeco! app,,,,,22,22,,21,No,,No,Yes,0
+b10,2013,,227,Jylhä,Matkahupi: a persuasive mobile application for sustainable mobility,,,,,,0,,,No,,No,Yes,0
+b11,2015,,,,,Technology-centered electric mobility assessment (THELMA),,,,,0,,,No,,No,Yes,0
+b12,2016,,,,,Velosuisse - uebersicht fahrradmarkt 2016,,,,,0,,,No,,No,Yes,0
+b13,2016,,,Haumann,,Optimizing the operation range of e-bikes in routing systems,,,,,0,,,No,,No,Yes,0
+b14,2014,,,Buffat,,Verbreitung und Auswirkungen von E-Bikes in der Schweiz,,,,,0,,,No,,No,Yes,0
+b15,2017,,,Haumann,Energy-based routing and cruising range estimation for electric bicycles,,,,,,0,,,No,,No,Yes,0
+b18,2014,124,94,Gennaro,Gis-driven analysis of e-mobility in urban areas: an evaluation of the impact on the electric energy grid,,,,,12,12,,,No,,No,Yes,0
+b19,2009,,1,Li,On the suitability of plug-in hybrid electric vehicle (phev) charging infrastructures based on wind and solar energy,,,,,22,22,,21,No,,No,Yes,0
+b24,2017,,,Litman,,Autonomous vehicle implementation predictions,,,,,0,,,No,,No,Yes,0
+b26,2015,,,Zoepf,,"Plug-in vehicles and carsharing: user preferences, energy consumption and potential for growth",,,,,0,,,No,,No,Yes,0
+b27,2003,,3,Cetin,A large-scale agent-based traffic microsimulation based on queue model,,,,,16,16,,,No,,No,Yes,0
+b29,2002,,183,Krajzewicz,Sumo (simulation of urban mobility)-an open-source traffic simulation,,,,,,0,,,No,,No,Yes,0
+b37,2018,,,Frömelt,,Data mining meets life cycle assessment: towards understanding and quantifying environmental impacts of individual households,,,,,0,,,No,,No,Yes,0
+b38,2010,,,Tuchschmid,,"mobitool–grundlagenbericht: hintergrund, methodik & emissionsfaktoren",,,,,0,,,No,,No,Yes,0
+b39,2017,37,,Buffat,Using locally produced photovoltaic energy to charge electric vehicles,,,,,22,22,,21,No,,No,Yes,0
+b42,2009,,1043,Froehlich,Ubigreen: investigating a mobile tool for tracking and supporting green transportation habits,,,,,,0,,,No,,No,Yes,0
+b46,2017,,,,,Verkehrsverhalten der Bevölkerung–Ergebnisse des Mikrozensus Mobilität und Verkehr 2015,,,,,0,,,No,,No,Yes,0
+b47,2013,,,,,"Bundesamt für Raumentwiklung ARE, Reisezeiten und ÖV-Güteklassen",,,,,0,,,No,,No,Yes,0
+b52,2017,,,,,Cycling in Switzerland: what rules do i need to be aware of?,,,,,0,,,No,,No,Yes,0
+b54,2013,,,,,G7.5.1.1 Verkehrsmittelwahl nach ÖV-Güteklasse des Wohnorts,,,,,0,,,No,,No,Yes,0
+b55,2018,,,,,Erwerbstätige Pendler/innen (Arbeitspendler/innen) nach Länge und Zeitbedarf für den Arbeitsweg,,,,,0,,,No,,No,Yes,0
+b62,2017,,31,Pritchard,Targeted sensing technology for bicycle research - early results from a longitudinal study in oslo,,,,,16,16,,,No,,No,Yes,0

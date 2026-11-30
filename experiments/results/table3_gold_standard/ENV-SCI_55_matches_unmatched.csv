@@ -1,0 +1,15 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b5,2011,22,315,Bignal,Supplementary feeding of subadult choughs,,,,,,0,,,No,,No,Yes,0
+b12,1958,61,763,Crow,Some possibilities for measuring selection intensities in man,,,,,22,22,,21,No,,No,Yes,0
+b13,1970,,,Crow,,An introduction to population genetics theory,,,,,0,,,No,,No,Yes,0
+b14,1876,,,Darwin,,The effects of cross and self fertilization in the vegetable kingdom,,,,,0,,,No,,No,Yes,0
+b16,2012,,,Ewen,,Reintroduction biology,,,,,0,,,No,,No,Yes,0
+b17,2006,9,51,Fagan,Quantifying the extinction vortex,,,,,21,21,,21,No,,No,Yes,0
+b26,2017,,,Lacy,,Vortex 10 user’s manual.,,,,,0,,,No,,No,Yes,0
+b27,2017,,,Lacy,,Vortex: A stochastic simulation of the extinction process,,,,,0,,,No,,No,Yes,0
+b33,1989,15,114,Monaghan,The distribution and status of the chough in Scotland in 1986,,,,,7,7,,7,No,,No,Yes,0
+b40,2017,,,,,R: A language and environment for statistical computing,,,,,0,,,No,,No,Yes,0
+b41,2018,11,1,Ralls,Call for a paradigm shift in the genetic management of fragmented populations,,,,,21,21,,21,No,,No,Yes,0
+b49,2015,47,355,Russell,Importance of lethal control of invasive predators for island conservation,,,,,21,21,,21,No,,No,Yes,0
+b56,2019,,,Trask,,Conservation strategy for redbilled choughs in Scotland: Assessment of the impact of supplementary feeding and evalutation of future management strategies,,,,,0,,,No,,No,Yes,0
+b57,2019,,,Trask,,Data from: Evaluating the efficacy of independent versus simultaneous management strategies to address ecological and genetic threats to population viability,,,,,0,,,No,,No,Yes,0

@@ -1,0 +1,13 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b13,2011,,,Bouvier,Absolute chronology of the first solids in the solar system,,,,,,0,,,No,,No,Yes,0
+b18,2017,,,Brennecka,Towards understanding the source of nucleosynthetic anomalies in refractory inclusions,,,,,,0,,,No,,No,Yes,0
+b21,2012,,,Burkhardt,,Molybdenum isotopes and solar nebula evolution,,,,,0,,,No,,No,Yes,0
+b25,2014,,,Chen,Endemic 64Ni effects in Allende Ca-Al-Rich inclusions,,,,,,0,,,No,,No,Yes,0
+b47,2008,,,Hezel,"Fe-isotopic composition of chondrules, CAI, matrix and bulk meteorite in Mokoia and Grosnaja CV-chondrites",,,,,,0,,,No,,No,Yes,0
+b60,2014,,,Mane,Zr isotope systematics of Allende CAIs,,,,,,0,,,No,,No,Yes,0
+b61,2016,,,Mane,Zirconium and Chromium isotope systematics of non-Allende CAIs,,,,,,0,,,No,,No,Yes,0
+b62,2015,,,Mercer,Chromium and titanium isotope systematics of Allende CAIs,,,,,,0,,,No,,No,Yes,0
+b68,1980,240,73,Niederer,Endemic isotopic anomalies in titanium,,,,,22,22,,21,No,,No,Yes,0
+b89,2016,,,Schiller,High temperature geochemistry and cosmochemistry,,,,,,0,,,No,,No,Yes,0
+b100,2018,,,Torrano,"Combined investigation of chromium, titanium, and magnesium isotope compositions of refractory inclusions from a variety of carbonaceous chondrites",,,,,,0,,,No,,No,Yes,0
+b102,1989,347,L43,Völkening,Iron isotope anomalies,,,,,,0,,,No,,No,Yes,0

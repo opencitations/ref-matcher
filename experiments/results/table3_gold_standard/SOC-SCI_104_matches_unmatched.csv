@@ -1,0 +1,37 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b6,,,,,,Using Logistic Regression to Examine Multiple Factors Related to E-book Use,,,,,0,,,No,,No,Yes,0
+b11,,,,,,What Cost and Usage Data Reveals About E-Book Acquisitions: Ramifications for Collection Development,,,,,0,,,No,,No,Yes,0
+b13,2016,,98,Mays,Toward Data-Informed Collection Decisions: 4+ Years of PDA Insights at Winthrop,,,,,16,16,,,No,,No,Yes,0
+b14,,,,,,Toward Data-Informed Collection Decisions,,,,,0,,,No,,No,Yes,0
+b16,,,,,,Business E-books,,,,,0,,,No,,No,Yes,0
+b18,,,,,,Using Logistic Regression to Examine Multiple Factors Related to E-book Use,,,,,0,,,No,,No,Yes,0
+b19,,,,,,Using Logistic Regression to Examine Multiple Factors Related to E-book Use,,,,,0,,,No,,No,Yes,0
+b20,,,,,,Business E-books,,,,,0,,,No,,No,Yes,0
+b22,,,,,,E-Preferred Approval Books at the University of Manitoba,,,,,0,,,No,,No,Yes,0
+b23,,,,,,Ebooks Versus Print Books,,,,,0,,,No,,No,Yes,0
+b24,,,,,,What Cost and Usage Data Reveals about E-Book Acquisitions,,,,,0,,,No,,No,Yes,0
+b25,,,,,,Business E-books,,,,,0,,,No,,No,Yes,0
+b26,,,,,,Ebooks Versus Print Books,,,,,0,,,No,,No,Yes,0
+b27,,,,,,Are Print Books Dead?,,,,,0,,,No,,No,Yes,0
+b29,,,,,,Using Logistic Regression to Examine Multiple Factors Related to E-book Use,,,,,0,,,No,,No,Yes,0
+b30,,,,,,Using Logistic Regression to Examine Multiple Factors Related to E-book Use,,,,,0,,,No,,No,Yes,0
+b31,,,,,,Business E-books,,,,,0,,,No,,No,Yes,0
+b32,,,,,,Toward Data-Informed Collection Decisions,,,,,0,,,No,,No,Yes,0
+b33,,,,,,Business E-books,,,,,0,,,No,,No,Yes,0
+b35,2004,48,256,Littman,A Circulation Analysis of Print Books and e-Books in an Academic Research Library,,,,,,0,,,No,,No,Yes,0
+b38,2013,,,Levine-Clark,,E or P? A Comparative Analysis of Electronic and Print Book Usage,,,,,0,,,No,,No,Yes,0
+b40,,,,,,A Two-Step Model for Assessing Relative Interest in E-Books Compared to Print,,,,,0,,,No,,No,Yes,0
+b43,2014,27,82,Woodward,Who are the winners? E-book consortial purchasing,,,,,15,15,,,No,,No,Yes,0
+b44,2016,8,84,Garskof,Towards the Collective Collection: Lessons Learned from PALCI's DDA Pilot Projects and Next Steps,,,,,,0,,,No,,No,Yes,0
+b47,,,,,,"Collections of ebooks available to BGSU but not examined for this study include titles purchased locally via DDA and EBA (evidence-based acquisition) programs that did not begin until summer 2016 and the Safari Books Online package, which does not provide title-level usage statistics",,,,,0,,,No,,No,Yes,0
+b48,,,,,,"OH7's 47 percent rate of use for 2017 titles seems to reflect, in the context of the data overall, abnormal use and not indicative of trends, though this chart does accurately reflect the usage statistics received for that institution",,,,,0,,,No,,No,Yes,0
+b51,2015,1307,,Fry,Conventional Wisdom or Faulty Logic? The Recent Literature on Monograph Use and E-book Acquisition,,,,,,0,,,No,,No,Yes,0
+b52,,,,,,,"Lamothe also drew this conclusion for Laurentian University: “Very large packages that are purchased from [a] publisher that has removed as many access restrictions as possible seem to exhibit a high level of us- age.” See Lamothe, “Comparing Usage between Selective and Bundled E-Monograph Purchases,” 120.",,,,0,,,No,,No,Yes,0
+b53,,,104,,,What Cost and Usage Data Reveals about E-Book Acquisitions,,,,,0,,,No,,No,Yes,0
+b54,,,89,,,Towards the Collective Collection,,,,,0,,,No,,No,Yes,0
+b55,,,139,,,Measuring the Impact,,,,,0,,,No,,No,Yes,0
+b57,,,37,,,Ebooks Versus Print Books,,,,,0,,,No,,No,Yes,0
+b58,,,137,,,Measuring the Impact,,,,,0,,,No,,No,Yes,0
+b59,,,109,,,What Cost and Usage Data Reveals about E-Book Acquisitions,,,,,0,,,No,,No,Yes,0
+b60,,,,,,"This is mentioned in Horner, “E-Preferred Approval Books at the University of Manitoba,” 100 and Karen S. Fischer et al., “Give 'Em what they Want: A One-Year Study of Unmediated Patron-Driven Acquisition of e- Books,” College & Research Libraries 73, no. 5 (2012): 476. See also Timothy P. Bailey, Amanda L. Scott, and Rickey D. Best, “Cost Differentials between E-Books and Print in Academic Libraries,” College & Research Libraries 76, no. 1 (2015): 13.",,,,,0,,,No,,No,Yes,0
+b61,,,90,,,"Towards the Collective Collection,",,,,,0,,,No,,No,Yes,0

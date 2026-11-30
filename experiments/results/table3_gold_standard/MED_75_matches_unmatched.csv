@@ -1,0 +1,5 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b4,2013,12,435,,,Expert consensus on clinical diagnosis and treatment of obstructive sleep apnea-related hypertension,,,,,0,,,No,,No,Yes,0
+b11,2010,5,573,,China hypertension prevention and treatment guidelines,,,,,,0,,,No,,No,Yes,0
+b15,2002,25,648,Garbarino,Sleepiness and Sleep Disorders in Shift Workers: A Study on a Group of Italian Police Officers,,,,,12,12,,7,No,,No,Yes,0
+b21,2007,3,737,Collop,Clinical Guidelines for the Use of Unattended Portable Monitors in the Diagnosis of Obstructive Sleep Apnea in Adult Patients,,,,,12,12,,,No,,No,Yes,0

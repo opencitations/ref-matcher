@@ -2427,7 +2427,7 @@ class ReferenceProcessor:
                                                ('title', grobid_ref.article_title),
                                                ('volume', grobid_ref.volume),
                                                ('page', grobid_ref.first_page),
-                                               ('doi', grobid_ref.doi)) if v) or "nessuno"
+                                               ('doi', grobid_ref.doi)) if v) or "none"
 
                             # Validate year before merging
                             if grobid_ref.year:

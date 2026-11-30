@@ -1,0 +1,58 @@
+TABLE 7 - held-out: 1869 references with a DOI inferred by Crossref, DOI hidden
+threshold  accepted  correct  wrong   recall  precision
+       26      1498     1481     17    79.2%      98.9%
+       24      1550     1529     21    81.8%      98.6%
+       22      1570     1546     24    82.7%      98.5%
+       20      1746     1716     30    91.8%      98.3%
+       18      1747     1716     31    91.8%      98.2%
+       16      1793     1728     65    92.5%      96.4%
+
+TABLE 7 - the same references with the tool as it runs (early stop at the first candidate)
+threshold  accepted  correct  wrong   recall  precision
+       26      1498     1471     27    78.7%      98.2%
+       24      1550     1514     36    81.0%      97.7%
+
+TABLE 7 - held-out: 1594 references with a DOI deposited by the publisher (control), DOI hidden
+threshold  accepted  correct  wrong   recall  precision
+       26       560      556      4    34.9%      99.3%
+       24       584      577      7    36.2%      98.8%
+       22       588      578     10    36.3%      98.3%
+       20       590      567     23    35.6%      96.1%
+       18       591      567     24    35.6%      95.9%
+       16       594      541     53    33.9%      91.1%
+
+TABLE 8 - 914 references without a DOI, bootstrap over 88 publications (10,000 resamples); projection on 779,472,572 references
+threshold           rate (95% CI)       projection (95% CI)  precision  correct links
+       26    12.5% [4.9-25.0]          97M [38-195]      98.9%           96M
+       24    17.9% [8.8-30.8]         140M [69-240]      98.6%          138M
+       22    21.9% [12.0-34.8]         171M [94-272]      98.5%          168M
+       20    22.6% [12.8-35.2]         177M [100-274]      98.3%          173M
+       18    23.0% [13.1-35.6]         179M [102-278]      98.2%          176M
+       16    26.4% [15.9-39.2]         206M [124-306]      96.4%          198M
+
+TABLE 6 - identification rate on references without a DOI, by type of cited work
+type                                        n   share    t=26    t=24
+Book or book chapter                      297   32.5%    3.7%    7.7%
+Journal article                           260   28.4%   34.6%   40.8%
+Not classifiable                          115   12.6%    0.0%    4.3%
+Report, thesis or regulatory document      89    9.7%   10.1%   12.4%
+Conference proceedings                     84    9.2%    3.6%   21.4%
+Web page                                   69    7.5%    1.4%    1.4%
+
+TABLE 5 - typology of the 1844 references not matched at threshold 26 (with DOI 1044, without DOI 800)
+no query can be formulated                1014 (97.1%)   316 (39.5%)
+queries run, no candidate                    9 ( 0.9%)   226 (28.2%)
+below threshold, exactly 22 points           0 ( 0.0%)    50 ( 6.2%)
+below threshold, other scores               20 ( 1.9%)   205 (25.6%)
+cited work absent from Meta                  1 ( 0.1%)     0 ( 0.0%)
+not bibliographic (URL)                      0 ( 0.0%)     3 ( 0.4%)
+
+BREAKDOWN - 255 references without a DOI with a candidate below threshold 26
+  title 13-14                                85 (33%)
+  title 10-12                                 6 (2%)
+  title 0                                   164 (64%)
+  author +7                                 152 (60%)
+  author in the reference but 0 points       14 (5%)
+  page +8                                   136 (53%)
+  volume +3                                 111 (44%)
+  year difference (reference vs candidate): {0: 190, '3+': 26, 1: 32, 2: 6, 'n/a': 1}

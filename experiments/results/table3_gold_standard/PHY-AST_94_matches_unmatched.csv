@@ -1,0 +1,8 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b5,2016,87,32,Manuel,Laser speckle based digital optical methods in structural mechanics: A review,,,,,16,16,,,No,,No,Yes,0
+b22,2003,133,129,Accadia,Speranza. Sensitivity of Precipitation Forecast Skill Scores to Bilinear Interpolation and a Simple Nearest-Neighbor Average Method on High-Resolution Verification Grids,,,,,,0,,,No,,No,Yes,0
+b31,1986,,1251,Bernsen,Dynamic thresholding of grey-level images,,,,,,0,,,No,,No,Yes,0
+b33,2003,,38,Zhang,Entropy-based objective evaluation method for image segmentation,,,,,22,22,,21,No,,No,Yes,0
+b35,2010,8,24,Deng,Infrared small target detection based on modified local entropy and EMD,,,,,19,19,,17,No,,No,Yes,0
+b39,,,,Zong,Automatic ultrasound image segmentation based on local entropy and active contour model,,,,,,0,,,No,,No,Yes,0
+b44,,,,,,,,,,,0,,,No,,No,Yes,0

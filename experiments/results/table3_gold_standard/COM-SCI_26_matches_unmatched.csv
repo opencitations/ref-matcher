@@ -1,0 +1,11 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,,,,Bradbury,,,,,,,0,,,No,,No,Yes,0
+b1,2017,,,de Clercq,A survey of hardware-based control flow integrity (CFI),,,,,,0,,,No,,No,Yes,0
+b3,2014,,147,Kuznetsov,Code-pointer integrity,,,,,,0,,,No,,No,Yes,0
+b4,2018,,,Liljestrand,PAC it up: Towards pointer integrity using ARM pointer authentication,,,,,,0,,,No,,No,Yes,0
+b5,2014,,175,Nagarakatte,WatchdogLite: Hardware-accelerated compiler-based pointer checking,,,,,15,15,,,No,,No,Yes,0
+b7,2017,,,Oleksenko,Intel MPX explained: An empirical study of Intel MPX and software-based bounds checking approaches,,,,,,0,,,No,,No,Yes,0
+b8,2016,,1,Song,HDFI: Hardware-assisted data-flow isolation,,,,,22,22,,21,No,,No,Yes,0
+b9,,,,,,ASIP designer,,,,,0,,,No,,No,Yes,0
+b10,2013,,48,Szekeres,SoK: Eternal war in memory,,,,,22,22,,21,No,,No,Yes,0
+b11,2011,,,Wilander,RIPE: Runtime intrusion prevention evaluator,,,,,,0,,,No,,No,Yes,0

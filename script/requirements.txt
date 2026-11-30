@@ -24,3 +24,12 @@ requests>=2.25.0
 
 # Loading configuration from an external .env file
 python-dotenv>=1.0.0
+
+# SPARQL client of the evaluation script (script/evaluation.py)
+SPARQLWrapper>=2.0.0
+
+# ============================================================================
+# EXPERIMENTS AND BATCH MATCHING (script/batch, experiments)
+# ============================================================================
+duckdb>=1.0.0
+pyarrow>=14.0.0

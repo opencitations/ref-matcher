@@ -1,0 +1,19 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2015,,,Akima,,akima: Interpolation of irregularly and regularly spaced data,,,,,0,,,No,,No,Yes,0
+b3,2019,,,,,"About Tell Tweini (Syria): Artefacts, ecofacts and landscape: Research results of the Belgian mission",,,,,0,,,No,,No,Yes,0
+b6,1976,,,Butzer,,Early Hydraulic Civilization in Egypt: A Study in Cultural Ecology,,,,,0,,,No,,No,Yes,0
+b7,1966,,,Carpenter,,Discontinuity in Greek Civilization,,,,,0,,,No,,No,Yes,0
+b9,2016,7,1581,Cheddadi,"Temperature range shifts for three European tree species over the last 10,000 years",,,,,22,22,,21,No,,No,Yes,0
+b12,1971,,,Donlay,,Analysis of the winter climate pattern at the time of the Mycenaean decline,,,,,0,,,No,,No,Yes,0
+b14,1989,,,Faegri,,Textbook of Pollen Analysis,,,,,0,,,No,,No,Yes,0
+b16,,27–28,209,Gilboa,"Fragmenting the Sea Peoples, with an emphasis on Cyprus, Syria and Egypt: A Tel Dor perspective",,,,,,0,,,No,,No,Yes,0
+b20,1973,,,,,Atlas Florae Europaeae: Distribution of vascular plants in Europe,,,,,0,,,No,,No,Yes,0
+b21,1979,,,,,Atlas Florae Europaeae: Distribution of vascular plants in Europe,,,,,0,,,No,,No,Yes,0
+b22,1980,,,,,Atlas Florae Europaeae: Distribution of vascular plants in Europe,,,,,0,,,No,,No,Yes,0
+b24,2008,,"13,941",Kaniewski,Middle East coastal ecosystem response to middle-to-late Holocene abrupt climate changes,,,,,22,22,,21,No,,No,Yes,0
+b33,2013,,,,,The Philistines and Other Sea Peoples in Text and Archaeology,,,,,0,,,No,,No,Yes,0
+b44,2016,,,Ooms,,RMySQL: Database interface and “MySQL” driver for R,,,,,0,,,No,,No,Yes,0
+b46,2014,,,,,The R Project for Statistical Computing,,,,,0,,,No,,No,Yes,0
+b48,2000,,,,,The Oxford History of Ancient Egypt,,,,,0,,,No,,No,Yes,0
+b55,2007,,633,Yavuz,The frozen Bosphorus and its paleoclimatic implications based on a summary of the historical data,,,,,15,15,,,No,,No,Yes,0
+b56,2006,,,Yon,,The City of Ugarit at Tell Ras Shamra,,,,,0,,,No,,No,Yes,0

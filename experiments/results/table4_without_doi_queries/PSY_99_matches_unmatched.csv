@@ -1,0 +1,3 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,2013,,,Association,,,,10.1176/appi.books.9780890425596,"American Psychiatric Association. (2013). Diagnostic and statistical manual of mental disorders (5th ed.). Washington, DC: American Psychiatric Association.",22,22,N/A,N/A,No,,No,Yes,0
+ref_15,2017,,,Mitchell,,,,,"Mitchell, P. (2017). Mindreading as a transactional process: Insights from autism. In V. Slaughter & M. de Rosnay (Eds.), Environmental influences on ToM development. Hove: Psychology Press.",N/A,N/A,N/A,N/A,No,,No,No,0

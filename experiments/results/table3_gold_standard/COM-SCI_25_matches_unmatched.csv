@@ -1,0 +1,42 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2015,3,207,Alma Delic,Programmable state-variable filter with wide frequency and Q tuning range,,,,,,0,,,No,,No,Yes,0
+b1,,,,,,ADG601/602 SPST switches,,,,,0,,,No,,No,Yes,0
+b2,,,,,,"AD8336 wide bandwidth, DC-coupled VGA",,,,,0,,,No,,No,Yes,0
+b3,,,,,,"AD4817-1 low-noise, 1 GHz, FastFET Op Amps",,,,,0,,,No,,No,Yes,0
+b4,,,,,,"ADL5391 DC to 2 GHz, multiplier",,,,,0,,,No,,No,Yes,0
+b7,1998,,,Carmona,A 0.5 lm CMOS CNN analog random access memory chip for massive image processing,,,,,,0,,,No,,No,Yes,0
+b8,2015,,,Soell,A CMOS image sensor with analog preprocessing capability suitable for smart camera applications,,,,,,0,,,No,,No,Yes,0
+b9,2015,,,Corradi,Decision making and perceptual bistability in spike-based neuromorphic VLSI systems,,,,,,0,,,No,,No,Yes,0
+b10,2014,,,Culurciello,,Enabling machines to perceive the world,,,,,0,,,No,,No,Yes,0
+b11,2008,,,De Simone,A comparative study of color image compression standards using perceptually driven quality metrics,,,,,,0,,,No,,No,Yes,0
+b12,1987,,,Devereux,,Limiting of YUV digital video signals,,,,,0,,,No,,No,Yes,0
+b15,1996,,,Espejo,A 0.8 lm CMOS programmable analog-array- processing vision chip with local logic and image-memory,,,,,,0,,,No,,No,Yes,0
+b16,2002,,,Gonzalez,,Digital Image Processing,,,,,0,,,No,,No,Yes,0
+b18,2004,,,Hall,,Field-programmable analog arrays: a floating-gate approach,,,,,0,,,No,,No,Yes,0
+b19,2012,,472,Harpe,A 7-to-10 bit 0-to-4 MS/s flexible SAR ADC with 6.5-to-16fJ/conversion step,,,,,21,21,,20,No,,No,Yes,0
+b20,1999,,37,Indiveri,A reconfigurable neuromorphic VLSI multichip system applied to visual motion computation,,,,,,0,,,No,,No,Yes,0
+b21,2011,,,Jendernalik,Analog CMOS processor for early vision processing with highly reduced power consumption,,,,,,0,,,No,,No,Yes,0
+b25,2005,,,Klein,Low power image processing: analog versus digital comparison,,,,,,0,,,No,,No,Yes,0
+b26,2007,,,Kong,A 160x120 edge detection vision chip for neuromorphic systems using logarithmic active pixel sensor with low power dissipation,,,,,,0,,,No,,No,Yes,0
+b29,1999,,,Linan,A 0.5 lm CMOS 106 transistors analog programmable array processor for real-time image processing,,,,,,0,,,No,,No,Yes,0
+b32,,,,,,RLP-70+ low pass filter,,,,,0,,,No,,No,Yes,0
+b33,2011,,,,,Software programmable media processor,,,,,0,,,No,,No,Yes,0
+b34,,,,,,Myriad 2 MA2959 vision processor VPU product brief,,,,,0,,,No,,No,Yes,0
+b35,,,,,NVIDIA Tesla P100,,,,,,0,,,No,,No,Yes,0
+b36,,,,,GPU-based deep learning inference: a performance and power analysis,,,,,,0,,,No,,No,Yes,0
+b37,2015,,,Ovtcharov,Accelerating deep convolutional neural networks using specialized hardware,,,,,,0,,,No,,No,Yes,0
+b41,2011,,1,Potluri,CNN based high performance computing for real-time image processing on GPU,,,,,21,21,,20,No,,No,Yes,0
+b42,2010,,,Schlottmann,Vector matrix multiplier on field programmable analog array,,,,,,0,,,No,,No,Yes,0
+b43,2006,,,Shameli,A Novel ultra-low power low noise amplifier using differential inductor feedback,,,,,,0,,,No,,No,Yes,0
+b44,2012,,,Sharad,Ultra-low energy analog image processing using spin based neurons,,,,,,0,,,No,,No,Yes,0
+b45,2007,,,Shimonomura,Neuromorphic binocular vision system for real-time disparity estimation,,,,,,0,,,No,,No,Yes,0
+b47,2012,,,Tang,,Study of design for reliability of RF and analog integrated circuits,,,,,0,,,No,,No,Yes,0
+b48,2007,,,,,LMH6552 1.5 GHz fully differential ampli- fier,,,,,0,,,No,,No,Yes,0
+b49,1994,,,Valle,An analog VLSI neural network for real-time image processing in industrial applications,,,,,,0,,,No,,No,Yes,0
+b50,2010,,,Vornicu,Image processing using a CMOS analog parallel architecture,,,,,,0,,,No,,No,Yes,0
+b51,2005,,,Winkler,,Digital Video Quality: Vision Models and Metrics,,,,,0,,,No,,No,Yes,0
+b52,1991,,,Wyatt,The MIT Vision chip project: analog VLSI systems for fast image acquisition and early vision processing,,,,,,0,,,No,,No,Yes,0
+b53,2016,,,,,7 Series FPGAs overview,,,,,0,,,No,,No,Yes,0
+b54,2015,,,,,Artix-7 FPGAs data sheet: DC and AC switching characteristics,,,,,0,,,No,,No,Yes,0
+b56,2007,,,Yagi,Silicon primary visual cortex designed with a mixed analog-digital architecture,,,,,,0,,,No,,No,Yes,0
+b57,2013,,,Yin,A 0.5 V 34.4uW 14.28kfps 105 dB smart image sensor with array level analog signal processing,,,,,,0,,,No,,No,Yes,0

@@ -1,0 +1,30 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,1994,,487,Agrawal,Fast algorithms for mining association rules,,,,,15,15,,,No,,No,Yes,0
+b4,2003,,65,Liu,Ascending frequency ordered prefix-tree: efficient mining of frequent patterns,,,,,,0,,,No,,No,Yes,0
+b5,2003,,,Liu,Afopt: An efficient implementation of pattern growth approach,,,,,,0,,,No,,No,Yes,0
+b6,2004,,1665,Qiu,An improved algorithm of mining from fp-tree,,,,,17,17,,17,No,,No,Yes,0
+b8,2011,,,Yildiz,Mining frequent patterns from microarray data,,,,,,0,,,No,,No,Yes,0
+b13,2008,,,Yu,Balanced tidset-based parallel fp-tree algorithm for the frequent pattern mining on grid system,,,,,,0,,,No,,No,Yes,0
+b14,2008,,18,Yu,Tidset-based parallel fp-tree algorithm for the frequent pattern mining problem on pc clusters,,,,,20,20,,19,No,,No,Yes,0
+b17,2007,,,Lucchese,Parallel mining of frequent closed patterns: Harnessing modern computer architectures,,,,,,0,,,No,,No,Yes,0
+b18,2006,,,Buehrer,Adaptive parallel graph mining for cmp architectures,,,,,,0,,,No,,No,Yes,0
+b19,2012,,,Wang,Mapreduce-based closed frequent itemset mining with efficient redundancy filtering,,,,,,0,,,No,,No,Yes,0
+b20,2015,,,Apiletti,Pampa-hd: a parallel mapreduce-based frequent pattern miner for high-dimensional data,,,,,,0,,,No,,No,Yes,0
+b21,2010,,,Negrevergne,Discovering closed frequent itemsets on multicore: Parallelizing computations and optimizing memory accesses,,,,,,0,,,No,,No,Yes,0
+b24,2000,,,Pei,Closet: An efficient algorithm for mining frequent closed itemsets,,,,,,0,,,No,,No,Yes,0
+b25,2003,,,Uno,Lcm: An efficient algorithm for enumerating frequent closed item sets,,,,,,0,,,No,,No,Yes,0
+b26,2004,,,Uno,Lcm ver 2: Efficient mining algorithms for frequent/closed/maximal itemsets,,,,,,0,,,No,,No,Yes,0
+b27,2005,,77,Uno,"Lcm ver. 3: collaboration of array, bitmap and prefix tree for frequent itemset mining",,,,,16,16,,,No,,No,Yes,0
+b28,2003,,236,Wang,Closet+: Searching for the best strategies for mining frequent closed itemsets,,,,,,0,,,No,,No,Yes,0
+b29,2002,,,Zaki,Charm: An efficient algorithm for closed itemset mining,,,,,,0,,,No,,No,Yes,0
+b31,2004,,,Cong,Mining frequent closed patterns in microarray data,,,,,,0,,,No,,No,Yes,0
+b32,2006,,280,Liu,Mining frequent patterns on very high dimensional data: a topdown row enumeration approach,,,,,21,21,,20,No,,No,Yes,0
+b34,2003,,637,Pan,Carpenter: Finding closed patterns in long biological datasets,,,,,15,15,,,No,,No,Yes,0
+b35,2015,,94431V,Sohrabi,Top-down vertical itemset mining,,,,,22,22,,21,No,,No,Yes,0
+b37,2004,,21,Pan,Cobbler: combining column and row enumeration for closed pattern discovery,,,,,16,16,,,No,,No,Yes,0
+b38,2009,,bbp042,Alves,Gene association analysis: a survey of frequent pattern mining from gene expression data,,,,,22,22,,21,No,,No,Yes,0
+b39,2006,7,54,Carmona-Saez,Integrated analysis of gene expression by association rules discovery,,,,,,0,,,No,,No,Yes,0
+b46,2007,,706,Zhu,Mining colossal frequent patterns by core pattern fusion,,,,,22,22,,21,No,,No,Yes,0
+b49,2016,,,Nguyen,A new method for mining colossal patterns,,,,,,0,,,No,,No,Yes,0
+b50,2017,,,Nguyen,Constraint-based method for mining colossal patterns in high dimensional databases,,,,,,0,,,No,,No,Yes,0
+b53,,,,,,Biological-Datasets,,,,,0,,,No,,No,Yes,0

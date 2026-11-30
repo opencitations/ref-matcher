@@ -1,0 +1,17 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,,,,,,,,,"O. Huisman and R. D. By, “Principles of Geographic Information Systems,” ITC Educational Textbook Series, 2009",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,,,,,,,,,"N. Brown, “The Use of Geographic Information Systems in Risk Assessment with Specific Focus on the RiVAMP Methodology,” inProceedings of the Sixth Caribbean GIS Conference, 2012",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,,,,,,,,,"M. Peggion, A. Bernardini,M. Masera, “Geographic Information Systems and Risk Assessment,” Scientific and Technical Research series EUR, Office for Official Publications of the European Communities, Luxembourg, 2008",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,,,,,,,,,"P. H. J. T. T. B.Kiat, “Global Estimates of Occupational Accidents and Work-related Illnesses,” Workplace Safety and Health Institute, Singapore, 2017",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,,,,,,,,,"ILO, “Calls for Urgent Global Action to Flight Occupational Diseases,” (http://www.ilo.org/global/about-the-ilo/newsroom/news/WCMS_211627/lang--en/index.htm",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,,,,,,,,,"N. H. Zakaria, N. Mansor,Z. Abdullah, “Workplace Accident in Malaysia: Most Common Causes and Solutions,” Business and Management Review, Vol. 2, No. 5, pp. 75-88, 2012",11,11,N/A,N/A,No,,No,Yes,0
+ref_11,,,,,,,,,"W. L. Schroeder, S. Dickenson,D. C. Warrington, “Soils in Construction,” Waveland Press, 2017",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,,,,,,,,,"I. Yamaguchi, et al., “Lessons Learned from Radiation Risk Communication Activities Regarding the Fukushima Nuclear Accident,” Journal of the National Institute of Public Health, Vol. 67, No. 1, pp. 93-102, 2018",18,18,N/A,N/A,No,,No,Yes,0
+ref_16,,,,,,,,,"HSE, “Brıef Guıde to Controlıng Rısk in Work Place,” Health and Safety Executive: Merseyside, 2014",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,,,,,,,,,"M. R. Chaparro, “A New Dimension to Risk Assessment,” Centre for Mathematical Sciences Lund University, Lund, 2014",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,,,,,,,,,"C. C. Watson, “Risk Assessment using the Three Dimensions of Probability (Likelihood), Severity, and Level of Control,” 2011",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,,,,,,,,,"T. T. D.Antoniadis, “3D Risk Matrix Methodology,” in ISEC-02, Rome, 2003",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,,,,,,,,,"O. M. O.Labor, “Excavation Hazards,”(Available from: https://www.labour.gov.on.ca/english/hs/sawo/pubs/fs_trenches.php, 2015)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,,,,,,,,,"IOSH, “ISOH Managing Safely,” Institute of Occupational Safety and Health, Wigston, 2016",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,,,,,,,,,"organization, I.c.a. in High Level Safety Conference.2015. Montréal.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,,,,,,,,,"H. Atay, E. Ergen,G. Toz, “GIS based Decision Support System for Health and Safety Management in Linear Projects,” inProceedings of the International Conference on Computing in Civil and Building Engineering, 2010",N/A,N/A,N/A,N/A,No,,No,No,0

@@ -1,0 +1,38 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b6,,1965,B516,Weinberg,Infrared photons and gravitons,,,,,21,21,,,No,,No,Yes,0
+b7,2005,,,Weinberg,,The quantum theory of fields. Volume 1: foundations,,,,,0,,,No,,No,Yes,0
+b8,,,,Strominger,Lectures on the infrared structure of gravity and gauge theory,,,,,,0,,,No,,No,Yes,0
+b9,2014,10,112,He,New symmetries of massless QED,,,,,22,22,,21,No,,No,Yes,0
+b10,2015,060,02,Mohd,A note on asymptotic symmetries and soft-photon theorem,,,,,22,22,,21,No,,No,Yes,0
+b11,2016,10,137,He,2D Kac-Moody symmetry of 4D Yang-Mills theory,,,,,,0,,,No,,No,Yes,0
+b12,2015,07,115,Campiglia,Asymptotic symmetries of QED and Weinberg’s soft photon theorem,,,,,22,22,,21,No,,No,Yes,0
+b14,,2016,031602,Strominger,Magnetic corrections to the soft photon theorem,,,,,21,21,,,No,,No,Yes,0
+b15,2016,12,095,Gabai,Large gauge symmetries and asymptotic states in QED,,,,,22,22,,21,No,,No,Yes,0
+b16,2015,05,151,He,BMS supertranslations and Weinberg’s soft graviton theorem,,,,,22,22,,21,No,,No,Yes,0
+b17,2015,04,076,Campiglia,New symmetries for the gravitational S-matrix,,,,,22,22,,21,No,,No,Yes,0
+b18,2015,12,094,Campiglia,Asymptotic symmetries of gravity and soft theorems for massive particles,,,,,22,22,,21,No,,No,Yes,0
+b19,,,,Dumitrescu,Infinite-dimensional fermionic symmetry in supersymmetric gauge theories,,,,,,0,,,No,,No,Yes,0
+b20,,,,Cachazo,Evidence for a new soft graviton theorem,,,,,,0,,,No,,No,Yes,0
+b21,2014,08,062,Schwab,Subleading soft factor for string disk amplitudes,,,,,22,22,,21,No,,No,Yes,0
+b22,2015,01,107,Kalousios,Next to subleading soft-graviton theorem in arbitrary dimensions,,,,,22,22,,21,No,,No,Yes,0
+b24,2016,06,054,Di Vecchia,Subsubleading soft theorems of gravitons and dilatons in the bosonic string,,,,,22,22,,21,No,,No,Yes,0
+b25,2017,11,123,Sen,Subleading soft graviton theorem for loop amplitudes,,,,,22,22,,21,No,,No,Yes,0
+b26,2018,05,132,Laddha,Asymptotic symmetries and subleading soft photon theorem in effective field theories,,,,,22,22,,21,No,,No,Yes,0
+b27,2018,07,122,Hirai,Conservation laws from asymptotic symmetry and subleading charges in QED,,,,,22,22,,21,No,,No,Yes,0
+b28,,,010,Barnich,Supertranslations call for superrotations,,,,,,0,,,No,,No,Yes,0
+b29,2014,08,058,Kapec,Semiclassical Virasoro symmetry of the quantum gravity S-matrix,,,,,21,21,,20,No,,No,Yes,0
+b33,2016,11,012,Campiglia,Subleading soft photons and large gauge transformations,,,,,22,22,,21,No,,No,Yes,0
+b35,2017,01,036,Campiglia,Sub-subleading soft gravitons and large diffeomorphisms,,,,,22,22,,21,No,,No,Yes,0
+b36,2017,05,060,Conde,BMS supertranslations and not so soft gravitons,,,,,22,22,,21,No,,No,Yes,0
+b37,2017,10,065,Laddha,Sub-subleading soft graviton theorem in generic theories of quantum gravity,,,,,22,22,,21,No,,No,Yes,0
+b40,,,,Kapec,Higher-dimensional supertranslations and Weinberg’s soft graviton theorem,,,,,,0,,,No,,No,Yes,0
+b42,2016,01,086,Strominger,"Gravitational memory, BMS supertranslations and soft theorems",,,,,22,22,,21,No,,No,Yes,0
+b43,2017,09,154,Pasterski,Asymptotic symmetries and electromagnetic memory,,,,,22,22,,21,No,,No,Yes,0
+b44,,,,Bieri,Gravitational waves and their memory in general relativity,,,,,,0,,,No,,No,Yes,0
+b45,,,,Susskind,Electromagnetic memory,,,,,,0,,,No,,No,Yes,0
+b49,2018,06,138,Pate,Gravitational memory in higher dimensions,,,,,22,22,,21,No,,No,Yes,0
+b53,2018,05,186,Kapec,A d-dimensional stress tensor for Minkd+2 gravity,,,,,22,22,,21,No,,No,Yes,0
+b54,2017,11,168,Campiglia,Asymptotic U(1) charges at spatial infinity,,,,,22,22,,21,No,,No,Yes,0
+b55,2018,10,113,Prabhu,Conservation of asymptotic charges from past to future null infinity: Maxwell fields,,,,,22,22,,21,No,,No,Yes,0
+b58,,,,Esmaeili,Asymptotic symmetries of maxwell theory in arbitrary dimensions at spatial infinity,,,,,,0,,,No,,No,Yes,0
+b59,2014,,,Schwartz,,Quantum field theory and the standard model,,,,,0,,,No,,No,Yes,0

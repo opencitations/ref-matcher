@@ -1,0 +1,3 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_4,2018,72,86,Caol,,,,10.1016/j.polymertesting.2018.09.033,"Caol XH, Zhou YJ, Wei XD, Zhai W, Zheng GQ, Dai K, Liu CT, Shen CY (2018) Lightweight, mechanical robust foam with a herringbone-like porous structure for oil/water separation and filtering. Polym Test 72:86–93. 
+                    https://doi.org/10.1016/j.polymertesting.2018.09.033",N/A,N/A,N/A,N/A,No,,No,No,0

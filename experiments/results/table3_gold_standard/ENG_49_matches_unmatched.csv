@@ -1,0 +1,17 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2009,,,Huisman,,Principles of Geographic Information Systems,,,,,0,,,No,,No,Yes,0
+b4,2012,,,Brown,The Use of Geographic Information Systems in Risk Assessment with Specific Focus on the RiVAMP Methodology,,,,,,0,,,No,,No,Yes,0
+b5,2008,,,Peggion,,Geographic Information Systems and Risk Assessment,,,,,0,,,No,,No,Yes,0
+b6,2017,,,H,,Global Estimates of Occupational Accidents and Work-related Illnesses,,,,,0,,,No,,No,Yes,0
+b7,,,,,,Calls for Urgent Global Action to Flight Occupational Diseases,,,,,0,,,No,,No,Yes,0
+b8,2012,2,75,Zakaria,Workplace Accident in Malaysia: Most Common Causes and Solutions,,,,,16,16,,,No,,No,Yes,0
+b10,2017,,,Schroeder,,Soils in Construction,,,,,0,,,No,,No,Yes,0
+b14,2018,67,93,Yamaguchi,Lessons Learned from Radiation Risk Communication Activities Regarding the Fukushima Nuclear Accident,,,,,18,18,,18,No,,No,Yes,0
+b15,2014,,,,,Brıef Guıde to Controlıng Rısk in Work Place,,,,,0,,,No,,No,Yes,0
+b16,2014,,,Chaparro,,A New Dimension to Risk Assessment,,,,,0,,,No,,No,Yes,0
+b17,2011,,,Watson,,"Risk Assessment using the Three Dimensions of Probability (Likelihood), Severity, and Level of Control",,,,,0,,,No,,No,Yes,0
+b18,2003,,,Antoniadis,3D Risk Matrix Methodology,,,,,,0,,,No,,No,Yes,0
+b19,,,,Labor,,Excavation Hazards,,,,,0,,,No,,No,Yes,0
+b20,2016,,,,,ISOH Managing Safely,,,,,0,,,No,,No,Yes,0
+b21,2015,,,,I.c.a.,,,,,,0,,,No,,No,Yes,0
+b22,2010,,,Atay,GIS based Decision Support System for Health and Safety Management in Linear Projects,,,,,,0,,,No,,No,Yes,0

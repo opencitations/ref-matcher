@@ -1,0 +1,6 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2007,,,Dresel,,Lubricants and Lubrication,,,,,0,,,No,,No,Yes,0
+b1,2006,,,Byers,,Metalworking Fluids,,,,,0,,,No,,No,Yes,0
+b5,2013,103,448,Shukla,Effect of calcium on Staphylococcus aureus biofilm architecture: a confocal laser scanning microscopic study,,,,,16,16,,7,No,,No,Yes,0
+b12,2014,622,1,Tafreshi,Adsorption of hydrazine on the perfect and defective copper (111) surface: a dispersion-corrected DFT study,,,,,16,16,,,No,,No,Yes,0
+b13,2013,2013,1,Gleason,Scale alpha and beta of quantitative convergence and chemical reactivity analysis in dual choli- nesterase/monoamine oxidase inhibitors for the alzheimer disease treatment using density functional theory (DFT),,,,,22,22,,,No,,No,Yes,0

@@ -1,0 +1,111 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,1950,,,Herfindahl,Concentration in the Steel Industry,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_2,1998,,,Cui,,,,,"CUI Yue-xian, WANG Chang-li. Metal Fracture Analysis[M]. Harbin: Harbin Institute of Technology Press, 1998. (in Chinese)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,1998,15,159,Fauroux,Le poumon drépanocytaire : de l'enfance à l'adulte,,,,,10,10,N/A,N/A,No,,No,Yes,0
+ref_4,2022,56,,Lu,Effect of shell shape on the charging and discharging performance of a vertical latent heat thermal energy storage unit: An experimental study,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_5,,,,,,,,,Also Enrich and Vater (1989) and Enrich (1992) point out that concrete present perfect constructions can have more or less different interpretations depending on the Aktionsart of the verb.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,2014,8,34,K,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,,,,,,,,,"H. El-Dessouky, T. Hisham, Fundamentals of salty water desalination, Elsevier, 2002",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,2009,,,WL,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,1977,9,15,John,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,1995,14,15,C.S.,Leptospirose bovina na região sul do Estado do Rio Grande do Sul,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_11,2011,,,Stewart,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,0,,195,pollalis,ARtLens: Enhancing museum vis-itors' engagement with African art,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,,,,,,,,,"P. Z.
+            Stasiak
+          , 
+Y.-M.Xing, 
+Y.Alihosseini, 
+C. F.Barenghi, 
+A.Baggaley, 
+W.Guo, 
+L.Galantucci, and 
+G.Krstulovic, “Experimental and theoretical evidence of universality in superfluid vortex reconnections,” arXiv:2411.08942 (2024).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,,,,,,,,,"Barclay, R. (2015). Educating children with a high level of attention deficit hyperactivity disorder (ADHD). Ahmad Abedi and Adleh Sharbafzadeh (trans.) Isfahan Kavoshar Publications, 110-115.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,1984,,,Brown,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,2013,92,107,Atanacković,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,2016,16,527,Ding,Effect of an intervention study using mobile phone services and internet to promote breastfeeding during infant period,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_19,1974,11,92,B.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,1993,,,S.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,2006,,,ponulak,Supervised Learning in Spiking Neural Networks with ReSuMe Method Mohemmed,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,2001,,,Walker,Characterization of the HIV-1-specific T-helper cell response,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,1996,,,Dickens,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,,,,,,,,,"The proportion of the population aged 65 or over hit 20% (65세 이상 인구 비중 20% 기록) [press release]. Seoul: Ministry of the Interior and Safety, 2024 Dec 24. 2024.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,,,,,,,,,"Sample efficient actor-critic with experience replay
+            WangZ.
+            BapstV.
+            HeessN.
+            MnihV.
+            MunosR.
+            KavukcuogluK.
+          arXiv [Preprint]2016",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,1946,,,Osborn,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,2010,,,D.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,2006,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,1979,,854,Diaz,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,,,,,,,,,"18. Vereshchagin E. M. Russkii yazyk i rossiiskoe pravoslavie: obshchefilologicheskaya problematika : doklad na XI Kongresse MAPRYaL ""Mir russkogo slova i russkoe slovo v mire"" (Varna, 17-22 sentyabrya 2007 g.) [The Russian language and Russian Orthodoxy: General Philological issues: Report at the XI Congress of IATRLL ""The World of the Russian Word and the in the World"" (Varna, September 17-22, 2007)]. Moscow, V. V. Vinogradov Russian Language Institute of RAS Publ., 2007. 77 p. (in Russian).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,2002,,,,Banking Panics and the Origins of Central Banking,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,1980,,,L.H,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,1970,,,Haymaker,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,1932,,,Jast,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,,,,,,,,,IRENA (2012) Mozambique—renewable readiness assessment 2012. International Renewable Energy Agency. p.76. Avalible at: http://www.irena.org/menu/index.aspx?mnu=Subcat&PriMenuID=36&CatID=141&SubcatID=279,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,1986,172,1,Wang,"Yukiangian (early Emsian, Devonian) brachiopods of the Nanning-Liujing district, central Guangxi, southern China",,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_38,,,,,,,,,Children and Young people (Scotland) Act 2014 asp8. Edinburgh: The Stationary office.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_39,1997,,150,Williams,Effect of energy intake from diet or infusion of glucose on ovulation rate in ewes,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_40,2010,22,43,baoping,"Based on artificial neural network sVPWM technology""[J",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,2012,,,Wang,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,1962,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,2009,2,79,Londras,"Shannon, Saadi, and Ireland's Reliance on Diplomatic Assurances",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,2000,,,RD,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,,,,,,,,,"Lange, T.: Efficient arithmetic on hyperelliptic Koblitz curves, Ph.D. Thesis (2001)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,1999,,,Kirby,,,,,"Kirby, J.M., M. Owen, and J.M. Rowcliffe. 1999. Geese and their interactions with wildlife and the environment. Slimbridge: Wildfowl and Wetlands Trust.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_48,1979,,,Westerberg,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,2014,105,,Du,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,1971,2,90,Ueda,,,,,"Y. Ueda and T. Yamakawa, Analysis of thermal elastic-plastic stress and strain during welding by finite element method, Trans. JWRI., 2(2) (1971) 90–100.",20,20,N/A,N/A,No,,No,Yes,0
+ref_51,,,,Maite.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,1974,,,Odell,Norway's Oil and Gas and Europe's Energy Needs — a Complementarity of Interests,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,2022,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,2017,,,LTD.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,1993,,,Blatner,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,1966,,,Coleman,The possibility of a social welfare function.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,,,,,,,,,FMOH. Ethiopian Hospital reform implementation guidelines. Volume 1. Chapter 6 Nursing care standards; 2010.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,1978,2,1,A.,Use of Glutaraldehyde and Formaldehyde to Process Heart Valves,,,,,9,9,N/A,N/A,No,,No,Yes,0
+ref_60,1981,15,40,A.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,,,,,,,,,"Taori, R. et al. Stanford alpaca: An instruction-following llama model. https://github.com/tatsu-lab/stanford_alpaca (2023).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,2013,L124,210,,Commission recommendation of 9 April 2013 on the use of common methods to measure and communicate the life cycle environmental performance of products and organisations,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,1997,,,Richard.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,,,,,,,,,"Makarov A.B., Dergunov A.B. Patogeneticheskie osobennosti makrofagal'noi reaktsii i neitrofil'noggo fagotsitoza u bol'nykh s ostrym appendikulyarnym peritonitom v zavisimosti ot tyazhesti endogennoi intoksikatsii // Materialy itogovoi konferentsii voenno-nauchnogo obshchestva slushatelei i ordinatorov I fakul'teta. Sankt-Peterburg, 2009. S. 93. Makarov A.B., Dergunov A.B. Patogeneticheskie osobennosti makrofagalnoy reaktsii i neytrofilnoggo fagotsitoza u bolnix s ostrim appendikulyarnim peritonitom v zavisimosti ot tyajesti endogennoy intoksikatsii // Materiali itogovoy konferentsii voenno-nauchnogo obshchestva slushateley i ordinatorov I fakulteta. Sankt-Peterburg, 2009. S. 93.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,,,,,,,,,"F.-B. Wu, B. Yang, J.-L. Ye, Grid-scale energy storage systems and applications, Elsevier2019.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_66,2000,,,Okamoto,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,,,,,,,,,Materials and methods are available as supporting material on Science Online.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,2004,,,Barton,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,1997,28,373,Grimshaw,,,,,"Grimshaw, J. 1997. Projection, heads, and optimality. Linguistic Inquiry 28:373–422.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,2019,,,N.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,,,,,,,,,"European Commission (2000). Directive 2000/60/EC of the European Parliament and of the Council of 23 October 2000 Establishing a Framework for Community Action in the Field of Water Policy (Water Framework Directive). Off. J. Eur. Union, 43, 1–73. Available online: https://eur-lex.europa.eu/eli/dir/2000/60/oj.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,,,,,,,,,"Euromonitor International (2021). Essential Oils in Western Europe—Market Report, Euromonitor International.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,,,,,,,,,Tang L(2003) Probabilistic numerical method for the Dirichlet problem. Doctoral Dissertation of Central South University of China.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,,,,,,,,,"CELANI, G. et al. (2006) A gramática da forma como metodologia de análise e síntese em arquitetura. Conexão – Comunicação e Cultura, UCS, Caxias do Sul, v. 5, n. 10, jul./dez. 2006. p. 180-197.",10,10,N/A,N/A,No,,No,Yes,0
+ref_76,1981,31,1657,Oloff,A synopsis of the therapeutic trials of amezinium,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_77,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,1974,49,10,R,The treatment of erythrasma with erythromycin,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_79,1994,,,Gilmore,,,,,"Gilmore DG (1994) Satellite thermal control handbook. The Aerospace Corporation Press, El Segundo",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,1992,1,41,Tieszen,"Dietary reconstruction based on stable isotopes (13C, 15N) of the Guanche, pre-hispanic Tenerife, Canary Islands",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,2007,,,JECFA,Evaluation of certain food additives and contaminants,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,1909,52,109,Clark,,,,,Clark HL (1909b) Notes on some Australian and Indo-Pacific echinoderms. Museum of Comparative Zoology at Harvard College 52(7):109–350,15,15,N/A,N/A,No,,No,Yes,0
+ref_83,1967,,,Urick,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,,,,,,,,,"Tembely, S. (1998) Small Ruminant Production in Ethiopia Prospects for Improving Productivity. Proceeding of 5th Conference of ESAP, Addis Ababa, 15-17 May 1997, 82-90.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,,,,,,,,,"Adey, P. (2004). The professional development of teachers: Practice and theory. Kluwer Academic.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,0,,2278,sarohi,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,,,,,,,,,"Hesham A. E., Alamri, S. A., Khan, S., Mahmoud, M. E., and Mahmoud, H. M. (2009) Isolation and molecular genetic characterization of a yeast strain able to degrade petroleum polycyclic aromatic hydrocarbons. <i>Afr. J. Biotechnol</i>., <b>8</b>, 2218-2223.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,,,,,,,,,"Thompson, J.D. (1967): Organizations in action, New York, NY.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_90,2016,,,,Genetic studies in intellectual disability and related disorders.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_91,1993,,747,Heller,,,,,"Heller A (1993) Photocatalytic purification and treatment of water and air. Elsevier, Amsterdam, p 747",16,16,N/A,N/A,No,,No,Yes,0
+ref_92,,,,,,,,,"4) 小川八重子:煎茶入門, 256-259 (1973),",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_93,2019,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_95,,,,,,,,,"R.D. Nickerson, H.C. Messman, Making Activated Carbon from Sewage Sludge, US patent 3,887,461 (1975).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_96,2014,37,1584,Merlin,"Application of fourier transform infrared spectroscopy, chemical and chemometrics analyses to the characterization of agro-industrial waste",,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_97,1922,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,2019,3,46,Huang,Structural design of an elevated mobile radar antenna lifting rod,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,1964,16,611,L.,"III International Meeting on Diseases of Cattle, Copenhagen, Aug. 20–22",,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_100,2016,3,1,Chuang,The adoption of fintech service: TAM perspective,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

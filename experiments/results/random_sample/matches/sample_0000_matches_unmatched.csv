@@ -1,0 +1,103 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,,,,,,,,,Scholz S. “Special Ceramics” (Brit. Ceramic Research Assoc. Symposium Stoke-on-Trent 1962); Arch. Eisenhitttenwesen 1961 32 421.,11,11,N/A,N/A,No,,No,Yes,0
+ref_2,,,,,,,,,"DMSG, and KKNMS (2023, January 02). Stellungnahme zur 3. Impfung Gegen SARS-CoV-2 bei Menschen mit Multipler Sklerose (MS). Available online: https://www.dmsg.de/news/detailansicht/stellungnahme-zur-3-impfung-gegen-sars-cov2-bei-menschen-mit-multipler-sklerose-ms.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,,,,,,,,,"Абрамович, Г.Н. Прикладная газовая динамика / Г.Н. Абрамович. - М.: Наука, 1976. - 888 с., Abramovich, G.N. Prikladnaya gazovaya dinamika / G.N. Abramovich. - M.: Nauka, 1976. - 888 s.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,,,,,,,,,"Matijević, M., Mrvac, N., Milković, M., Pavlović, I., Mikota, M. (2009). Evaluation of the perception of stimulus contrast in light tones of additive synthesis. In Annals of DAAAM for 2009 & Proceedings of the 20th International DAAAM Symposium (Vol. 20, No. 1).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,1951,,,Simon,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,2003,,,Metcalf,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,1973,43,784,Ordelheide,,,,,"Ordelheide, D.: Zur Erfolgskonsolidierung in Konzernabschlüssen, in: Zeitschrift für Betriebswirtschaft, 43. Jg., 1973, S. 784 ff.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,1965,,,Robert,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,1991,,,Staiger,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,2014,48,559,Bland,Quantifying the impact of physical activity on stress tolerance in college students,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_11,1991,,,Bassler,,,,,"Bassler R, Hoffmann G, Thun R (1991) Die Untersuchung Von Böden. VDLUFA-Verl, Darmstadt",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,,,,,,,,,"Stenlaas ,  O. 
+ On the Impact of Piston Motion and In-Cylinder Charge Composition on Energy Release, Auto Ignition and Emission Formation in Premixed Charge Internal Combustion Engines Lund University 2004 91-628-6252-9",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,2019,,48,Al-Naimi,A morphological study of pollen grains of some dicotyledonous plant families growing in the Al-Jazeera tourist area in Iraq,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,,,,,,,,,"Raabe, P. R. (2004). Look to the Holy One of Israel, all you nations: The oracles about the nations still speak today. Concordia Journal, 30(4), 336-349.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,2001,2,19,V.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,1989,,,J.,,,,,"Murkin, E. J. & Murkin, H. R., 1989: Marsh Ecology Research Program: Long-term monitoring procedures manual. — Technical Bulletin 2. Delta Waterfowl and Wetlands Research Station, Delta, Manitoba, Canada.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,1938,,,,On Notation for Ordinal Numbers.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,,,,,,,,,"Regulation (EU) No 51/2013 of 16 January 2013 amending Regulation (EC) No 152/2009 as regards the methods of analysis for the determination of constituents of animal origin for the official control of feed. Official Journal of the European Union, L20(23.1.2013), 33–43.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,,,,,,,,,"Consonni S, Dainese C (2008) Tecnologie per il recupero di energia dai rifiuti solidi urbani. In Giugliano M. and Grosso M. (eds) Proceedings La gestione integrata dei rifiuti. 63° Corso di aggiornamento in Ingegneria Sanitaria-Ambientale, Milano, pp. XIII 1–36.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,2009,,,,The gender-specific face aftereffect is based in retinotopic not spatiotopic coordinates across several natural image transformations.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,,,,,,,,,Measures for the Administration of Veterinary Prescription Drugs and Non-Prescription Drugs. (n.d.). https://www.gov.cn/zhengce/2013-09/11/content_5721384.htm?eqid=8184f7bb00045319000000066489817e.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,1981,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,2022,,,Tunstall,"Efficient Few-Shot Learning Without Prompts’,",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,1978,1,79,Tversky,Studies of similarity,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_25,1972,,,W.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,2000,,,Riaño,"Remembering Place: Memory and Violence in Medellín, Colombia",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,,,,,,,,,"Csirik, J., Johnson, D.S., Kenyon, C.: Better approximation algorithms for bin covering. In: Proceedings of the 12th ACM-SIAM Symposium on Discrete Algorithms (SODA), pp. 557–566 (2001)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,,,,,,,,,"Gillespie, Thomas W. 1994. The First Theologians: A Study in Early Christian Prophecy. Grand Rapids: Eerdmans.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,,2,4,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,,,,,,,,,"Hewish, John Rooms near Chancery Lane: the Patent Office under the Commissioners, 1852–1883 (2000)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,1997,28,79,Angermann,,,,,"Angermann
+                  D., Klotz
+                  J., Michel
+                  G., Reigber
+                  Ch., Reinking
+                  J.: Großräumige GPS-Netze zur Bestimmung der Krustenkinematik in Zentralasien und Südamerika. DVW Schriftenreihe (28) 79–93, 1997.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,1990,72,246,Kitamaru,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,,,,,,,,,"Vgl. Easton, [System Analysis], S. 71.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,,,,,,,,,"Lin,   E. “Heat Fluxes Through Seams in MLI Blankets” NASA Tech Brief 20 11 November 1996",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,1988,,449,White,The comparative biology of “robust” Australopithecus: clues from context,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_38,,,,Jonas,,,,,"Jonas Peters, Dominik Janzing, and Bernhard Schölkopf. 2017. Elements of Causal Inference: Foundations and Learning Algorithms. MIT Press, Cambridge, MA.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_39,2006,21,33,C.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_40,,,,,,,,,"Lagoudas, D., Interactions of Electromagnetic Fields with Defects in Deformable Bodies (Dissertation, Lehigh University, Bethlehem, PA, 1986).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,1991,,323,Hashimoto,,,,,"Hashimoto T & Yamada Y (1991) Organ Culture and Manipulation. In: Hostettmann K (Ed) Methods in Plant Biochemistry, Vol. 6. Assays for Bioactivity (pp 323?350). Academic Press, London",16,16,N/A,N/A,No,,No,Yes,0
+ref_42,,,,,,,,,"Bundschuh M (2003) Projekterfolgs- und misserfolgskriterien. In: Rationalisierungskuratorium der Deutschen Wirtschaft e.V. (Hrsg) Projektmanagement Fachmann, Band 1, 7th edn. Eschborn",10,10,N/A,N/A,No,,No,Yes,0
+ref_43,,,,,,,,,"Whitehead, Tony L (2005): “Basic Classical Ethnographic Research Methods Secondary Data Analysis, Fieldwork, Observation/Participant Observation, and Informal and Semi‐structured Interviewing.” In: Ethnographically Informed Community and Cultural Assessment Research Systems (EICCARS) Working Paper Series.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,1986,40,163,Lutze,Jungquartäre Fluktuationen der benthischen Foraminiferenfaunen in Tiefsee Sedimenten vor NW Afrika — Eine Reaktion auf Produktivitätsänderungen im Oberflächenwasser,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,1995,,,D.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,2010,34,463,Dana,,,,,"Dana, P., Silviu, P., Marian, N., Marc, F., Daniela, Z.: Earth observation data processing in distributed systems. Informatica 34(4), 463–476 (2010)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,1922,11,2032,F.,Ktesias 1,,,,,3,3,N/A,N/A,No,,No,Yes,0
+ref_48,1990,,19,I,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,1969,,,Orvig,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,1945,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,,,2961,Iqbal,Actor-attention-critic for multi-agent reinforcement learning,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,1957,,,Tylecote,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,2019,Volume 2020,32,Chalmers,The Next Generation Very Large Array,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_54,2001,,,DC,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,,,,,,,,,"Podoksenov YuK, Svirko YuS, Shipulin VM, Ivleva KE, Zhikhareva ZN, Panteleev OO. Sposob predoperacionnoj zagotovki autokrovi u kardiohirurgicheskih bol'nyh. Patent RF #2456029; 2012. (In Russ.)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,,,,,,,,,National Center for Immunization and Respiratory Diseases (NCIRD) Division of Viral Diseases. 2021. Cases data and surveillance. centers for disease control and prevention. [accessed 2021 March 3]. https://www.cdc.gov/coronavirus/2019-ncov/covid-data/investigations-discovery/hospitalization-death-by-race-ethnicity.html,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,1988,423,98,N.,"Quaternary geology of the Tuktoyaktuk Coastlands, Northwest Territories",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,1973,4,xx,Hudson,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,1999,12,22,RM,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,2015,,,Robertson,,,,,"Robertson G, Groffman P (2015) Nitrogen transformation. In: Paul EA (ed) Soil microbiology, ecology, and biochemistry, 4th edn. Academic Press, Burlington, Massachusetts, USA",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,,,,,,,,,"Schubert, D. (no date). Spatial restructuring of port cities: periods from inclusion to fragmentation and re-integration of City and Port of Hamburg (Chapter 7 in this volume).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,,,,,,,,,"Sharma P., Jain N., Pruthi K.(2013). TQM: Implementation, Scope and Myths - A Review. Research Journal of Engineering Sciences, Vol. 2(6), 2013, pp. 40-44.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,2015,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,2017,,,Black,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,1997,21,8,zhou,Reaearch on eliminating closing resistor for 500 kV circuit breakers,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_66,2009,,,Levy,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,,,,,,,,,"杜强, 潘怡. 普惠金融对我国地区经济发展的影响研究——基于省际面板数据的实证分析[J]. 经济问题探索, 2016(3): 178-184.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,2000,,,Mitsch,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,2017,13,1329,Bonfanti,La commotion cérébrale dans le sport,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_70,2001,,3,Guthaus,"Mibench: A free, commercially representative embedded benchmark suite",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,,,,,,,,,"President’s Commission on Law enforcement and the Administration of Justice. (1967). The challenge of crime in a free society (pp. 187–209). Washington, Dc: U.S. Government Printing Office.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,,,,,,,,,Dewitt J. Lee P. (2003). “Clean Air and the Politics of Coal.” Issues in Science and Technology Winter 2003.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,1933,4,371,Kanellopoulos,,,,,"Kanellopoulos, P. K. (1933a). Η κοινωνιολογία και οι επί την γένεσην και διαμόρφωσιν της επιδράσαντες πολιτκοί παράγοντες: Εναρκτήριον Μάθημα [Sociology and the political factors contributing to its genesis and development: Inaugural lecture]. Αρχείον Φιλοσοφίας και Θεωρίας των επιστημών [Archive for Philosophy and Theory of Science], 4(4), 371–386.",12,12,N/A,N/A,No,,No,Yes,0
+ref_74,1984,,,White,Intra-industry trade adjustment and European industrial policies,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,,,,,,,,,"Dum&#233;nil G., L&#233;vy D. Le triangle infernal. Crise, mondialisation, financiarisation , Presses Universitaires de France, Paris, 1999. 297 r.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,(2000),79,1334,Mandal,Recent Indian earthquakes,,,,,10,10,N/A,N/A,No,,No,Yes,0
+ref_78,1975,64,437,Galambos,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_79,,,,,,,,,"World Health Organization (2007) Global surveillance, prevention and control of chronic respiratory diseases: a comprehensive approach",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,,,,,,,,, ,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,,,,,,,,,"Chen, Q. (2015). Research on Multi-Model Predictive Control Method for Four-Wheel Independent Drive Electric Vehicle System, Southeast University.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,2022,,21,Dissyake,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,2000,,127,C.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,1995,,,Cicioni,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,,,,,,,,,"CITB (2006a) Comparison between 2005/2006 & 2006/2007 CITB grants schemes rates & claiming methods. Retrieved April, 2007.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,,,,,,,,,"Fair JR, Steinmeyer MA, Penney WR, Crocker BB (2008) Gas absorption and gas-liquid system design. In: Green DW, Maloney JO (eds) Perry’s chemical engineers’ handbook, 8th edn. McGraw-Hill, New York (Section 14)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,2021,9,1055,Jahn,,,,,"Jahn, K. et al. Detection of SARS-CoV-2 variants in Switzerland by genomic analysis of wastewater samples. medRxiv 9, 1055 (2021).",20,20,N/A,N/A,No,,No,Yes,0
+ref_89,2006,,,Ramiro,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_90,,,,,,,,,"Harti AB, Christianto DH, Nabillah R, Oktavia M. Prediction of extreme sea water waves at ancol beach using ID3 algoritma algorithm. J Intell Decis Support Syst (IDSS). 2022;5(2):64–72.",10,10,N/A,N/A,No,,No,Yes,0
+ref_91,1939,6,3,Alexandroff,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_93,2024,,,Yang,A fingerprint for large language models,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,1893,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_95,,,,,,,,,"Van den Berg, P. (2011). Spending Reviews, presentation to OECD Performance forum, Paris, November",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_96,,,,,,,,,"Şahin, İ. (2011). Development of Survey of Technological Pedagocial and Content Knowledge (TPACK). The Turkish Online Journal of Educational Technology, 10(1), 97-105.",7,7,N/A,N/A,No,,No,Yes,0
+ref_97,1967,66,161,A.,Studies in the foliose red algae of the Pacific coast. II,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_98,2001,,,Sambrook,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,,,,,,,,,"National Standard of the People's Republic of China, GB/T 5009.35–1996, Method for Determination of Synthetic Colour in Foods, 1996.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,1995,,,Wu,,,,,"Wu, J. (1995). The Ten-Year Road: The Days with Hu Yaobang (Shinian de Lu: He Hu Yaobang Xianchu de Rizi). Jingbao Wenhua Qiye Inc.",N/A,N/A,N/A,N/A,No,,No,No,0

@@ -1,0 +1,18 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2000,,,Schulter,,The ecology of adaptive radiation,,,,,0,,,No,,No,Yes,0
+b1,2010,,381,Losos,"Adaptive radiation: the interaction of ecological opportunity, adaptation, and speciation",,,,,,0,,,No,,No,Yes,0
+b10,2016,,2016,Kuśmierska,New insights into the effects of several environmental parameters on the relative fitness of a numerically dominant class of evolved niche specialist,,,,,22,22,,21,No,,No,Yes,0
+b12,2009,,23,Berg,Fluid interfaces and capillarity,,,,,16,16,,,No,,No,Yes,0
+b14,2016,,3,Moshynets,Viewing biofilms within the larger context of bacterial aggregations,,,,,22,22,,21,No,,No,Yes,0
+b15,2014,675432,,Spiers,"A mechanistic explanation linking adaptive mutation, niche change, and fitness advantage for the wrinkly spreader",,,,,22,22,,21,No,,No,Yes,0
+b20,2015,4,e07074,Lind,Experimental evolution reveals hidden diversity in evolutionary pathways,,,,,22,22,,21,No,,No,Yes,0
+b46,1954,44,301,King,Two simple media for the demonstration of pyocyanin and fluorescin,,,,,11,11,,7,No,,No,Yes,0
+b47,1989,,,Sambrook,,"Laboratory Manual A. Molecular Cloning. A Laboratory Manual, 2nd Edition",,,,,0,,,No,,No,Yes,0
+b52,1993,,75,Berg,Movement of self-propelled objects,,,,,16,16,,,No,,No,Yes,0
+b53,2001,,348,Jørgensen,Life in the diffusive boundary layer,,,,,15,15,,,No,,No,Yes,0
+b56,May ,,,Ardré,Causes and biophysical consequences of cellulose production by Pseudomonas fluorescens SBW25 at the air-liquid interface,,,,,,0,,,No,,No,Yes,0
+b59,2002,,,Holmberg,,"Surfactants and Polymers in Aqueous Solution, 2nd",,,,,0,,,No,,No,Yes,0
+b70,2013,,,Spiers,Bacterial evolution in simple microcosms,,,,,,0,,,No,,No,Yes,0
+b80,2005,,323,Brenner,,"Bergy's manual of systematic bacteriology, 2nd",,,,16,16,,,No,,No,Yes,0
+b86,2017,,125,Fechhner,Limitations of biosurfactant strength produced by bacteria,,,,,,0,,,No,,No,Yes,0
+b91,2018,4,171,Jilal,A new equation between surface tension and solubility parameters of cellulose derivatives depending on Ds: application on cellulose acetate,,,,,,0,,,No,,No,Yes,0

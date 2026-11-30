@@ -1,0 +1,15 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b7,2004,,,Dürr,,The greenhouse effect in the Alps by models and observations,,,,,0,,,No,,No,Yes,0
+b10,2007,,137,Forster,Changes in atmospheric constituents and in radiative forcing,,,,,21,21,,20,No,,No,Yes,0
+b11,1987,,,Gilbert,,Statistical Methods for Environmental Pollution Monitoring,,,,,0,,,No,,No,Yes,0
+b15,2018,129,,Gröbner,"The 2nd International Pyrgeometer Intercomparison, IPgC-II",,,,,,0,,,No,,No,Yes,0
+b18,2013,,,König-Langlo,,,,,,,0,,,No,,No,Yes,0
+b22,2000,,122,Marty,,"Surface radiation, cloud forcing and greenhouse effect in the Alps",,,,,0,,,No,,No,Yes,0
+b25,2005,WMO/TD-No. 1274,,McArthur,"Baseline Surface Radiation Network (BSRN), Operations Manual Version 2.1",,,,,17,17,,17,No,,No,Yes,0
+b35,1996,,786,Philipona,Measurements of the long-wave radiation budget in the Alps,,,,,17,17,,17,No,,No,Yes,0
+b48,2013,1531,672,Wacker,Trends in surface radiation and cloud radiative effect over Switzerland in the past 15 years,,,,,22,22,,21,No,,No,Yes,0
+b55,2005,,423,Wilcox,Theil-Sen Estimator,,,,,21,21,,21,No,,No,Yes,0
+b56,2009,114,D00D16,Wild,Global dimming and brightening: A review,,,,,22,22,,21,No,,No,Yes,0
+b58,2016,1810,090014,Wild,Changes in shortwave and longwave radiative fluxes as observed at BSRN sites and simulated with CMIP5 models,,,,,21,21,,21,No,,No,Yes,0
+b59,2017,1810,090012,Wild,New estimates of the Earth radiation budget under cloud-free conditions and cloud radiative effects,,,,,22,22,,21,No,,No,Yes,0
+b60,2006,1019 (Part II),,,,Activity Report,,,,,0,,,No,,No,Yes,0

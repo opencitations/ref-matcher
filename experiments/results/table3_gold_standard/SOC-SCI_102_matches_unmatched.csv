@@ -1,0 +1,33 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,1994,,,Ani,,"Yurugu: an African-centered critique of European culture, thought and behavior",,,,,0,,,No,,No,Yes,0
+b1,2014,7,32,Azibo,The Azibo Nosology II: Epexegesis and 25th anniversary update: 55 culture-focused mental disorders suffered by African descent people,,,,,7,7,,7,No,,No,Yes,0
+b2,1987,,,Asante,,The Afrocentric idea,,,,,0,,,No,,No,Yes,0
+b7,1999,,27,Brookins,Afrikan/Community psychology: Exploring the foundations of a progressive paradigm,,,,,,0,,,No,,No,Yes,0
+b8,1990,,,Clarke,African American historians and the reclaiming ofAfrican history,,,,,,0,,,No,,No,Yes,0
+b11,1998,,,Diallo,,Dombaafolee,,,,,0,,,No,,No,Yes,0
+b12,1997,,,Dzobo,,African proverbs,,,,,0,,,No,,No,Yes,0
+b15,1991,,,Jones,"Racism, a cultural analysis of the problem",,,,,,0,,,No,,No,Yes,0
+b20,2002,,,Martin,,Spirituality and the black helping tradition,,,,,0,,,No,,No,Yes,0
+b22,1975,,,Mbiti,,Introduction to African religions,,,,,0,,,No,,No,Yes,0
+b23,1993,,,Mensah,,Rites of passage and initiation processes with Akan culture,,,,,0,,,No,,No,Yes,0
+b24,2005,96,,Mfuni,Counseling people to consciousness,,,,,,0,,,No,,No,Yes,0
+b25,1999,,,Moduka,,Affirming unity in diversity in education: healing with ubuntu,,,,,0,,,No,,No,Yes,0
+b26,2003,27,219,Moore,An Afrocentric approach to substance abuse treatment with adolescent African American males: two case examples,,,,,16,16,,,No,,No,Yes,0
+b28,2010,3,66,Myers,Refraiming mental health psychological well-being among persons of African descent: African/Black psychology meeting the challenges of fractured social and cultural realities,,,,,16,16,,,No,,No,Yes,0
+b29,1988,,,Myers,,An Afrocentric worldview: Introduction to an optimalpsychology,,,,,0,,,No,,No,Yes,0
+b30,1993,,,Nobles,,An African-centered model of prevention for African American youth at high risk,,,,,0,,,No,,No,Yes,0
+b31,1987,,,Nobles,,African American families,,,,,0,,,No,,No,Yes,0
+b32,1986,,,Nobles,,African psychology,,,,,0,,,No,,No,Yes,0
+b34,1999,,295,Nobles,Extended self: Rethinking the so-called Negro self-concept,,,,,21,21,,21,No,,No,Yes,0
+b35,2003,,,,,"Reviews to use, current literature reviews for the substance abuse professional",,,,,0,,,No,,No,Yes,0
+b38,2000,,,Schiele,,Human services and the Afrocentric paradigm,,,,,0,,,No,,No,Yes,0
+b39,1996,41,284,Schiele,Afrocentricity: An emerging paradigm in social work practice,,,,,,0,,,No,,No,Yes,0
+b41,2000,59,S9,Shadel,Current models of nicotine dependence: What is known and what is needed to advance understanding of tobacco etiology and youth,,,,,,0,,,No,,No,Yes,0
+b42,2003,,684,Shillington,"Adolescent substance abuse treatment outcome: The role of substance abuse problem severity, psychosocial, and treatment factors",,,,,8,8,,7,No,,No,Yes,0
+b44,2003,,,Stepteau-Watson,,Dating violence among African American adolescents: the risk andprotectivefactors,,,,,0,,,No,,No,Yes,0
+b45,2006,,,,,National survey on drug use and health,,,,,0,,,No,,No,Yes,0
+b48,2001,,446,Tolliver,African-centered spirituality in adult education classes,,,,,,0,,,No,,No,Yes,0
+b49,2013,,,,,Youth risk behavior surveillance,,,,,0,,,No,,No,Yes,0
+b50,2002,22,235,Wallace,Preventing substance abuse among African American children and youth. Race differences in risk factor exposure and vulnerability,,,,,16,16,,,No,,No,Yes,0
+b53,2004,39,654,Wright,Psychosocial correlates of substance use behaviors among African American youth,,,,,12,12,,,No,,No,Yes,0
+b54,1993,,,Zona,,The house of the heart is neverfull and otherproverbs of Africa,,,,,0,,,No,,No,Yes,0

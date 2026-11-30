@@ -1,0 +1,100 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_2,2011,37,944,Pollack,Neurophysiological and behavioral effects of procaine microinjections into the cockroach central complex,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_3,1981,,45,Achleitner,,,,,"ACHLEITNER, Paul M., op. cit., pp. 45–46",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,1992,57,21987,Registry,Availability of Public Health Assessment Guidance Manual; Notice,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,,,,,,,,,"R. Ellenblum, ‘Three Generations of Frankish Castle-building in the Latin Kingdom of Jerusalem’, in Autour de la premiere croisade: Actes du colloque de la Society for the Study of the Crusades and the Latin East, ed. M. Balard (Paris, 1996), pp. 517–51.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,1986,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,,,,,,,,,"Corley, M. F. V. (2015b). The Lepidoptera collections of deceased Portuguese entomologists. II. Entomologist’s Gazette, 66, 25-49.",10,10,N/A,N/A,No,,No,Yes,0
+ref_8,,,,,,,,,"Gupta, G.K., and Dixit, A. (2018). Simulation studies of CZT (S, Se) single and tandem junction solar cells towards possibilities for higher efficiencies up to 22%. arXiv.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,2005,105,7,Davis,Early vocal patterns in infants with varied hearing levels.,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_11,,,,,,,,,Mng. Sci. 1911 30/XI,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,1987,,,Dunn,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,2013,33,4411,Ying,Citric acid induces cell-cycle arrest and apoptosis of human immortalized keratinocyte cell line (HaCaT) via caspase- and mitochondrial-dependent signaling pathways,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_14,2019,29,,Birnbaum,"Intrinsic strain aging, Σ3 boundaries, and origins of cellular substructure in additively manufactured 316L",,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_15,,,,,,,,,"A. Ledoux,Les canaux semicirculaires (Ed.: Acta Medica Belgica, Bruxelles 1958).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,2000,96,22,Stankiewicz,Process intensification: transforming chemical engineering,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_17,1992,,19,J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,2011,25,55,Zahoor,Adsorption of Imidacloprid on powdered activated carbon and magnetic activated carbon,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,1988,,,Council,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,2008,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,2019,5,0571,H.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,,,10,Hostetler,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,,,,,,,,,"23) Abraham, D. P.; Reynolds, E. M.; Samman, E.; Jansen, A. N.; Dees, D. W., <i>Electrochim. Acta</i>, <b>51</b>, 502-510 (2005)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,1970,,,W.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,1993,,94,F.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,1964,,125,W,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,2012,,,Pai,,,,,"M. R. Pai , A. M.Banerjee , A. K.Tripathi and S. R.Bharadwaj , Functional Materials , Elsevier , London , 2012 , pp. 579–606",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,2018,,5,horcher,One size does not fit mobile: Designing usable security input on mobile devices,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,1995,,,S.J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,1993,,,S.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,2011,,,,The communication of uncertain scientific advice during natural hazard events.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,1972,,,A.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,,,,,,,,,CDC. Home Tests 2019. https://www.cdc.gov/hiv/testing/hometests.html,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,,,,V.,,,,,"V. MilanoviC and M.E. Zaghloul , "" Improved masking algorithm for chaotic communications systems,"" Electronics Letters , vol. 32 , no. 1, pp. 11--12, 1996. V. MilanoviC and M.E. Zaghloul, ""Improved masking algorithm for chaotic communications systems,"" Electronics Letters, vol. 32, no. 1, pp. 11--12, 1996.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,2013,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,1987,vol. I,,Lester,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_39,1986,51,838,Giannini,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_40,1980,,73,Hyde,Assessment of some methods of predicting creep deformations and life of components,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_42,,,,,,,,,"Yeşildağ Hasançebi, F., Koçak, G. , Köksal A, P. ve Seven, S. (2017). Öğrenme Amaçlı Yazmanın Modern Fizik Konularını Öğrenmede ve Öğrenciler Üzerinde Etkisi. Bayburt Eğitim Fakültesi Dergisi, Cilt:12, Sayı:24, 649-666",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,,,,,,,,,"The ETC Group. Extreme Genetic Engineering An Introduction to Synthetic Biology (The ETC Group, Ottawa, Canada, 2007). 
+                    http://www.etcgroup.org/upload/publication/602/01/synbioreportweb.pdf",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,2019,,,,Citizens’ Evaluations of the Public Sector: Evidence from Two Large-Scale Experiments,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,2024,,37,Chenaud,The French R&D Collaborative Project ISAC on Fast MSR dedicated to Actinides Transmutation,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,1972,80,85,Lind,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,1965,87,615,Nesis,,,,,"E. I. Nesis, Usp. Fiz. Nauk 87(4), 615 (1965) [Sov. Phys. Usp. 8, 883 (1965)].",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,2022,,,Nikolova,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,,,,,,,,,Software Intelligence CAST https://www.castsoftware.com. Zugegriffen: 15. Okt. 2021,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,1990,,729,E.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,,,,,,,,,"Petrovic, S., Osborne, M., and Lavrenko, V. (2010). Streaming first story detection with application to twitter. Proceedings of the Human Language Technologies: The 2010 Annual Conference of the North American Chapter of the Association for Computational Linguistics (HLT’10), Association for Computational Linguistics.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,2017,,,Rosentrater,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,2016,4,509,Sallam,The effect of attitude toward advertisement on attitude toward brand and purchase intention,,,,,18,18,N/A,N/A,No,,No,Yes,0
+ref_56,1910,,730,PLACE,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,,,,,,,,,The glass beak can be used several times by sealing on new bulbs.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,1967,20,82,Eisenlohr,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,2009,,61,adamiak,IEC 61850 communication networks and systems in substations: an overview for users,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,2013,,,Lin,Network in network,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,2015,,,M.,,,,,"Momin M. Malik, Hemank Lamba, Constantine Nakos, and Jürgen Pfeffer. 2015. Population Bias in Geotagged Tweets. In Ninth International AAAI Conference on Web and Social Media.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,1987,173,L15,Östreicher,,,,,"Östreicher R., Seifert W., Ruder H., Wunner G., 1987, A&A 173, L15",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,,,,,,,,,Duklas J. 2020. Micro-Credentials: Trends in credit transfer and credentialing. British Columbia Council on Admissions and Transfer.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,,,,,,,,,"M. Iqbal, M.A.S., M. Ahmad, Ageing effect on hardness and microstructure of Al-Zn-Mg alloys. Journal of Materials Science and Technology, 2000. 16(3): pp.319-322.",11,11,N/A,N/A,No,,No,Yes,0
+ref_65,2016,,,B.,,,,,"Neumayr, B., Schuetz, C. G., Jeusfeld, M. A., and Schrefl, M. Dual deep modeling: MLM with dual potencies and its formalization in F-Logic. SoSyM (2016).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_66,1987,,,Leahey,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,1977,Vol. 27,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,1994,,,dumke,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,1996,,,R.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,1993,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,2022,,,Borusyak,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,cited 2020 Oct 18,,,,Health Data Center (HDC). Noise-induced hearing loss.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,,,,,,,,,"Iqbal,   J. Qatu,   M.S. “Vibration of Three Piece Shaft System,” SAE Technical Paper  2009-01-2067 2009 10.4271/2009-01-2067",7,7,N/A,N/A,No,,No,Yes,0
+ref_76,2001,,,S.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,2021,,,,Developing and enhancing adherence to a telehealth ABA parent training curriculum for caregivers of children with autism.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,1977,11,275,Berglin,Mediastinoscopy in cancer of the oesophagus or cardia,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_79,,,,Service,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,,,,,,,,,"Hwang, H. K., et al. (2012). Security Engineering Report on Smart Grids. https://www.academia.edu/2908216/Security_Risk_Analysis_for_Smart_Grid",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,,,,,,,,,"Daniel T, Flammini F (2017) The intelligent railway system theory. Internationales Verkehrswesen 69.MAYSPEC, 38–40",11,11,N/A,N/A,No,,No,Yes,0
+ref_82,2008,9,,Maaten,Visualizing data using t-sne,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_83,2025,,,Negri,Toni Negri: Philosophy & Political Activism Have Always Been Embedded in My Life,,,,"Negri, Antonio
+
+. 2025. “Toni Negri: Philosophy & Political Activism Have Always Been Embedded in My Life.” In 
+Revolution 11/13
+. YouTube. https://www.youtube.com/watch?v=UZbKgODimUo (accessed October 8, 2025).",11,11,N/A,N/A,No,,No,Yes,0
+ref_84,,,,,,,,,"T. Bringmann, P.F. Depta, V. Domcke, K. Schmidt-Hoberg, Strong constraints on clustered primordial black holes as dark matter (2018). 
+                    arXiv:1808.05910
+                    
+                   [astro-ph.CO]",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,1972,,,Wet,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,2004,96,1283,Glymour,"Physician race and ethnicity, professional satisfaction, and work-related stress: results from the Physician Worklife Study.",,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_87,2014,,,Alexander,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,2002,,,R.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,1975,,,B.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_90,,,,,,,,,"Cameron I .. (ed.) (2013), EU Sanctions . Intersentia.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_91,0,,,gascón,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,2018,3,,X.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,1950,,169,Bainton,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_95,2002,,,Filho,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_96,2007,20,255,Łabanowski,,,,,"J. Łabanowski, Stress Corrosion Cracking Susceptibility of Dissimilar Stainless Steels Welded Joints, J. Achiev. Mater. Manuf. Eng., 2007, 20, p 255–258.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_97,1975,41,498,N.,Cytogenetics of cultivated bougainvilleas. Part 2. Pollination mechanism and breeding system,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_98,1952,,,1,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,1975,65,5,Fama,Short Term Interest Rates as Predictions of Inflation,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_100,2013,,105,H.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

@@ -1,0 +1,86 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_2,,,,,,,,,"AEPC: A Year in Review NYF 2069/70, Alternative Energy Promotion Centre,
+Ministry of Science, Technology and Environment, Government of Nepal, 1–74, 2012.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,,,,,,,,,"ARAI: Emission factor development for Indian vehicles, in: Air Quality
+Monitoring Project-Indian Clean Air Programme, The Automotive Research
+Association Of India, Pune, 1–94, 2007.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,,,,,,,,,"Bhari B.: Characterization of Roadside Air Pollution Levels in Kathmandu
+Valley, Master's Thesis, School of Environment, Resources and Development,
+Asian Institute of Technology, Thailand, 1–88, 2015.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,,,,,,,,,"Bhattarai, N. and Jha, A. K.: Commercial Sector Energy Demand Projections of
+Nepal for Sustainable Sectoral Energy Planning, J. Environ.
+Protect. Sustain. Dev., 1, 165–177, 2015.",11,11,N/A,N/A,No,,No,Yes,0
+ref_12,,,,,,,,,"CBS: National Census of Manufacturing Establishment
+(CME) 2006/07, National Planning Commission Secretariat, Central Bureau of Statistics,
+Kathmandu, 1–154, 2008.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,,,,,,,,,"CBS: National Population and Housing Census, 2011, National Report, National
+Planning Commission Secretariat, Central Bureau of Statistics, Kathmandu, 1–262,
+2012.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,,,,,,,,,"CBS: National Census of Manufacturing Establishment (CME) 2011/12, National
+Planning Commission Secretariat, Central Bureau of Statistics, Kathmandu, 7–126,
+June 2014.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,,,,,,,,,"DECP: District Climate and Energy Plan Reports, Multiscope Consultancy Pvt.
+Ltd., Kathmandu, 1–155, 2014.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,,,,,,,,,"Dhital, H. C. and Shakya, S. R.: Implication of Sustainable Low Carbon
+Transportation Development Strategy in Emerging City: A case of Kathmandu
+Valley, Proceedings of IOE Graduate Conference, 215–224, 2014.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,,,,,,,,,"DoTM: Details of Registration of Transport up to Fiscal Year 2046/47-070/71,
+Department of Transport Management, Kathmandu, p. 1, 2013.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,,,,,,,,,"DoTM: Details of Registration of Transport up to Fiscal Year 2046/47-073/74,
+Department of Transport Management, Kathmandu, p. 1, 2016.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,,,,,,,,,"Frenken K. and Gillet V.: Irrigation water requirement and water withdrawal
+by country, FAO AQUASTAT Reports, 1–263, 2012.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,,,,,,,,10.5194/gmd-11-369-2018,"Hoesly, R. M., Smith, S. J., Feng, L., Klimont, Z., Janssens-Maenhout, G.,
+Pitkanen, T., Seibert, J. J., Vu, L., Andres, R. J., Bolt, R. M., Bond, T.
+C., Dawidowski, L., Kholod, N., Kurokawa, J.-I., Li, M., Liu, L., Lu, Z.,
+Moura, M. C. P., O'Rourke, P. R., and Zhang, Q.: Historical (1750–2014)
+anthropogenic emissions of reactive gases and aerosols from the Community
+Emissions Data System (CEDS), Geosci. Model Dev., 11, 369–408,
+https://doi.org/10.5194/gmd-11-369-2018, 2018.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,,,,,,,,10.1016/j.atmosenv.2009.10.005,"Kim Oanh, N. T., Thiansathit, W., Bond, T. C., Subramanian, R., Winijkul,
+E., and Paw-Armart, Compositional characterization of PM&lt;span class=&quot;inline-formula&quot;&gt;&lt;sub&gt;2.5&lt;/sub&gt;&lt;/span&gt; emitted from
+in-use diesel vehicles, Atmos. Environ., 44, 15–22,
+https://doi.org/10.1016/j.atmosenv.2009.10.005, 2010.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,,,,,,,,,"MoAD: Statistical Information on Nepalese Agriculture 2011/12, Agri-Business
+Promotion and Statistics Division, Statistics Section, Ministry of
+Agricultural Development, Singha Durbar, Kathmandu, Nepal, 1–170, 2011.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,,,,,,,,,"MoCTCA: Nepal Tourism Statistics 2012, Ministry of Culture, Tourism and Civil Aviation,
+Planning and Evaluation Division, Statistical Section, Singha Darbar, Kathmandu, 1–117, 2013.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,,,,,,,,,"MoEST: Ambient Air Quality of Kathmandu Valley, Ministry of Environment,
+Science and Technology Singh Durbar, Kathmandu, 1–33, 2005.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,,,,,,,,,"MoF: Nepal Foreign Trade Statistics, Annual Report 2011/12, Ministry of
+Finance, Department of Customs, Kathmandu, available at: https://www.customs.gov.np/en/annual.html (last access: 27 April 2017), 2012.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,,,,,,,,,"MoF: Nepal Foreign Trade Statistics, Annual Report 2016/17, Ministry of
+Finance, Department of Customs, Kathmandu, 1–550, 2017.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,,,,,,,,,"NOC: Nepal Oil Corporation, available at:
+http://nepaloil.com.np/import?type=sales&amp;amp;offset=0&amp;amp;max=10,
+last access: 11 January 2019.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,,,,,,,,,"Notter, B. and Schmied, M.: Non-road energy consumption and pollutant
+emissions, Study for the period from 1980 to 2050, Federal Office for the
+Environment, Bern, Environmental studies no. 1519, 237 pp., 2015.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,,,,,,,,,"PACE Nepal: Baseline Study of Selected Sector Industries to Assess the
+Potentials for more Efficient use of Energy, PACE Nepal Pvt. Ltd.,
+Kathmandu, 1–220, 2012.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,,,,,,,,10.1016/j.atmosenv.2015.04.060,"Pokhrel, A. K., Bates, M. N., Acharya, J., Valentiner-Branth, P., Chandyo, R.
+K., Shrestha, P. S., Raut, A. K., and Smith, K. R.: PM2.5 in household kitchens
+of Bhaktapur, Nepal, using four different cooking fuels, Atmos.
+Environ., 113, 159–168, https://doi.org/10.1016/j.atmosenv.2015.04.060,
+2015.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,,,,,,,,10.5194/acp-17-6503-2017,"Shakya, K. M., Rupakheti, M., Shahi, A., Maskey, R., Pradhan, B., Panday,
+A., Puppala, S. P., Lawrence, M., and Peltier, R. E.: Near-road sampling of
+PM2.5, BC, and fine-particle chemical components in Kathmandu Valley,
+Nepal, Atmos. Chem. Phys., 17, 6503–6516,
+https://doi.org/10.5194/acp-17-6503-2017, 2017.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,,,,,,,,,"WECS: Energy Sector Synopsis Report, Nepal, Water Energy Commission
+Secretariat, 1–115, 2010.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,,,,,,,,,"WECS: Energy Data Sheet, Water Energy Commission Secretariat, 1–16, 2014.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,,,,,,,,10.1021/es302697h,"Weyant, C. L., Athalye, V., Ragavan, S., Rajarathnam, U., Lalchandani, D.,
+Maithel, S., and Bond, T. C.: Emissions from South Asian brick production,
+Environ. Sci. Technol., 46, 13531–13538, https://doi.org/10.1021/es302697h,
+2014.",21,21,N/A,N/A,No,,No,Yes,0
+ref_72,,,,,,,,,"World Bank: Diesel Power Generation: Inventories and Black Carbon Emissions
+in Kathmandu Valley, Nepal, The World Bank, 1–60, 2014.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,,,,,,,,10.1016/j.atmosenv.2015.07.014,"Zhang, Y., Yao, Z., Shen, X., Liu, H., and He, K.: Chemical characterization of
+PM2.5 emitted from on-road heavy-duty diesel trucks in China, Atmos.
+Environ., 122, 885–891, https://doi.org/10.1016/j.atmosenv.2015.07.014,
+2015.",N/A,N/A,N/A,N/A,No,,No,No,0

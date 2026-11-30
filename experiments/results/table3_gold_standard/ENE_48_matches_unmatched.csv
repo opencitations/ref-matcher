@@ -1,0 +1,44 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,1984,,,Lewis,,Computational Methods of Neutron Transport,,,,,0,,,No,,No,Yes,0
+b1,2003,,,,,"MCNP-A General N-Particle Transport Code, Version 5, Volume I: Overview and Theory",,,,,0,,,No,,No,Yes,0
+b2,2002,87,273,Brown,MCNP Version 5,,,,,20,20,,20,No,,No,Yes,0
+b3,2003,,,,,,,,,,0,,,No,,No,Yes,0
+b4,1985,,83,Hendricks,MCNP variance reduction overview,,,,,,0,,,No,,No,Yes,0
+b6,1982,41,308,Booth,Automatic Importance Estimation in Forward Monte Carlo Calculations,,,,,12,12,,,No,,No,Yes,0
+b7,1982,41,307,Hendricks,A Code-Generated Monte Carlo Importance Function,,,,,12,12,,,No,,No,Yes,0
+b8,1982,43,609,Booth,Deep Penetration by Monte Carlo,,,,,12,12,,,No,,No,Yes,0
+b10,1998,1,165,Evans,,An Enhanced Geometry-Independent Mesh Weight Window Generator for MCNP,,,,16,16,,,No,,No,Yes,0
+b11,1995,,,Van Riper,,Generation of a Monte Carlo Variance Reduction Map from a Deterministic Transport Calculation,,,,,0,,,No,,No,Yes,0
+b13,1966,,,Lewins,,Importance: The Adjoint Function. The Physical Basis of Variational and Perturbation Theory in Transport and Diffusion Problems,,,,,0,,,No,,No,Yes,0
+b16,1991,,,Lux,,Monte Carlo Particle Transport Methods: Neutron and Photon Calculations,,,,,0,,,No,,No,Yes,0
+b17,1958,2,315,Goertzel,Monte Carlo Methods in Quantum Problems,,,,,12,12,,,No,,No,Yes,0
+b21,1984,,,Greene,XSDRNPM-S: A One-Dimensional Discrete-Ordinates Code for Transport Analysis,,,,,,0,,,No,,No,Yes,0
+b22,2016,,,Rearden,,SCALE Code System,,,,,0,,,No,,No,Yes,0
+b25,1994,,,Williams,,A Fundamental Study of Contributon Transport Theory and Channel Theory Applications,,,,,0,,,No,,No,Yes,0
+b26,2009,,,Becker,,Hybrid Monte Carlo/Deterministic Methods for Deep-Penetration Problems,,,,,0,,,No,,No,Yes,0
+b27,1976,,,Williams,,The Concept of spatial channel theory applied to reactor shielding analysis,,,,,0,,,No,,No,Yes,0
+b29,2008,,,Seydaliev,,Contributon Theory for Shielding Analysis,,,,,0,,,No,,No,Yes,0
+b30,1997,1,67,Wagner,Automated Variance Reduction of Monte Carlo Shielding Calculations Using the Discrete Ordinates Adjoint Function,,,,,21,21,,21,No,,No,Yes,0
+b34,2002,,,Wagner,Automated Variance Reduction of Monte Carlo Shielding Calculations Using the Discrete Ordinates Adjoint Function,,,,,,0,,,No,,No,Yes,0
+b39,2007,97,595,Peplow,Advanced Variance Reduction Strategies for Optimizing Mesh Tallies in MAVRIC,,,,,12,12,,,No,,No,Yes,0
+b40,2007,97,630,Wagner,Forward-Weighted CADIS Method for Global Variance Reduction,,,,,15,15,,,No,,No,Yes,0
+b41,2009,,,Wagner,Forward-Weighted CADIS Method for Variance Reduction of Monte Carlo Calculations of Distributions and Multiple Localized Quantities,,,,,,0,,,No,,No,Yes,0
+b42,2010,103,342,Wagner,Forward-Weighted CADIS Method for Variance Reduction of Monte Carlo Reactor Analyses,,,,,15,15,,,No,,No,Yes,0
+b43,1993,,,Baker,,A ‘Local’ Exponential Transform Method for Global Variance Reduction in Monte Carlo Transport Problems,,,,,0,,,No,,No,Yes,0
+b46,2012,107,512,Peplow,Comparison of Hybrid Methods for Global Variance Reduction in Shielding Calculations,,,,,,0,,,No,,No,Yes,0
+b47,1997,,,Van Riper,,AVATAR Automatic Variance Reduction in Monte Carlo Calculations,,,,,0,,,No,,No,Yes,0
+b48,1994,,,Alcouffe,,"THREEDANT: A Code to Perform Three-Dimensional, Neutral Particle Transport Calculation",,,,,0,,,No,,No,Yes,0
+b52,1994,,,WALTERS,,A Nonlinear Positive Method for Solving the Transport Equation on Course [sic]Meshes,,,,,0,,,No,,No,Yes,0
+b54,2012,,,Peplow,,"Consistent Adjoint Driven Importance Sampling using Space, Energy and Angle",,,,,0,,,No,,No,Yes,0
+b55,2017,,,Munk,,FW/CADIS-Ω: An Angle-Informed Hybrid Method for Neutron Transport,,,,,0,,,No,,No,Yes,0
+b57,2018,,,Rowland,,Advanced Quadrature Selection for Monte Carlo Variance Reduction,,,,,0,,,No,,No,Yes,0
+b66,2011,,,Becker,A General Transform for Variance Reduction in Monte Carlo Simulations,,,,,,0,,,No,,No,Yes,0
+b68,2017,,,Kulesza,Performance Assessment of Cost-Optimized Variance Reduction Parameters in Radiation Shielding Scenarios,,,,,,0,,,No,,No,Yes,0
+b69,2018,,,Kulesza,,Cost-optimized Automated Variance Reduction for Highly Angle-dependent Radiation Transport Analyses,,,,,0,,,No,,No,Yes,0
+b70,2009,,,Mosher,Automated Weight-Window Generation for Threat Detection Applications Using ADVANTG,,,,,,0,,,No,,No,Yes,0
+b72,2013,,,Somasundaram,Implementation of Hybrid Variance Reduction Methods in a Multi Group Monte Carlo Code for Deep Shielding Problems,,,,,,0,,,No,,No,Yes,0
+b73,2004,,,Lucas,Applications of the 3-D Deterministic Transport Attila for Core Safety Analysis,,,,,,0,,,No,,No,Yes,0
+b75,2002,,,Alcouffe,,PARTISN Manual,,,,,0,,,No,,No,Yes,0
+b76,2013,,,Radulescu,,Dose Rate Analysis of As-Loaded Spent Nuclear Fuel Casks,,,,,0,,,No,,No,Yes,0
+b79,2010,,,Mosher,,A New Version of the ADVANTG Variance Reduction Generator,,,,,0,,,No,,No,Yes,0
+b80,2012,,,Bevill,,A New Source Biasing Approach in ADVANTG,,,,,0,,,No,,No,Yes,0

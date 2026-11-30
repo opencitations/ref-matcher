@@ -1,0 +1,6 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b6,2016,765,8,Giuliani,Development and characterization of carbon based electrodes from pyrolyzed paper for biosensing applications,,,,,16,16,,,No,,No,Yes,0
+b21,2010,27,175,Gonçalves,,,,,,,0,,,No,,No,Yes,0
+b41,2007,6,257,Raoof,,Int. J. Electrochem. Sci,,,,16,16,,,No,,No,Yes,0
+b57,2012,,,Oiv,,"Compendium of International Methods of Wine and Must Analysis, 2 International Organisation of Vine and Wine",,,,,0,,,No,,No,Yes,0
+b62,2018,,,Salim,,Development of sheet resistivity on silver nanoparticle filled epoxy for electronic packaging devices,,,,,0,,,No,,No,Yes,0

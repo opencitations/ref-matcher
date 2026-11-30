@@ -1,0 +1,4 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_13,2000,54,S14,Deuschl,The pathophysiology of essential tremor.,,,10.1212/WNL.54.4.14A,,21,21,N/A,N/A,No,,No,Yes,0
+ref_48,1998,,,Paxinos,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,2001,,,Sherman,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

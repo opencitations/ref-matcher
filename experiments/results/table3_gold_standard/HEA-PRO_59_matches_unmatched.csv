@@ -1,0 +1,2 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b5,2006,151,527,Shinoda,Long descending motor tract axons and their control of neck and axial muscles,,,,,20,20,,20,No,,No,Yes,0

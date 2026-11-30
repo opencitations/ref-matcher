@@ -1,0 +1,6 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b9,2014,,361,Li,Training itself: Mixed-signal training acceleration for memristor-based neural network,,,,,22,22,,21,No,,No,Yes,0
+b33,2016,132,1,Wu,Global Mittag-Leffler projective synchronization for fractional-order neural networks: an LMI-based approach,,,,,22,22,,21,No,,No,Yes,0
+b40,1999,198,,Podlubny,Other Methods for Solution of Fractional Order Equations,,,,,,0,,,No,,No,Yes,0
+b42,1988,,,Filippov,Differential equations with discontinuous right- hand side,,,,,,0,,,No,,No,Yes,0
+b43,1998,,,Edwards,,,,,,,0,,,No,,No,Yes,0

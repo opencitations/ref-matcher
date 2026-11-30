@@ -1,0 +1,9 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b3,2016,,,,,‘Census of Population 2016 – Preliminary Results,,,,,0,,,No,,No,Yes,0
+b7,1957,,,Festinger,,A Theory of Cognitive Dissonance,,,,,0,,,No,,No,Yes,0
+b9,2012,9,45,Gill,Developing a cultural responsiveness framework in healthcare systems: an Australian example,,,,,16,16,,,No,,No,Yes,0
+b10,1978,,,Glaser,,Theoretical Sensitivity: Advances in the Methodology of Grounded Theory,,,,,0,,,No,,No,Yes,0
+b11,1992,,,Glaser,,Basics of grounded theory analysis,,,,,0,,,No,,No,Yes,0
+b14,2010,6,1,Husband,Counter Narratives to Multiculturalism and the Assimilationist Drift In British Policy: Lessons from the Era of New Labour,,,,,,0,,,No,,No,Yes,0
+b18,2017,16,78,Mccalman,Organisational systems’ approaches to improving cultural competence in healthcare: a systematic scoping review of the literature,,,,,11,11,,,No,,No,Yes,0
+b24,2014,,,,,National standards for culturally and linguistically appropriate services in health and healthcare,,,,,0,,,No,,No,Yes,0

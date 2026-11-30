@@ -1,0 +1,30 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2018,,,Bansal,Recycle-GAN: Unsupervised Video Retargeting,,,,,,0,,,No,,No,Yes,0
+b2,2019,,,,,Real-time Facial Tracking,,,,,0,,,No,,No,Yes,0
+b3,1999,,187,Blanz,A morphable model for the synthesis of 3D faces,,,,,22,22,,21,No,,No,Yes,0
+b5,1998,,,Cootes,Active appearance models,,,,,,0,,,No,,No,Yes,0
+b6,2016,,,,,DI4D PRO System,,,,,0,,,No,,No,Yes,0
+b7,2017,,,,,Epic Games,,,,,0,,,No,,No,Yes,0
+b8,2018,arXiv:1706.00826,,Fu,Geometry-Consistent Generative Adversarial Networks for One-Sided Unsupervised Domain Mapping,,,,,21,21,,21,No,,No,Yes,0
+b9,2014,34,8:1,Fyffe,Driving High-Resolution Facial Scans with Video Performance Capture,,,,,22,22,,21,No,,No,Yes,0
+b10,2016,,,Gatys,Image Style Transfer Using Convolutional Neural Networks,,,,,,0,,,No,,No,Yes,0
+b11,2014,,,Goodfellow,Generative adversarial Nets,,,,,,0,,,No,,No,Yes,0
+b12,2019,arXiv:1901.03628,,Harley,Image Disentanglement and Uncooperative Re-Entanglement for High-Fidelity Image-to-Image Translation,,,,,22,22,,21,No,,No,Yes,0
+b13,,,,,,,,,,,0,,,No,,No,Yes,0
+b14,2017,,,Isola,Image-to-Image Translation with Conditional Adversarial Networks,,,,,,0,,,No,,No,Yes,0
+b15,2018,,,Kato,Neural 3D Mesh Renderer,,,,,,0,,,No,,No,Yes,0
+b16,2015,,2539,Tejas,Deep Convolutional Inverse Graphics Network,,,,,,0,,,No,,No,Yes,0
+b17,2017,,10 pages,Laine,Production-level facial performance capture using deep convolutional neural networks,,,,,22,22,,21,No,,No,Yes,0
+b20,,,,,,,,,,,0,,,No,,No,Yes,0
+b21,2018,,,Miyato,Spectral Normalization for Generative Adversarial Networks,,,,,,0,,,No,,No,Yes,0
+b22,2018,,,Mueller,GANerated Hands for Real-time 3D Hand Tracking from Monocular RGB,,,,,,0,,,No,,No,Yes,0
+b23,2008,,971,Nair,Analysis-by-Synthesis by Learning to Invert Generative Black Boxes,,,,,16,16,,,No,,No,Yes,0
+b25,2009,,,Saragih,Face alignment through subspace constrained mean-shifts,,,,,,0,,,No,,No,Yes,0
+b26,2017,,2 pages,Seymour,Meet Mike: Epic Avatars,,,,,22,22,,21,No,,No,Yes,0
+b27,2017,,,Tewari,MoFA: Model-Based Deep Convolutional Face Autoencoder for Unsupervised Monocular Reconstruction,,,,,,0,,,No,,No,Yes,0
+b28,2016,,,Thies,Face2Face: Real-Time Face Capture and Reenactment of RGB Videos,,,,,,0,,,No,,No,Yes,0
+b30,2018,,,,,,,,,,0,,,No,,No,Yes,0
+b31,2016,,,Wei,Convolutional Pose Machines,,,,,,0,,,No,,No,Yes,0
+b33,2013,,,Xiong,Supervised Descent Method and Its Applications to Face Alignment,,,,,,0,,,No,,No,Yes,0
+b34,2015,,,Yildirim,"Efficient Analysis-by-synthesis in Vision: A Computational Framework, Behavioral Tests, and Comparison with Neural Representations",,,,,,0,,,No,,No,Yes,0
+b35,2017,,,Zhu,Unpaired Image- to-Image Translation using Cycle-Consistent Adversarial Networks,,,,,,0,,,No,,No,Yes,0

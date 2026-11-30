@@ -1,0 +1,7 @@
+reference_id,article_title,matched_title,score,matched_doi,meta_id,query_type
+b4,ACS Sensors,Wearable Chemical Sensors: Present Challenges And Future Prospects,30,10.1021/acssensors.6b00250,https://w3id.org/oc/meta/br/06120291926,author_title
+b5,Adv. Mater,Phototransistors: Graphene/Organic Semiconductor Heterojunction Phototransistors With Broadband And Bi-directional Photoresponse (Adv. Mater. 49/2018),25,10.1002/adma.201870379,https://w3id.org/oc/meta/br/06103034821,author_title
+b10,Sensors,Ion-Specific Nutrient Management In Closed Systems: The Necessity For Ion-Selective Sensors In Terrestrial And Space-Based Agriculture And Water Management Systems,33,10.3390/s121013349,https://w3id.org/oc/meta/br/06140441213,author_title
+b17,Analyst,A Boubaker Polynomials Expansion Scheme (BPES) Related Analytical Solution To The Williams–Brinkmann Stagnation Point Flow Equation At A Blunt Body,27,10.1007/s10891-011-0513-9,https://w3id.org/oc/meta/br/061301166193,year_author_page
+b21,Angew. Chem. Int. Ed,Cover Picture: Diketopyrrolopyrrole-based Conjugated Polymers Bearing Branched Oligo(Ethylene Glycol) Side Chains For Photovoltaic Devices (Angew. Chem. Int. Ed. 35/2016),25,10.1002/anie.201605537,https://w3id.org/oc/meta/br/06240100806,author_title
+b28,Angew. Chem. Int. Ed,"Back Cover: Highly Ordered Self-Assembly Of Native Proteins Into 1D, 2D, And 3D Structures Modulated By The Tether Length Of Assembly-Inducing Ligands (Angew. Chem. Int. Ed. 36/2017)",25,10.1002/anie.201707041,https://w3id.org/oc/meta/br/06210103917,author_title

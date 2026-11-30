@@ -1,0 +1,4 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b7,1992,7,371,Tapley,K252a is a selective inhibitor of the tyrosine protein kinase activity of the trk family of oncogenes and neurotrophin receptors,,,,,,0,,,No,,No,Yes,0
+b23,2009,,,Tanramluk,,On the Origins of Enzyme Inhibitor Selectivity and Promiscuity: A Case of Study of Protein Kinase Binding to Staurosporine,,,,,0,,,No,,No,Yes,0
+b31,2014,2014,256310,González-Robles,Morphological Features and In Vitro Cytopathic Effect of Acanthamoeba griffini Trophozoites Isolated from a Clinical Case,,,,,21,21,,20,No,,No,Yes,0

@@ -9,6 +9,7 @@ Repository for a bibliographic reference matching tool designed to match referen
 - [Installation](#installation)
 - [Configuration](#configuration)
 - [Usage](#usage)
+- [Experiments of the paper](#experiments-of-the-paper)
 - [Workflow](#workflow)
 - [Scoring System](#scoring-system)
 - [Output Files](#output-files)
@@ -583,6 +584,17 @@ the wrong DOIs. The 10 and 18 points of the matcher's candidate are a choice, no
 measured. The output gets the columns `ref_points` and `ref_fields` (the fields
 that agree). On the June 2026 dump the part with a DOI went from 5,093,151 `high`
 to 4,724,025 and from 173,381 `to check` to 178,062.
+
+---
+
+## Experiments of the paper
+
+The folder [`experiments/`](experiments/README.md) holds the scripts and data behind the evaluation of the
+paper: the runs behind Tables 5-8 and the scripts that compute the tables, the random sample of 2,000
+references from the dump with the manual check of its matches, the check against the OpenCitations Index, the
+references that no matcher can link, and the runs at every threshold with and without `partial_ratio`. Its
+README says which script produces which table, under which conditions (commit of the tool, Meta 9.3.0 on a
+local QLever, GROBID 0.9.1), and how to regenerate each result.
 
 ---
 

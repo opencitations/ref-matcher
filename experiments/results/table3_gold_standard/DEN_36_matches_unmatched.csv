@@ -1,0 +1,6 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b3,2018,17,954,,"Global, regional, and national burden of migraine and tension-type headache, 1990-2016: a systematic analysis for the Global Burden of Disease Study 2016",,,,,12,12,,,No,,No,Yes,0
+b22,2008,61,344,Von Elm,STROBE Initiative. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies,,,,,16,16,,,No,,No,Yes,0
+b24,1975,25,229,Ainamo,Problems and proposals for recording gingivitis and plaque,,,,,,0,,,No,,No,Yes,0
+b29,2002,22,54,Hansen,Calcitonin gene-related peptide triggers migraine-like attacks in patients with migraine with aura,,,,,21,21,,21,No,,No,Yes,0
+b32,2017,89,9,Haririan,"Salivary Neuropeptides, Stress and Periodontitis",,,,,22,22,,21,No,,No,Yes,0

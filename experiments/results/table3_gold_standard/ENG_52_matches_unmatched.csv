@@ -1,0 +1,10 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b2,2005,,,Davies,,The Biological Basis of Wastewater Treatment,,,,,0,,,No,,No,Yes,0
+b3,1996,9,155,Drucker,Support vector regression machines,,,,,11,11,,,No,,No,Yes,0
+b5,2008,,,Henze,,Biological Wastewater Treatment,,,,,0,,,No,,No,Yes,0
+b6,2000,,,Henze,,"Activated Sludge Models ASM1, ASM2, ASM2d and ASM3",,,,,0,,,No,,No,Yes,0
+b7,2010,,,Hsu,,A practical guide to support vector classification,,,,,0,,,No,,No,Yes,0
+b9,2016,,11,Liu,Performance assessment of full-scale wastewater treatment plants based on seasonal variability of microbial communities via high-throughput sequencing,,,,,22,22,,21,No,,No,Yes,0
+b10,2015,,44,Muszynski,Long-term dynamics of the microbial community in a full-scale wastewater treatment plant,,,,,,0,,,No,,No,Yes,0
+b11,2002,,,Scholkopf,,"Learning with kernels: support vector machines, regularization, optimization, and beyond",,,,,0,,,No,,No,Yes,0
+b12,2014,,,Xu,Next-Generation Sequencing,,,,,,0,,,No,,No,Yes,0

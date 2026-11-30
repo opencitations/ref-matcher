@@ -1,0 +1,91 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,2013,4,896,Jafarzadeh,,,,,"Jafarzadeh L, Danesh A, Sadeghi M, Heybati F, Hashemzadeh M. Analysis of Relationship between Tumor Necrosis Factor Alpha Gene (G308A Polymorphism) with Preterm Labor. Int J Prev Med. 2013;4:896–901.",11,11,N/A,N/A,No,,No,Yes,0
+ref_2,1983,,,Uhlmann,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,1885,,,Aristotle,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,1994,,97,Copeland,Why value value?,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,1997,,,C.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,1902,,,Lange,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,2004,,,D.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,,,,,,,,,"Stanton J, Hirakawa K, McCloskey S (2019) Detecting image forgery based on color phenomenology. In: CVPR Workshops, pp 138–145",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,1962,145,351,Ya.,Synthesis and Physico Chemical Study of Oxygen Compounds in System MoO3MOOz,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,2007,,109,itzerott,Klassifizierung landwirtschaftlicher Fruchtarten,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_11,,,,,,,,,Soglashenie o poryadke uplaty i zachisleniya vyvoznyh tamozhennyh poshlin. (2010). [Agreement on the procedure for payment and crediting of export customs duties]. December 9.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,1986,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,,,,,,,,,"World Health Organization.
+                      Handbook for clinical management of dengue
+                      . Geneva: WHO Press, 2012, p. 4.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,2008,5,271,jiinyu,Study and Applications of Analytic Hierarchy Process [J],,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,1995,,,T.,,,,,"La Motta, T. (1995). Recognition: The quality way. Quality Resources.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,,,,,,,,,"Cosnac, Gabriel Jules, comte de,Les richesses du palais Mazarin. Correspondance inédite de M. de Bordeaux, ambassadeur en Angleterre. État inédit des tableaux et des tapisseries de Charles premier, mis en vente au palais de Somerset en 1650. Inventaire inédit dressé après la mort du cardinal Mazarin en 1661(Paris: Renouard, 1884, digitized by the Getty Research Institute)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,1986,108,5819,Grunwald,,,,,"E. Grunwald. J. Phys.Chem., 108, 5819 (1986).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,1993,68,557,Wiggins,,,,,"Wiggins R, Goyal M, Merritt S, Killen PD. Vascular adventitial cell expression of collagen I messenger ribonucleic acid in anti-glomerular basement membrane antibody-induced crescentic nephritis in the rabbit. Lab Invest 1993;68:557–565.",12,12,N/A,N/A,No,,No,Yes,0
+ref_20,2025,44,,Zhang,Optimized preparation and mechanical properties of high-entropy boride ceramics,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_21,2020,,,,Water insecurity compounds the global coronavirus crisis,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,2009,,,A,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,,,,,,,,,"Gannam, A., Phillips, H., 1993. Effects of temperature on growth of Oreochromis niloticus. In: Egna, H.S., McNamara, M., Bowan, J., Astin, N. (Eds.), Tenth Annual Administrative Report, Pond Dynamics/Aquaculture CRSP. Oregon State University, Corvallis, Oregon, pp. 136–142.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,1954,,215,Cuninghame,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,2013,D 87,104018,Larjo,,,,,"K. Larjo, D.A. Lowe and L. Thorlacius, Black holes without firewalls, Phys. Rev. D 87 (2013) 104018 [ arXiv:1211.4620 ] [ INSPIRE ].",22,22,N/A,N/A,No,,No,Yes,0
+ref_27,1954,97,653,Smolenskii,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,,,,,,,,,"Günther, Sven.  2007. “Das Regelungswerk der lex Iulia de vicesima hereditatium und seine Modifikationen in späterer Zeit.” In Pragmata: Beiträge zur Wirtschaftsgeschichte der Antike im Gedenken an Harald Winkel, edited by Sven Günther, Kai Ruffing, and Oliver Stoll, 74–88. Wiesbaden: Harrassowitz.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,1977,21,587,R.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,1529,,,Nifo,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,1984,27,232,,Performance characteristics of elliptical journal bearings in turbulent flow regime,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_33,,,,,,,,,"Sedgewick, Eve Kosofsky. The Coherence of Gothic Conventions. New York: Methuen, 1986",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,1970,,,Abragam,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,,,,,,,,,"Hu DJ Kane MA Heymann DL Transmission of HIV, hepatitis B virus, and other bloodborne pathogens in health care settings: a review of risk factors and guidelines for prevention Bulletin of the World Health Organization 1991 623 30",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,1826,12,306,P,A sketch of the most remarkable disease of the negroes of the southern states,,,,"P Tidyman, A sketch of the most remarkable disease of the negroes of the southern states. Phila J Med Phys Sci 12, 306–338 (1826).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,,,,,,,,,"Aufderheide, P. (1993). Media literacy: A report of the national leadership conference on media literacy. Aspen, CO: Aspen Institute. https://eric.ed.gov/?id=ED365294",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,1844–1855,,1,Migne,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,1975,,,Jackman,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,,,,,,,,,"Campo M., van, 1976. Patterns of pollen morphological variation within taxa // The Evolutionary Significance of the Exine / Eds Ferguson I.K., Muller J. L.: Academic Press. P. 125–137.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_48,,,,,,,,,MelvilleP.andMooneyR. J. Constructing diverse classifier ensembles using artificial training examples Proceedings of the 18th International Joint Conference on Artificial Intelligence IJCAI 2003 August 2003 505–510 2-s2.0-84880832861.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,,,,,,,,,Organization WH. The top 10 causes of death (fact sheet updated january 2017). 2018.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,2012,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,1995,67,1137,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,2015,,,Schwartz,,,,,"Schwartz, Barry. 2015. Why We Work. New York: Simon & Schuster.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,2023,102,150–162.,Rajan,The Gospel of Deglobalization,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_55,,,,,,,,,"Winarso, G., Budhiman, S., (2001). The potential application of remote sensing data for coastal study, Proc. 22nd. Asian Conference on Remote Sensing, Singapore. Available on: http://www.crisp.nus.edu.sg/~acrs2001 .",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,1978,170,60,K,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,1999b,,,Benjamin,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,1971,,,A.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,,,,,,,,,"Lázaros Guillamón, C.  2010. “El depósito irregular como herramienta para la prática cotidiana de negocios crediticios entre mujeres en la antigüeda romana. In Experiencias jurídicas e identidades femeninas, edited by R. Rodríguez López and M. Bravo Bosch, pp. 259–267. Madrid.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,2001,,,R.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,1973,97,23,W.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,2011,,,mell,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,2011,,3103,Schuettler,Fibre-selective recording from peripheral nerves using a multiple-contact cuff: report on pilot pig experiments,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_66,2012,,101,Ryan,,,,,"Ryan, L. (2012). Young Muslims in London: Gendered negotiations of local, national and transnational places. In W. Ahmad & Z. Sardar (Eds.), Muslims in Britain: Making social and political space (pp. 101–119). Routledge.",16,16,N/A,N/A,No,,No,Yes,0
+ref_67,2020,,,xiaoying,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,1995,,,Gaulin,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,1983,,,Kelley,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,1989,,194,Shirouzu,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,,,,,,,,,MSIG. Four Interesting Eid al-Adha Traditions in Southeast Asia. 2023.Accessed: 23 Jun 2025.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,2014,,,,The intergenerational transmission of inequality: maternal disadvantage and health at birth.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,2020,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,,,,,,,,,"Labor Policy Association (2001) “About LPA,” http://www.lpa.org/lpapublic/insideLSP/AboutLPA_index.htm.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_76,1987,,,J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,1926,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,1973,95,,Kerber,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_79,2007,6,,,Intellectual assets and international investment: A stocktaking of the evidence,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,2015,,,JS,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,1991,,,,Local extinction in a metapopulation context: an empirical evaluation.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,2007,,,Canada,,,,,"Parks Canada (2007b) Proposed Southern Strait of Georgia National Marine Conservation Area Reserve Feasibility Study: 2007 Marine Mixer Handout. Parks Canada, Ottawa",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,,,,,,,,,"Dwyer, Jim. 2010. Where the Wild Books are: A Field Guide to Ecofiction. Reno and Las Vegas: University of Nevada Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,2017,24,393,Karthikeyan,An emission analysis on the role of TiO2 additives in kusum oil methyl esters on working characteristics of CI engine,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_85,1968,,,Zea,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,1978,6,273,Cohen,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,,,,,,,,,Pau M. (2015) presented stlTools publishing mathworksweb. https://www.mathworks.com/matlabcentral/fileexchange/51200-stltools . Accessed 1 Oct 2016,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,,,,Organization,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_90,1977,,241,Kfouri,"Fracture 1978, Advances in Research on the Strength and Fracture of Materials Proceedings of Fourth International Conference on Fracture",,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_91,2016,,,Wilkinson,,,,,"Wilkinson, Kenton T. 2016. Spanish-language Television in the United States: Fifty Years of Development. New York: Routledge.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,1983,,9,T.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_93,,,,,,,,,"Reid, Thomas. An Inquiry into the Human Mind. Ed. Timothy Duggan. Chicago: The University of Chicago Press, 1970 [1764].",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,2003,,,gong,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_95,,,,Tsao,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_96,2017,02,52,Bin,A novel humidity control system for cultural relic showcase,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_97,,,,,,,,,"Informationen über weitere Jungen-bzw. Mädchen-Städte (über die in diesem Kapitel zusammengefassten hinaus) beschränken sich meist auf wechselnde Zahlenangaben, nur selten fallen Namen oder Adressen (einige in Brosse 1950a), nie wird Literatur genannt.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,2015,,,Brown,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,2015,,,,,,,,68. ONU. (2015). Rule-of-law Tools for Post-Conflict States. Archives. United Nations.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,,,,,,,,,"Jenkins JM, Drakeley AJ, Mathur RS, editors. The Management of Ovarian Hyperstimulation Syndrome. RCOG Green Top Guideline no.5. 2006.",N/A,N/A,N/A,N/A,No,,No,No,0

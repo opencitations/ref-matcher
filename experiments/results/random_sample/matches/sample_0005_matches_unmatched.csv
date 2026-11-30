@@ -1,0 +1,97 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,1923,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_2,,,,US,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,1998,9,825,Duvauferrier,,,,,"Duvauferrier R., Seka L.P., Rolland Y., Rambeau M., Le Beux P., Morcet N. The virtual university in medicine: context, concepts, specifications, users’ manual. J. Radiol. 1998; 9:825.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,1989,,233,J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,2015,14,,Vines,Tell Me a Story,,,,,10,10,N/A,N/A,No,,No,Yes,0
+ref_6,1984,6,828,Baker,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,2006,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,,,,,,,,,Moritz L. A. (1958) Grain-mills and Flour in Classical Antiquity. Oxford,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,2003,35,103,xie,Optimized design for mathematics morphology filter,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_11,1970,,xli,Duggan,An historical perspective,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_12,2023,,,Z.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,2002,,,Beevor,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,1980,49,51,Oudkerk,,,,,Oudkerk M (1980) Experimental determination of the optimal dose rate in enteroclysis. Diagn Imaging 49: 51–54,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,1990,61,299,Band,Mortality and cancer incidence in a cohort of commercial airline pilots,,,,,17,17,N/A,N/A,No,,No,Yes,0
+ref_16,,,,,,,,,"Andreau, J. et C. Virlouvet, dir. (2002) : L'information et la mer dans le monde antique, Rome.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,,,,,,,,,James SE Herman JL Durso LE et al. Early Insights: A Report of the 2022 U.S. Transgender Survey. National Center for Transgender Equality: Washington DC; 2024. Available from: https://transequality.org/sites/default/files/2024-02/2022%20USTS%20Early%20Insights%20Report_FINAL.pdf [Last accessed: February25 2025].,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,2019,,,Bellmann,,,,,"Bellmann H, Rutschmann F, Roesti C, Hochkirch A (2019) Der Kosmos Heuschreckenführer. Kosmos, Stuttgart",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,,,,,,,,,"Immel, A. and Witmore, M. (eds.) 2006 Childhood and children’ books in early modern Europe, 1550–1800, London.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,1986,,581,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,1998,25,896,EJ,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,2001,,,Esveld,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,2000,6,4848,Mendel,The angiogenesis inhibitor SU5416 has long-lasting effects on vascular endothelial growth factor receptor phosphorylation and function,,,,,10,10,N/A,N/A,No,,No,Yes,0
+ref_25,2010,,,Svarverud,,,,,"Svarverud, R. (2010). Individual self-discipline and collective freedom in the minds of Chinese intellectuals. In M. H. Hansen & R. Svarverud (Eds.), iChina. The rise of the individual in modern Chinese society. Nordic Institute of Asian Studies (NIAS).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,,,,,,,,,Sefain MJ. Hydrogen Aircraft Concepts and Ground Support: Cranfield University.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,,,,,,,,,"Greenwood, R.C., Franchi, I.A., Kearsley, A.T., Alard, O. The relationship between CK and CVchondrites: a single parent body source? (abstract). LPSC XXXV, #1664, 2004.",20,20,N/A,N/A,No,,No,Yes,0
+ref_28,1981,20,688,Srinivasan,The effect of steroidal and nonsteroidal anti-inflammatory agents on corneal re-epithe-lialization,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_29,,,,,,,,,"Jenkins, H. (2006). Convergence culture: where old and new media collide. New York: New York University Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,1971,61,2210,Migdal,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,2023,,,Momeni,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,,,,,,,,,"Bosson, James E. 1964. Modern Mongolian: a primer and reader. The Hague: Mouton & Co",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,1985,,,stein,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,2000,,223,,Bowling alone: America’s declining social capital,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,1994,,,Estèves,"Cartographie d'unités hydrologiques homogènes et modélisation hydrologique, exemple de l'expérience HAPEX Sahel",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,2022,524,,Santos,Quantifying tropical forest disturbances using canopy structural traits derived from terrestrial laser scanning,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_38,,,,,,,,,"Wischmeier, W.H., and Smith, D.D. (1978). Predicting Rainfall Erosion Losses: A Guide to Conservation Planning, Department of Agriculture, Science and Education Administration.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_39,1991,,,J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_40,,,,,,,,,"6. Makransky, G. and Petersen, G. (2019), ""Immersive virtual reality and learning: A meta-analysis"", Educational Psychology Review, Vol. 31, pp. 1-29, DOI: https://doi.org/10.1007/s10648-019-09470-5.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,2000,,69,Skirrow,Clinical aspects of Campylobacter infection,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,,,157,Cardozo,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,0,,,satsumata,Stress analysis of trench isolation structure I advanced bipolar LSIs,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,1953,,556,Putnam,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,,,,,,,,,"Rudolf I, king of Burgundy , Diplomata, ed. T. Schieffer , Die Urkunden der burgundischen Rudolfinger, Monumenta Germaniae Historica, with subseries: Regum Burgundiae e stirpe Rudolfina Diplomata et Acta, Munich (1977)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,,,,,,,,,"Taranushenko, S. (1924). Vіdchitna vistavka za 1923 rіk. [Report on the exhibition for 1923]. Museum of Ukrainian Art. Chervonyi shliah. Kharkiv. P. 12–24. (in Ukrainian)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,1971,28,25,A.,Myiasis caused by Wohlfahrtia magnifica (Schiner) in sheep on the Golan Heights,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_48,,,,,,,,,"Gilbert, Margaret. 1989. On Social Facts. Princeton, NJ: Princeton University Press",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,,,,,,,,,"Wormald, F. 1962: ‘An eleventh-century English psalter with pictures’, Walpole Society 38 ; reprinted in Wormald 1984",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,2007,,91,Fraiture,Chapter 3. Looking ahead to 2050: scenarios of alternative investment approaches,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,,37,632,,Some researches on anaerobic cultures with phosphorus. Cent. f,,,,"SELLARDS, A. W. 194 Some researches on anaerobic cultures with phosphorus. Cent. f . Bakt. Abt. I. 37 , 632 - 837 .",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,1981,102,411,Kohnken,"Apollo’s Retort to Envy’s Criticism (Two Questions of Relevance in Callimachus, Hymn 2, 105FF.)",,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_54,1996,,,Smith,Telematics applications for education and training: usability guide,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,1982,8,105,,Diagnosis and management of arrested hydrocephalus.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,,12,19,김남진,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,1934,,,fisher,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,2019,37,27,Uytterhoeven,The Added Value of Heat Pumps for Grid Stability via Demand Response,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,1960,,,Pauling,,,,,"L. Pauling, The Nature of the Chemical Bond, 3th ed. (Ithaca: Cornell Univ. Press, 1960).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,1976,,,Wright,Class boundaries in advanced capitalist societies,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,,,,,,,,,"Fidelity Funds (C-480/16), para. 71.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,2011,79,1,Manuel,,,,,"Manuel PD, Abd-El Barr MI, Thamarai Selvi S (2011) A novel trust management system for cloud computing IAAS providers. JCMCC J Comb Math Comb Comput 79(3):1–20",16,16,N/A,N/A,No,,No,Yes,0
+ref_63,1995,,,Gamble,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,1963,227,1122,panseri,on the precipitation process in almg alloys,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,1965,,,Le,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_66,1985,,259,Albrecht,,,,,"U. Albrecht, Products of slender modules, Abelian Group Theory, Oberwolfach 1985, Gordon and Breach (1987), 259–274.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,1965,,190,N.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,,,,,,,,,"Beale T, Heard S. Archetype Definition Language ADL 1.4. London: openEHR Foundation; 2008",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,,,,,,,,,"Menashy, Francine, and Zeena Zakharia. 2017. Investing in the Crisis: Private Participation in the Education of Syrian Refugees. Brussels: Education International.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,1971,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,1999,,153,Fenoglio-Preiser,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,1992,260,250,miller,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,,,,,,,,,"Museo italiano della ghisa, Storia dell’illuminazione, Origini e storia dell’illuminazione pubblica a Venezia,",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,2001,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,,,,,,,,,"Youman M., Mather N. Dyslexia laws in the USA: An update. Perspectives on Language and Literacy, 2015. Vol. 41, no. 4, pp. 10â18.",21,21,N/A,N/A,No,,No,Yes,0
+ref_76,,,,S.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,,,,,,,,,"So bspw. Maimonides, der es für einen „Wahnsinn“ hält, Gründe für die einzelnen Vorschriften ausfindig machen zu wollen. (zitiert bei M. Douglas, Reinheit und Gefährdung. Eine Studie zu Vorstellungen von Verunreinigung und Tabu, Frankfurt/ M. 1988, S. 62) Maimonides, der selbst Arzt gewesen ist, versuchte aber dennoch, den Speisegesetzen eine vernunftgeleitete physiologische Basis zuzuschreiben.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,,,,,,,,,Chief Registrar of Friendly Societies. (1894). Registrar report 1894. Chief Registrar of Friendly Societies.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_79,2015,,,lafoucriere,Ogssim: Open generic data storage systems simulation tool,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,1968,,,Vinson,,,,,"Vinson, L.J., Choman, B.R. Singer, E.J., Borselli, V.F.: Route of penetration of allergens through guinea pig skin. In: Joint Conference on Cosmetic Sciences. Washington, D.C.: Toilet Goods Ass. (1968).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,1650,,,Rocchi,dizionario ottomano di,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,2021,,,,"Proposal to list chlorinated paraffins with carbon chain lengths in the range C14-17 and chlorination levels at or exceeding 45 per cent chlorine by weight in Annexes A, B and/or C to the Stockholm Convention on Persistent Organic Pollutants",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,2000,,,JA,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,,,,,,,,,"Bion W.R. (1967). Réflexion faite. PUF, Paris, 1983.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,1996,9,1,Okuguchi,,,,,"Okuguchi K, Yamazaki T (1996) Two-stage Cournot oligopolies with industry-wide externalities. Seoul J Econ 9(1):1–16",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,,,,,,,,,"Frasier, P.S., Page, K.J. (2000). Water Body Detection and Delineation with Landsat TM Data, Photogrammetric Engineering & Remote Sensing, Vol. 66, No. 12, December 2000, pp. 1461-1467.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,,,,,,,,,"Höher, Dagmar. “The Composition of Music Hall Audiences.” Music Hall: The Business of Pleasure, edited by Peter Bailey, Open UP, 1986, pp. 73–92. quod.lib.umich.edu/cgi/t/text/text-idx?c=acls;idno=heb00972.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,1987,38,666,RS,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,1992,46,251,S.,"Altitudinal change in plant endemism, species turnover, and diversity on Isla Santa Cruz, the Galápagos Islands",,,,,3,3,N/A,N/A,No,,No,Yes,0
+ref_90,1954,,,Playfair,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_91,2013,,,Lin,Relation of body mass index to mortality among patients with percutaneous coronary intervention in the drug-eluting stent era: a systematic review and meta-analysis,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,1956,XIII,46,SeegestrÄle,,,,,"SeegestrÄle, G. S. (1956). The TvÄrminne excursion: a confrontation with the Brackish Baltic. — Congr. int. Limnol. XIII. Helsinki (1956), p. 46–72.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_93,1995,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,2008,,,Hall,,,,,"S. Hall, S. Winlow and C. Ancrum (2008) Criminal Identities and Consumer Culture. Cullompton: Willan; Z. Bauman (2011) ‘Interview: Zygmunt Bauman on the UK Riots’, Social Europe Journal, 15 August 2011, available online at: http://www.social-europe.eu/2011/08/interview-zygmunt-bauman-on-the-uk-riots/>. There are also echoes here of the classical strain theory proposed by Robert Merton and its radical reinterpretation by",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_95,,,,,,,,,"Carpenter, S. R., Chapin III, F. S., Crépin, A.,",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_96,1965,,,A.,,,,,"Papoulis A., Probability, Random Variables and Stochastic Processes (McGraw-Hill, New York, 1965).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_97,,,,,,,,,"Edelman T (1970) Dune erosion during storm conditions. Proceedings of the 12th international conference. Coastal Eng, ASCE, pp 1305",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,2011,23,38,Tian,Research of MM algorithm in flying object passive tracking,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_99,2000,,,Henrichsen,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,1978,,57,DelGiudice,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

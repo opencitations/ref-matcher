@@ -1,0 +1,5 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_4,2015,4,S3044,Costa,A paper-based electrochemical sensor using inkjet-printed carbon nanotube electrodes,,,10.1149/2.0121510jss,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,2016,765,8,Giuliani,Development and characterization of carbon based electrodes from pyrolyzed paper for biosensing applications,,,10.1016/j.jelechem.2015.07.055,,16,16,N/A,N/A,No,,No,Yes,0
+ref_58,2012,2,,OIV,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,2018,,,Salim,Development of sheet resistivity on silver nanoparticle filled epoxy for electronic packaging devices,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

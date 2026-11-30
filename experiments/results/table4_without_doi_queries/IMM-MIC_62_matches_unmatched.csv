@@ -1,0 +1,2 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_47,2019,363,eaar6221,Dongen,A small-molecule fusion inhibitor of influenza virus is orally active in mice,,,10.1126/science.aar6221,,N/A,N/A,N/A,N/A,No,,No,No,0

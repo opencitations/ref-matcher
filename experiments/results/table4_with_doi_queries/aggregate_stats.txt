@@ -1,0 +1,49 @@
+Aggregate Processing Statistics
+==================================================
+Files processed: 95
+Total references: 4480
+Total matches: 2636
+Processing errors: 0
+Match percentage: 58.84%
+
+Coverage Breakdown:
+──────────────────────────────────────────────────
+References with DOI: 3566 (79.6%)
+References with title: 1866 (41.7%)
+References with author: 2799 (62.5%)
+References with year: 2871 (64.1%)
+References with volume: 2430 (54.2%)
+References with page: 2486 (55.5%)
+
+Field Match Statistics:
+──────────────────────────────────────────────────
+DOI matches: 2517 (70.6% of refs with DOI)
+Author exact matches: 2109 (75.3% of refs with author)
+Year exact matches: 2161
+Year adjacent matches (±1): 142
+Year total matches: 2303 (80.2% of refs with year)
+Title exact matches: 1529
+Title fuzzy matches: 154
+Title total matches: 1683 (90.2% of refs with title)
+Volume matches: 1911 (78.6% of refs with volume)
+Page matches: 2117 (85.2% of refs with page)
+
+Query Type Distribution:
+──────────────────────────────────────────────────
+  year_and_doi: 2392 (90.7%)
+  doi_title: 115 (4.4%)
+  author_title: 108 (4.1%)
+  year_volume_page: 11 (0.4%)
+  year_author_page: 7 (0.3%)
+  year_author_volume: 3 (0.1%)
+
+Field Contribution to Matches:
+──────────────────────────────────────────────────
+DOI: 95.5% of all matches
+Author: 80.0% of all matches
+Year: 87.4% of all matches
+Title: 63.8% of all matches
+Volume: 72.5% of all matches
+Page: 80.3% of all matches
+
+Timestamp: 2026-10-08T03:28:09.625706

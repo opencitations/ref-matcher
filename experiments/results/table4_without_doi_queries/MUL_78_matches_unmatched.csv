@@ -1,0 +1,15 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_3,2007,22,161,Jiang,,,,,"Jiang, L. P. et al. Estimation of Grassland Ecosystem Services Value of China Using Remote Sensing Data. Journal of Natural Resources 22, 161–170 (2007).",7,7,N/A,N/A,No,,No,Yes,0
+ref_6,,,,,,,,,"Rizou, M., Sumner, D. M. & Nnadi, F. Evapotranspiration Parameterizations at a Grass Site in Florida, USA. Eos Transactions of the American Geophysical Union (2007).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,,,,,,,,,"Shiba, S. S. T. & Apan, A. Analysing the effect of drought on net primary productivity of tropical rainforests in Queensland using MODIS satellite imagery (2011).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,,,,,,,,,"Niu, S. W. & Li-Bang, M. A. Effect of overgrazing on grassland desertification in Maqu County. Acta Ecologica Sinica (2008).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,,,,,,,,,"McMahon, Thomas, A. & Arenas, D. Methods of computation of low streamflow (UNESCO, 1982).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,2007,27,408,Bernstein,,,,,"Bernstein, L. et al. Climate Change 2007 - Synthesis Report. Environmental Policy Collection 27, 408 (2007).",11,11,N/A,N/A,No,,No,Yes,0
+ref_30,,,,,,,,,"Dungan, J. L., Ganguly, S., Melton, F. S., Shupe, J. W. & Nemani, R. R. In Agu Fall Meeting.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,,,,,,,,,"Chen, T. Global-scale analysis of the carbon cycle sensitivity to drought on annual scales (2010).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_38,2008,23,387,Shi-Sheng,,,,,"Shi-Sheng, K. E. The Limited Types of Photosynthesis of Rhododendron fortunei under Soil Drought Stress. Journal of Yunnan Agricultural University 23, 387–391 (2008).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,,,,,,,,,"Bates, B. C., Kundzewicz, Z. W., Wu, S. & Palutikof, J. P. 2008: Climate Change and Water. Technical Paper of the Intergovernmental Panel on Climate Change, IPCC Secretariat (2008).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,,,,,,,,,"Piao, S. L., Fang, J. Y. & Guo, Q. H. Application of CASA model to the estimation of Chinese terrestrial net primary productivity. Vol. 25 (2001).",10,10,N/A,N/A,No,,No,Yes,0
+ref_54,,,,,,,,,"Heim, R. R., Jr. Drought indices: A review. Drought: A Global Assessment. (2000).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,,,,,,,,,"Palmer, W. Meteorological drought. U.s.department of Commerce Weather Bureau Research Paper (1965).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,,,,,,,,,"Kendall, M. G. Rank correlation measures (1975).",N/A,N/A,N/A,N/A,No,,No,No,0

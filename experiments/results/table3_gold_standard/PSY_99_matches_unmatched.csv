@@ -1,0 +1,5 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2013,,,,,,,,,,0,,,No,,No,Yes,0
+b2,1995,,,Baron-Cohen,,Mindblindness,,,,,0,,,No,,No,Yes,0
+b14,2017,,,Mitchell,Mindreading as a transactional process: Insights from autism,,,,,,0,,,No,,No,Yes,0
+b21,2017,,,Sasson,First impressions of adults with autism improve with diagnostic disclosure and increased autism knowledge of peers,,,,,,0,,,No,,No,Yes,0

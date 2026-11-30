@@ -1,0 +1,33 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2017,,,Rosa,,,,,,,0,,,No,,No,Yes,0
+b2,,,143,Cohn,,"An Overview of ARL Directors, 1933-1973",,,,21,21,,,No,,No,Yes,0
+b3,Apr.,50,614,Parsons,"How Have They Changed? Characteristics of Research Library Directors, 1958 and 1973",,,,,,0,,,No,,No,Yes,0
+b4,,,614,Parsons,,How Have They Changed,,,,,0,,,No,,No,Yes,0
+b5,,,141,Cohn,,"An Overview of ARL Directors, 1933-1973",,,,21,21,,,No,,No,Yes,0
+b6,,,141,Cohn,,"An Overview of ARL Directors, 1933-1973",,,,21,21,,,No,,No,Yes,0
+b9,,,340,Moran,,Career Patterns of Academic Library Directors,,,,20,20,,,No,,No,Yes,0
+b10,1985,11,9,Mech,Small College Library Directors of the Midwest,,,,,11,11,,,No,,No,Yes,0
+b12,1980,41,112,Maag,Design of the Library Director Interview: The Candidate's Perspective,,,,,12,12,,,No,,No,Yes,0
+b14,,,226,Olsgaard,,Post-MLS Educational Requirements for Academic Librarians,,,,21,21,,,No,,No,Yes,0
+b15,,,613,Parsons,,How Have They Changed?,,,,,0,,,No,,No,Yes,0
+b18,,,226,Olsgaard,,Post-MLIS Educational Requirements for Academic Librarians,,,,,0,,,No,,No,Yes,0
+b20,1997,,38,Hatcher,Succession Paths for Academic Library Directors,,,,,22,22,,21,No,,No,Yes,0
+b21,,,38,Hatcher,,Succession Paths for Academic Library Directors,,,,21,21,,,No,,No,Yes,0
+b22,,,38,Hatcher,,Succession Paths for Academic Library Directors,,,,21,21,,,No,,No,Yes,0
+b24,,,404,Mccracken,,The Presence of the Doctorate among Small College Library Directors,,,,21,21,,,No,,No,Yes,0
+b26,2011,72,289,Huisman,Lifelong Learning: Moving beyond the Library Degree,,,,,11,11,,,No,,No,Yes,0
+b27,,,289,Huisman,,Lifelong Learning,,,,,0,,,No,,No,Yes,0
+b28,,,289,Huisman,,Lifelong Learning,,,,,0,,,No,,No,Yes,0
+b29,1991,,,Aufderhaar,,Educational Requirement beyond the MLS for Academic Librarians in 1990,,,,,0,,,No,,No,Yes,0
+b30,2000,,,George,,Systems and Procedures Exchange: The MLIS Hiring Requirement,,,,,0,,,No,,No,Yes,0
+b32,,,122,Hernon,,University Library Directors in the Association of Research Libraries,,,,21,21,,,No,,No,Yes,0
+b33,,,130,,,Ibid.,,,,,0,,,No,,No,Yes,0
+b34,,,130,,,Ibid.,,,,,0,,,No,,No,Yes,0
+b35,,,130,,,Ibid.,,,,,0,,,No,,No,Yes,0
+b36,,,130,,,Ibid.,,,,,0,,,No,,No,Yes,0
+b37,2010,,15,Lewis,Academic Library Staffing: A Decade from Now,,,,,,0,,,No,,No,Yes,0
+b38,,,16,Lewis,,Academic Library Staffing,,,,,0,,,No,,No,Yes,0
+b39,,,17,Lewis,,Academic Library Staffing,,,,,0,,,No,,No,Yes,0
+b41,,,256,Farrell,,The Lifecycle of Leadership,,,,20,20,,,No,,No,Yes,0
+b42,2018,,,Smit,‘I Can’t Look at Hobbles and I Can’t Stand Fences’: The Evolving Education Needs for Libraries,,,,,,0,,,No,,No,Yes,0
+b43,,,158,Brunner,PhD Holders in the Academic Library: The CLIR Postdoctoral Fellowship Program,,,,,7,7,,,No,,No,Yes,0

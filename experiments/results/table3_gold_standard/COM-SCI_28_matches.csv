@@ -1,0 +1,8 @@
+reference_id,article_title,matched_title,score,matched_doi,meta_id,query_type
+b1,High-quality passive facial performance capture using anchor frames,High-quality Passive Facial Performance Capture Using Anchor Frames,24,10.1145/2010324.1964970,https://w3id.org/oc/meta/br/061701008010,author_title
+b4,Displaced dynamic expression regression for real-time facial tracking and animation,Displaced Dynamic Expression Regression For Real-Time Facial Tracking And Animation,25,10.1145/2601097.2601204,https://w3id.org/oc/meta/br/061601009775,author_title
+b18,Facial performance sensing head-mounted display,Facial Performance Sensing Head-Mounted Display,25,10.1145/2766939,https://w3id.org/oc/meta/br/061601009518,author_title
+b19,Deep appearance models for face rendering,Deep Appearance Models For Face Rendering,33,10.1145/3197517.3201401,https://w3id.org/oc/meta/br/061501011851,author_title
+b24,High-fidelity facial and speech animation for VR HMDs,High-fidelity Facial And Speech Animation For VR HMDs,25,10.1145/2980179.2980252,https://w3id.org/oc/meta/br/061501012268,author_title
+b29,FaceVR: Real-Time Gaze-Aware Facial Reenactment in Virtual Reality,FaceVR,25,10.1145/3182644,https://w3id.org/oc/meta/br/061501011936,year_author_volume
+b32,A Closed-Form Solution to Non-Rigid Shape and Motion Recovery,A Closed-Form Solution To Non-Rigid Shape And Motion Recovery,33,10.1007/s11263-005-3962-9,https://w3id.org/oc/meta/br/062602831202,author_title

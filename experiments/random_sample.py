@@ -12,8 +12,9 @@ its citing work ({"citing_work", "citing_work_doi", "reference"}); for the June 
 
 Sampling: to avoid reading the whole file, a random byte position is drawn and the line containing it is taken.
 A long line would be taken more often than a short one, so each line found is accepted with probability
-L_MIN / its length, which makes the sample uniform over the lines (the references). The seed is fixed (7): the
-same file gives the same sample. results/random_sample/ holds the sample of the paper (drawn on 8 October 2026).
+L_MIN / its length, which makes the sample uniform over the lines (the references). The seed is fixed (7, or the
+environment variable SEED): the same file gives the same sample. results/random_sample/ holds the sample of the
+paper (drawn on 8 October 2026); results/random_sample_2/ the second one (SEED=8), drawn to test the rules of rules.py.
 """
 import csv
 import glob
@@ -22,7 +23,8 @@ import os
 import random
 import sys
 
-L_MIN, PER_FILE, SEED = 120, 100, 7
+L_MIN, PER_FILE = 120, 100
+SEED = int(os.environ.get('SEED', 7))     # 7: the paper's sample; 8: the second sample (rules.py)
 
 
 def draw(src, n):

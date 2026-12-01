@@ -9,9 +9,11 @@
 
 below_26/ is the same check on the 219 matches that the sample adds going from threshold 26 down to 18: the best
 candidate under the threshold of each unmatched reference, from the run of run_thresholds.sh (best candidate,
-partial_ratio on, GROBID 0.9.1) of 30 November 2026, scoring at least 0.9 x 18 = 16.2. A match accepted at 26 by
-the tool is accepted at 26 by that run too (141 against 140, the extra one an early-stop difference), so the 140
-judgements and these 219 give the precision of every threshold. Five of the wrong ones are book reviews whose Meta
+partial_ratio on, GROBID 0.9.1) of 30 November 2026, scoring at least 0.9 x 18 = 16.2. Every match of the tool at 26
+is accepted at 26 by that run too, which has one more: sample_0013/ref_67, the right chapter with its DOI (correct,
+EXTRA_AT_26 below). In one case the run picks another record of the same work (sample_0011/ref_34: the record with
+the DOI instead of a duplicate without it; both correct). So, with the best candidate, 138 of 141 are correct at 26,
+and these 219 give the precision of every threshold below. Five of the wrong ones are book reviews whose Meta
 record carries the reviewed book's title and author (checked on Crossref).
 
 judgements.csv has one row per match, in the order of side_by_side.txt (n), with the judgement given by reading
@@ -34,6 +36,7 @@ from common import RESULTS, wilson
 SAMPLE = os.path.join(RESULTS, 'random_sample')
 OUT = os.path.join(RESULTS, 'manual_check')
 META_API = 'https://api.opencitations.net/meta/v1/metadata/omid:br/'
+EXTRA_AT_26 = 1   # correct matches at 26 of the best-candidate run that the tool (early stop) did not accept
 
 
 def matches():
@@ -114,11 +117,12 @@ def summary():
     print('by score: ' + ', '.join(f"{s}: {sum(r['score'] == s for r in added)} matches, "
                                    f"{sum(r['score'] == s and r['judgement'] == 'wrong' for r in added)} wrong"
                                    for s in ('22', '21', '20', '19', '18', '17')))
-    print('precision at each threshold (the 140 plus the added matches scoring at least 0.9 x threshold), '
-          'any record of the right work:')
+    print(f'precision at each threshold, best candidate ({n + EXTRA_AT_26} matches at 26, plus the added ones scoring at '
+          'least 0.9 x threshold), any record of the right work:')
     for t in (26, 24, 22, 20, 18):
         sel = [r for r in added if float(r['score']) >= 0.9 * t]
-        k, m = n - wrong + sum(r['judgement'] != 'wrong' for r in sel), n + len(sel)
+        k = n - wrong + EXTRA_AT_26 + sum(r['judgement'] != 'wrong' for r in sel)
+        m = n + EXTRA_AT_26 + len(sel)
         print(f'  {t}: {k}/{m} {wilson(k, m)}')
 
 

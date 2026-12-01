@@ -54,6 +54,7 @@ references. Three files are named `SCI_26-28` instead of `COM-SCI_26-28`.
 | Matches already in the OpenCitations Index | `index_check.py` | `index_check_input.csv`, `index_check_140.csv` |
 | References without a DOI that no matcher can link | `unmatchable.py` | `unmatchable.txt` |
 | Every threshold on the random sample, with and without `partial_ratio` | `run_thresholds.sh`, `thresholds.py` | report written by the run |
+| Five rules against wrong matches below 24 points, frozen on 1 December 2026; their test on a second random sample (seed 8) | `rules.py`, `second_sample.sh` | `rules_first_sample/` (where they were written), `random_sample_2/`, `rules_second_sample/` |
 
 ## How to regenerate
 
@@ -76,7 +77,7 @@ python script/evaluation.py per_ref_metrics - --crossref_dir data/crossref_datas
 python tables.py                          # Tables 5-8 and the breakdown -> results/tables.txt
 python heldout_errors.py                  # wrong matches of the held-out, precision under three criteria
 python manual_check.py summary            # the 140 matches: 137 correct, 97.9% [93.9-99.3]; with the 219 below 26,
-                                          # precision 95.2% at 24, 85.3% at 22, 80.7% at 20, 79.1% at 18
+                                          # best candidate: 138/141 at 26, 95.2% at 24, 85.4% at 22, 80.7% at 20, 79.2% at 18
 python index_check.py summary             # 34 of the 137 correct matches already in the Index (24.8%)
 ```
 
@@ -112,6 +113,12 @@ python thresholds.py dump-rate <output folder of match_bulk.py --batches>
 
 # every threshold, with and without partial_ratio (batch matcher, Meta tables, GROBID 0.9.1)
 OUT=<folder> TABLES=<Meta tables> bash run_thresholds.sh
+
+# the rules: on the first sample (reproduces the numbers they were written with), then the second sample
+python rules.py evaluate results/random_sample results/rules_first_sample
+SRC=<no_doi_references.jsonl> OUT=<folder> TABLES=<Meta tables> bash second_sample.sh
+python rules.py side-by-side results/random_sample_2 <folder>/sample_2_best_candidate results/rules_second_sample
+python rules.py evaluate results/random_sample_2 results/rules_second_sample      # after judging every match
 ```
 
 ## The results

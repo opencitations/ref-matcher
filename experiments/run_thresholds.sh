@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# The six runs of thresholds.py (held-out, the 914 references without a DOI, the random sample; with and without
-# partial_ratio), then the report. Each run is skipped if its output is complete: rerun after an interruption.
+# The runs of thresholds.py on the held-out, the 914 references without a DOI and the random sample: best candidate
+# with and without partial_ratio (one run each, every threshold), early stop at each threshold from 26 to 16 (one run
+# per threshold, partial_ratio on as in the tool); then the report. Each run is skipped if its output is complete: rerun after an interruption.
 #   OUT=<folder> TABLES=<Meta tables> bash experiments/run_thresholds.sh 2>&1 | tee -a thresholds.log
 # Variables: OUT (results folder), TABLES (Meta's Parquet tables, script/batch/export_meta_tables.sh), TMP (DuckDB
 # temporary files: a folder of its own, not shared with another run), GROBID_CONFIG (GROBID 0.9.1, as in the
@@ -29,6 +30,19 @@ for input in heldout without_doi sample; do
     (cd "$REPO" && nice -n 10 $PY script/batch/match_bulk.py "$IN" "$RUN" --tables "$TABLES" \
         --grobid-config "$GROBID_CONFIG" --grobid-batch 100 --grobid-threads "$GROBID_THREADS" --best-candidate \
         --min-candidate-score 14.4 --processes 4 --threads 4 --memory "$MEMORY" --temp "$TMP" $EXTRA)
+  done
+done
+for input in heldout without_doi sample; do
+  case $input in sample) IN=$HERE/results/random_sample ;; *) IN=$OUT/inputs/$input ;; esac
+  for t in 26 24 22 20 18 16; do
+    RUN=$OUT/${input}_early_stop_$t
+    if ls "$RUN"/*_matches.csv >/dev/null 2>&1 && [ "$(ls "$RUN"/*_matches.csv | wc -l)" -eq "$(ls "$IN"/*.json | wc -l)" ]; then
+      echo "   $input early stop $t: done"; continue
+    fi
+    echo "   $input early stop $t $(date)"
+    (cd "$REPO" && nice -n 10 $PY script/batch/match_bulk.py "$IN" "$RUN" --tables "$TABLES" \
+        --grobid-config "$GROBID_CONFIG" --grobid-batch 100 --grobid-threads "$GROBID_THREADS" --threshold "$t" \
+        --processes 4 --threads 4 --memory "$MEMORY" --temp "$TMP")
   done
 done
 (cd "$HERE" && python3 thresholds.py evaluate "$OUT")

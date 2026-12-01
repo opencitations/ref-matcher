@@ -4,7 +4,15 @@
                                           the OpenCitations Meta API (cached in meta_records.json) and writes
                                           side_by_side.txt: the reference and the Meta work, one under the other
     python manual_check.py summary        the judgements of judgements.csv: counts and precision with the 95%
-                                          Wilson interval, under the two criteria
+                                          Wilson interval, under the two criteria; then those of below_26/ and the
+                                          precision at each threshold from 24 to 18
+
+below_26/ is the same check on the 219 matches that the sample adds going from threshold 26 down to 18: the best
+candidate under the threshold of each unmatched reference, from the run of run_thresholds.sh (best candidate,
+partial_ratio on, GROBID 0.9.1) of 30 November 2026, scoring at least 0.9 x 18 = 16.2. A match accepted at 26 by
+the tool is accepted at 26 by that run too (141 against 140, the extra one an early-stop difference), so the 140
+judgements and these 219 give the precision of every threshold. Five of the wrong ones are book reviews whose Meta
+record carries the reviewed book's title and author (checked on Crossref).
 
 judgements.csv has one row per match, in the order of side_by_side.txt (n), with the judgement given by reading
 each case: correct; correct_record_without_doi (the right work, in a Meta record that has no DOI);
@@ -99,6 +107,19 @@ def summary():
         bands[('24-26' if s <= 26 else '27-30' if s <= 30 else '31-33'), r['judgement'] == 'wrong'] += 1
     print('\nby score: ' + ', '.join(f'{b}: {bands[b, False] + bands[b, True]} matches, {bands[b, True]} wrong'
                                       for b in ('24-26', '27-30', '31-33')))
+    added = list(csv.DictReader(open(os.path.join(OUT, 'below_26', 'judgements.csv'), encoding='utf-8')))
+    c2 = Counter(r['judgement'] for r in added)
+    print(f'\nBELOW 26: {len(added)} matches added between thresholds 26 and 18: ' +
+          ', '.join(f'{k} {c2[k]}' for k in ('correct', 'correct_record_without_doi', 'reprint_record', 'related_record', 'wrong')))
+    print('by score: ' + ', '.join(f"{s}: {sum(r['score'] == s for r in added)} matches, "
+                                   f"{sum(r['score'] == s and r['judgement'] == 'wrong' for r in added)} wrong"
+                                   for s in ('22', '21', '20', '19', '18', '17')))
+    print('precision at each threshold (the 140 plus the added matches scoring at least 0.9 x threshold), '
+          'any record of the right work:')
+    for t in (26, 24, 22, 20, 18):
+        sel = [r for r in added if float(r['score']) >= 0.9 * t]
+        k, m = n - wrong + sum(r['judgement'] != 'wrong' for r in sel), n + len(sel)
+        print(f'  {t}: {k}/{m} {wilson(k, m)}')
 
 
 if __name__ == '__main__':

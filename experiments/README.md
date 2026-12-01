@@ -50,6 +50,7 @@ references. Three files are named `SCI_26-28` instead of `COM-SCI_26-28`.
 | Wrong matches of the held-out in three groups | `heldout_errors.py` | `heldout_errors.csv` |
 | Random sample of 2,000 references from the dump | `random_sample.py` | `random_sample/` (sample, matches of the tool, citing works) |
 | Manual check of its 140 matches | `manual_check.py` | `manual_check/` (`judgements.csv`, `side_by_side.txt`, `meta_records.json`) |
+| Manual check of the 219 matches it adds from threshold 26 down to 18 | `manual_check.py` | `manual_check/below_26/` (same files) |
 | Matches already in the OpenCitations Index | `index_check.py` | `index_check_input.csv`, `index_check_140.csv` |
 | References without a DOI that no matcher can link | `unmatchable.py` | `unmatchable.txt` |
 | Every threshold on the random sample, with and without `partial_ratio` | `run_thresholds.sh`, `thresholds.py` | report written by the run |
@@ -74,7 +75,8 @@ python script/evaluation.py per_ref_metrics - --crossref_dir data/crossref_datas
 # from this folder
 python tables.py                          # Tables 5-8 and the breakdown -> results/tables.txt
 python heldout_errors.py                  # wrong matches of the held-out, precision under three criteria
-python manual_check.py summary            # the 140 matches: 137 correct, 97.9% [93.9-99.3]
+python manual_check.py summary            # the 140 matches: 137 correct, 97.9% [93.9-99.3]; with the 219 below 26,
+                                          # precision 95.2% at 24, 85.3% at 22, 80.7% at 20, 79.1% at 18
 python index_check.py summary             # 34 of the 137 correct matches already in the Index (24.8%)
 ```
 
@@ -135,6 +137,11 @@ OUT=<folder> TABLES=<Meta tables> bash run_thresholds.sh
 - `manual_check/judgements.csv`: the judgement of each of the 140 matches. The values are `correct`;
   `correct_record_without_doi`; `reprint_record` (the chapter in the record of a later reissue);
   `related_record` (an abstract of the article); `wrong`. Each judgement has a note.
+- `manual_check/below_26/judgements.csv`: the same scale for the 219 matches added between thresholds 26 and 18
+  (best candidate of the 30 November 2026 run of `run_thresholds.sh`). 72 are wrong: book reviews whose Meta
+  record carries the reviewed book's title and author, chapters of the cited book, datasets of the cited article,
+  and other works by the same author. 8 of the 89 matches at 22 points are wrong, 30 of the 76 at 21, and all 17
+  at 17-18.
 - `index_check_140.csv`: for each match, whether the Index already has the citation. The values are
   `present`, `citing_work_without_it` and `citing_work_absent`. The Index queried was that of 28 July 2026,
   which has the Crossref data of February 2026.

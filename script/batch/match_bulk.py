@@ -583,6 +583,7 @@ def main_batches(con, a, G, t0):
 
 
 def main():
+    global THRESHOLD, MIN_ACCEPT, BEST
     ap = argparse.ArgumentParser()
     ap.add_argument('input', help='folder of Crossref JSON, or with --batches the folder of prepare_dump.py')
     ap.add_argument('output')
@@ -608,16 +609,18 @@ def main():
                     help='no stop at the first candidate reaching 26: the one with the most points over all the '
                          'queries wins (like the threshold-1000 runs behind the paper\'s held-out table). '
                          'Without it the choice is the tool\'s')
+    ap.add_argument('--threshold', type=float, default=THRESHOLD,
+                    help='acceptance threshold (default 26, the tool\'s): a match from 0.9 x threshold; without '
+                         '--best-candidate the early stop is at the first candidate reaching it. The default '
+                         '--min-candidate-score becomes 0.9 x threshold')
     ap.add_argument('--no-title-partial-ratio', action='store_true',
                     help='title similarity without partial_ratio (changes results; see the tool\'s option)')
     ap.add_argument('--batch-size', type=int, default=20000,
                     help='JSON input only: references per batch (candidates and queries)')
     ap.add_argument('--chunk', type=int, default=2000, help='references per chunk of the scores (handed to the processes)')
     a = ap.parse_args()
-    if a.min_candidate_score is not None:
-        global MIN_ACCEPT
-        MIN_ACCEPT = a.min_candidate_score
-    global BEST
+    THRESHOLD = a.threshold                     # read by choose() and accepted(), also in the forked children
+    MIN_ACCEPT = a.min_candidate_score if a.min_candidate_score is not None else THRESHOLD * cfg.threshold_adjustment
     BEST = a.best_candidate
     cfg.title_partial_ratio = not a.no_title_partial_ratio      # M scores with this cfg
     t0 = time.time()

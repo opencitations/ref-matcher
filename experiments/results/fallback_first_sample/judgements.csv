@@ -1,0 +1,11 @@
+n,file,reference_id,meta_id,score,query_type,matched_doi,where,judgement,note
+1,sample_0001,ref_85,https://w3id.org/oc/meta/br/06601117056,21.0,author_title,10.1016/s0022-5347(05)64542-9,fallback 18 fallback 20 fallback 22,reprint_record,"1905 article, matched to its 2002 reprint as a classic in J Urol"
+2,sample_0004,ref_45,https://w3id.org/oc/meta/br/06303243598,21.0,author_title,10.1007/978-3-642-83123-2_4,fallback 18 fallback 20 fallback 22,wrong,"another work of Stein: Treatment of AVMs of the brain and spinal cord, chapter of 1988"
+3,sample_0007,ref_10,https://w3id.org/oc/meta/br/06020395656,21.0,author_title,,fallback 18 fallback 20 fallback 22,wrong,excerpt of the book in a 2015 anthology on Picabia
+4,sample_0008,ref_97,https://w3id.org/oc/meta/br/062202657726,21.0,author_title,10.4324/9780203991701,fallback 18 fallback 20 fallback 22,reprint_record,"1933 book, matched to the 2014 Routledge reissue"
+5,sample_0009,ref_66,https://w3id.org/oc/meta/br/061301964360,21.0,author_title,10.1201/9780203833445,fallback 18 fallback 20 fallback 22,related_record,"6th edition of 2015, matched to the 2007 edition"
+6,sample_0009,ref_98,https://w3id.org/oc/meta/br/06240426241,20.0,author_title,10.1109/tcst.2008.2011648,fallback 18 fallback 20 fallback 22,wrong,"PhD thesis, matched to a 2009 journal article of the author with another title"
+7,sample_0011,ref_34,https://w3id.org/oc/meta/br/062601283369,33.0,year_author_page,10.1093/oxfordjournals.cje.a035309,best 18 best 20 best 22 best 24 fallback 18 fallback 20 fallback 22 fallback 24 rules 18 rules 20 rules 22 rules 24,correct,right article with its DOI
+8,sample_0011,ref_93,https://w3id.org/oc/meta/br/06019752608,21.0,author_title,,fallback 18 fallback 20 fallback 22,wrong,excerpt of the book in an anthology (Hunter and Macalpine)
+9,sample_0013,ref_97,https://w3id.org/oc/meta/br/061901028618,19.0,author_title,10.1177/030802269906201104,fallback 18 fallback 20,wrong,"2001 instrument manual, matched to the 1999 journal article that presents an earlier version"
+10,sample_0018,ref_75,https://w3id.org/oc/meta/br/06803482557,21.0,author_title,10.1090/mmono/054,fallback 18 fallback 20 fallback 22,reprint_record,"Nauka 1978 book, matched to its English translation (AMS 2002)"

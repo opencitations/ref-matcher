@@ -48,6 +48,7 @@ USE_DOI = True                  # False: no DOI queries (like the tool's use_doi
 AUTHOR = 'http://purl.org/spar/pro/author'
 MIN_SPLIT = 2000                # below this many references a full memory is not split any more
 BEST = False                    # --best-candidate: no early stop, the candidate with the most points wins
+TOP = 0                         # --top-candidates: also keep the N best candidate works of each pass
 # Meta's tables (export_meta_tables.sh); tables exported before the English names are read too
 TABLES = {'authors': 'autori', 'titles': 'titoli', 'dates': 'date', 'volumes': 'volumi', 'pages': 'pagine',
           'doi': 'doi'}
@@ -312,15 +313,23 @@ def row(ref, k, q, br, name, start, title, D):
 
 def choose(ref, k, cand, D):
     """The tool's loop on one reference: queries in order, candidates in IRI order, the best replaced
-    only by a strictly higher one, stop at the first >= 26."""
+    only by a strictly higher one, stop at the first >= 26. With TOP (and BEST), b['top'] holds the TOP best
+    candidate works, each with its best row, in the order in which the loop would prefer them (b first)."""
     b = None
+    seen, n = {}, 0             # TOP: work -> (its best row, when that score was first reached)
     for q in QT:
         rows = [x for c in cand.get(q, []) if (x := row(ref, k, q, *c, D))]
         for x in sorted(rows, key=lambda x: x['br']['value']):   # QLever's order
             if x['score'] > (b['score'] if b else 0):
                 b = x
+            if TOP and x['score'] > 0:
+                w = x['br']['value']
+                if w not in seen or x['score'] > seen[w][0]['score']:
+                    seen[w], n = (x, n), n + 1
             if b and b['score'] >= THRESHOLD and not BEST:       # early stop (like the tool)
                 return b
+    if TOP and b:
+        b['top'] = [dict(x) for x, _ in sorted(seen.values(), key=lambda v: (-v[0]['score'], v[1]))[:TOP]]
     return b
 
 
@@ -504,8 +513,21 @@ COLUMNS_U = ['reference_id', 'best_score', 'score_original', 'score_after_grobid
 def write_csv(base, rows, refs, best1, best2, first=()):
     """<base>_matches.csv and <base>_matches_unmatched.csv like the tool. rows: [(index, {columns})],
     `first`: extra columns before reference_id. Written under a temporary name and then renamed, the
-    matches file last: if it exists, the batch is complete. Returns the matches written."""
+    matches file last: if it exists, the batch is complete. Returns the matches written.
+    With TOP also <base>_candidates.csv: the TOP best candidate works of each pass, rank 1 = the pass's best."""
     n = 0
+    if TOP:
+        with open(base + '_candidates.csv', 'w', newline='', encoding='utf-8') as c:
+            wc = csv.DictWriter(c, [*first, 'reference_id', 'pass', 'rank', 'score', 'meta_id', 'matched_doi',
+                                    'matched_title', 'query_type'])
+            wc.writeheader()
+            for i, col in rows:
+                for p, b in ((1, best1[i]), (2, best2.get(i))):
+                    for r, x in enumerate((b or {}).get('top', []), 1):
+                        wc.writerow({**col, 'pass': p, 'rank': r, 'score': x['score'], 'meta_id': x['br']['value'],
+                                     'matched_doi': ' '.join(x.get('all_dois', [])),
+                                     'matched_title': x.get('title', {}).get('value', ''),
+                                     'query_type': x['query_type']})
     with open(base + '_matches.csv.tmp', 'w', newline='', encoding='utf-8') as m, \
          open(base + '_matches_unmatched.csv.tmp', 'w', newline='', encoding='utf-8') as u:
         wm = csv.DictWriter(m, [*first, *COLUMNS_M])
@@ -583,7 +605,7 @@ def main_batches(con, a, G, t0):
 
 
 def main():
-    global THRESHOLD, MIN_ACCEPT, BEST
+    global THRESHOLD, MIN_ACCEPT, BEST, TOP
     ap = argparse.ArgumentParser()
     ap.add_argument('input', help='folder of Crossref JSON, or with --batches the folder of prepare_dump.py')
     ap.add_argument('output')
@@ -609,6 +631,10 @@ def main():
                     help='no stop at the first candidate reaching 26: the one with the most points over all the '
                          'queries wins (like the threshold-1000 runs behind the paper\'s held-out table). '
                          'Without it the choice is the tool\'s')
+    ap.add_argument('--top-candidates', type=int, default=0, metavar='N',
+                    help='with --best-candidate: also write <file>_candidates.csv with the N best candidate works '
+                         'of each pass and their scores (to measure a fallback to the next candidate when the best '
+                         'one is rejected). The matches do not change')
     ap.add_argument('--threshold', type=float, default=THRESHOLD,
                     help='acceptance threshold (default 26, the tool\'s): a match from 0.9 x threshold; without '
                          '--best-candidate the early stop is at the first candidate reaching it. The default '
@@ -622,6 +648,9 @@ def main():
     THRESHOLD = a.threshold                     # read by choose() and accepted(), also in the forked children
     MIN_ACCEPT = a.min_candidate_score if a.min_candidate_score is not None else THRESHOLD * cfg.threshold_adjustment
     BEST = a.best_candidate
+    if a.top_candidates and not BEST:
+        ap.error('--top-candidates needs --best-candidate')
+    TOP = a.top_candidates
     cfg.title_partial_ratio = not a.no_title_partial_ratio      # M scores with this cfg
     t0 = time.time()
     con = duckdb.connect()

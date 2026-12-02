@@ -1,0 +1,316 @@
+n,file,reference_id,score,query_type,meta_id,matched_doi,judgement,note
+1,sample_0015,ref_10,48,year_and_doi,https://w3id.org/oc/meta/br/06180940954,10.1175/mwr-d-15-0123.1,correct,
+2,sample_0000,ref_39,33,author_title,https://w3id.org/oc/meta/br/061503061461,10.1073/pnas.83.7.2209,correct,
+3,sample_0000,ref_63,33,author_title,https://w3id.org/oc/meta/br/063106070,10.1007/s10811-015-0635-0,correct,
+4,sample_0001,ref_52,33,author_title,https://w3id.org/oc/meta/br/0641052555,10.1136/bjo.51.4.261,correct,
+5,sample_0002,ref_37,33,author_title,https://w3id.org/oc/meta/br/062201703255,10.4236/ojinm.2013.33005,correct,
+6,sample_0002,ref_58,33,author_title,https://w3id.org/oc/meta/br/0680276186,10.1093/qmath/haw033,correct,
+7,sample_0003,ref_5,33,author_title,https://w3id.org/oc/meta/br/06130940546,10.1007/s004380050136,correct,
+8,sample_0003,ref_82,33,author_title,https://w3id.org/oc/meta/br/06029551351,N/A,correct_record_without_doi,
+9,sample_0005,ref_43,33,year_author_page,https://w3id.org/oc/meta/br/06302247693,10.1080/00393385808599786,correct,
+10,sample_0005,ref_52,33,author_title,https://w3id.org/oc/meta/br/06903080180,10.1073/pnas.77.11.6754,correct,
+11,sample_0005,ref_59,33,author_title,https://w3id.org/oc/meta/br/06501260747,10.1016/j.annfar.2010.08.010,correct,
+12,sample_0005,ref_90,33,author_title,https://w3id.org/oc/meta/br/06902216954,10.2307/294828,correct,
+13,sample_0006,ref_1,33,author_title,https://w3id.org/oc/meta/br/061601533847,10.1021/jp2015512,correct,
+14,sample_0006,ref_16,33,author_title,https://w3id.org/oc/meta/br/06101509004,10.2307/2291217,correct,
+15,sample_0006,ref_39,33,author_title,https://w3id.org/oc/meta/br/062103047479,10.1073/pnas.82.3.747,correct,
+16,sample_0007,ref_2,33,author_title,https://w3id.org/oc/meta/br/067068412,10.1136/hrt.60.2.117,correct,
+17,sample_0007,ref_83,33,author_title,https://w3id.org/oc/meta/br/061401008997,10.1111/j.1440-1754.1982.tb02031.x,correct,
+18,sample_0007,ref_85,33,author_title,https://w3id.org/oc/meta/br/06110951964,10.1098/rspa.2010.0348,correct,
+19,sample_0008,ref_3,33,author_title,https://w3id.org/oc/meta/br/0610112393,10.1632/pmla.2001.116.1.69,correct,
+20,sample_0013,ref_3,33,author_title,https://w3id.org/oc/meta/br/06140537982,10.1001/archpedi.1961.02080010429023,correct,
+21,sample_0013,ref_34,33,author_title,https://w3id.org/oc/meta/br/062301322285,10.1002/asi.21683,correct,
+22,sample_0015,ref_28,33,author_title,https://w3id.org/oc/meta/br/062401030478,10.3109/13697137.2014.960383,correct,
+23,sample_0015,ref_39,33,author_title,https://w3id.org/oc/meta/br/06020448519,10.5555/2627435.2670313,correct,
+24,sample_0015,ref_86,33,author_title,https://w3id.org/oc/meta/br/06180760229,10.5465/amr.2000.2791611,correct,
+25,sample_0016,ref_23,33,author_title,https://w3id.org/oc/meta/br/06901806342,10.1007/bf01931693,correct,
+26,sample_0016,ref_52,33,author_title,https://w3id.org/oc/meta/br/06210353324,10.1038/227926a0,correct,
+27,sample_0016,ref_71,33,author_title,https://w3id.org/oc/meta/br/06601133715,10.23689/fidgeo-1272 10.3285/eg.57.1-2.5,correct,
+28,sample_0017,ref_66,33,author_title,https://w3id.org/oc/meta/br/06901984715,10.1111/ddg.14340_g,correct,
+29,sample_0017,ref_67,33,author_title,https://w3id.org/oc/meta/br/061601812108,10.1016/j.ymthe.2020.03.003,correct,
+30,sample_0019,ref_61,33,author_title,https://w3id.org/oc/meta/br/06903477541,10.1257/app.20200306,correct,
+31,sample_0001,ref_95,32,author_title,https://w3id.org/oc/meta/br/06703457208,10.1073/pnas.41.8.571,correct,
+32,sample_0007,ref_25,32,author_title,https://w3id.org/oc/meta/br/0690378541,10.1016/s0921-3449(01)00120-3,correct,
+33,sample_0007,ref_54,32,author_title,https://w3id.org/oc/meta/br/061701175674,10.1111/j.1095-8649.1996.tb01807.x,correct,
+34,sample_0007,ref_74,32,author_title,https://w3id.org/oc/meta/br/061401475140,10.13189/ujas.2013.010304,correct,
+35,sample_0008,ref_8,32,author_title,https://w3id.org/oc/meta/br/063408127,10.1155/1998/12421,correct,
+36,sample_0010,ref_22,32,author_title,https://w3id.org/oc/meta/br/0660331448,10.1080/02648725.2016.1166335,correct,
+37,sample_0010,ref_24,32,author_title,https://w3id.org/oc/meta/br/06015097964,10.1016/s0025-6196(25)10450-3,correct,
+38,sample_0010,ref_25,32,year_author_page,https://w3id.org/oc/meta/br/061801692474,10.17816/eid40838,correct,
+39,sample_0013,ref_5,32,author_title,https://w3id.org/oc/meta/br/06603280971,10.1200/jco.2022.40.4_suppl.378,correct,
+40,sample_0014,ref_52,32,author_title,https://w3id.org/oc/meta/br/06703725955,10.1016/j.amc.2008.04.047,correct,
+41,sample_0015,ref_77,32,author_title,https://w3id.org/oc/meta/br/06802121878,10.5962/p.206594,correct,
+42,sample_0018,ref_65,32,author_title,https://w3id.org/oc/meta/br/062301567822,10.1111/j.1468-0289.1993.tb01336.x,correct,
+43,sample_0001,ref_51,31,author_title,https://w3id.org/oc/meta/br/062101860561,10.25210/jfop-1201-007015,correct,
+44,sample_0012,ref_10,31,author_title,https://w3id.org/oc/meta/br/061801719868,10.1017/s1446181118000263,correct,
+45,sample_0018,ref_90,31,author_title,https://w3id.org/oc/meta/br/061902013330,10.1055/s-0029-1210700,correct,
+46,sample_0001,ref_22,30,author_title,https://w3id.org/oc/meta/br/062602905082,10.1007/978-1-4615-0675-1_8,correct,
+47,sample_0001,ref_41,30,author_title,https://w3id.org/oc/meta/br/062603348050,10.1016/j.amc.2014.12.121,correct,
+48,sample_0001,ref_48,30,author_title,https://w3id.org/oc/meta/br/06703136657,10.1007/978-3-642-86596-1_18,correct,
+49,sample_0002,ref_66,30,author_title,https://w3id.org/oc/meta/br/06502474271,10.1057/978-1-137-56991-2_5,correct,
+50,sample_0003,ref_16,30,author_title,https://w3id.org/oc/meta/br/06210981765,10.1051/m2an/1967010400071,correct,
+51,sample_0003,ref_70,30,author_title,https://w3id.org/oc/meta/br/06230907354,10.1016/j.tra.2014.03.008,correct,
+52,sample_0004,ref_44,30,author_title,https://w3id.org/oc/meta/br/062503104995,10.1109/tip.2015.2475625,correct,
+53,sample_0005,ref_26,30,author_title,https://w3id.org/oc/meta/br/062201399097,10.1016/j.jff.2016.12.002,correct,
+54,sample_0005,ref_51,30,year_author_page,https://w3id.org/oc/meta/br/062601639917,10.1016/0040-1951(88)90227-2,correct,
+55,sample_0005,ref_70,30,author_title,https://w3id.org/oc/meta/br/062501492097,10.1007/978-1-0716-2197-4_6,correct,
+56,sample_0005,ref_98,30,author_title,https://w3id.org/oc/meta/br/06803289035,10.1007/978-1-4615-5349-6_15,correct,
+57,sample_0006,ref_32,30,author_title,https://w3id.org/oc/meta/br/061302930567,10.1130/mem97-p459,correct,
+58,sample_0006,ref_34,30,author_title,https://w3id.org/oc/meta/br/06020441926,N/A,correct_record_without_doi,
+59,sample_0006,ref_69,30,author_title,https://w3id.org/oc/meta/br/061702925454,10.1016/b978-0-444-41780-0.50015-8,correct,
+60,sample_0007,ref_46,30,author_title,https://w3id.org/oc/meta/br/061302870266,10.1007/978-3-540-45198-3_30,correct,
+61,sample_0008,ref_89,30,author_title,https://w3id.org/oc/meta/br/06020175521,N/A,correct_record_without_doi,
+62,sample_0009,ref_56,30,author_title,https://w3id.org/oc/meta/br/06110320233,10.1109/mvt.2020.2980097,correct,
+63,sample_0009,ref_84,30,author_title,https://w3id.org/oc/meta/br/0610922104,10.1109/ire-i.1960.5006921,correct,
+64,sample_0010,ref_10,30,author_title,https://w3id.org/oc/meta/br/0610882153,10.1016/s0007-1226(59)80048-5,correct,
+65,sample_0010,ref_40,30,author_title,https://w3id.org/oc/meta/br/062403313998,10.1016/j.amc.2016.06.001,correct,
+66,sample_0012,ref_25,30,author_title,https://w3id.org/oc/meta/br/06402708749,10.1108/s1745-886220180000013012,correct,
+67,sample_0012,ref_30,30,author_title,https://w3id.org/oc/meta/br/062201902283,10.4324/9781315817798-25,correct,
+68,sample_0012,ref_85,30,author_title,https://w3id.org/oc/meta/br/061304205913,10.1109/cvpr52733.2024.02078,correct,
+69,sample_0014,ref_17,30,author_title,https://w3id.org/oc/meta/br/06250400005,10.2147/dmso.s28951,correct,
+70,sample_0018,ref_36,30,author_title,https://w3id.org/oc/meta/br/062203319470,10.1016/j.amc.2019.124765,correct,
+71,sample_0019,ref_54,30,author_title,https://w3id.org/oc/meta/br/06170630763,10.1207/s15327760jpfm0201_4,correct,
+72,sample_0019,ref_71,30,year_and_doi,https://w3id.org/oc/meta/br/06502424490,10.3389/fvets.2020.613620,correct,
+73,sample_0019,ref_81,30,author_title,https://w3id.org/oc/meta/br/06703520899,10.1007/11818175_11,correct,
+74,sample_0000,ref_93,29,author_title,https://w3id.org/oc/meta/br/061102928455,10.1016/b978-0-408-70918-7.50006-5,correct,
+75,sample_0003,ref_71,29,author_title,https://w3id.org/oc/meta/br/061803234707,10.1002/9780470715222.ch2,correct,
+76,sample_0003,ref_93,29,author_title,https://w3id.org/oc/meta/br/062102781383,10.1007/128_2011_307,correct,
+77,sample_0004,ref_39,29,year_author_page,https://w3id.org/oc/meta/br/06804340989,10.1002/9780470541395.ch1,wrong,"encyclopedia chapter titled ""A"" (partial_ratio on a one-letter title)"
+78,sample_0006,ref_56,29,author_title,https://w3id.org/oc/meta/br/06210260344,10.1097/00006982-200507001-00005,reprint_record,"1977 article, matched to its 2005 reprint as a classic"
+79,sample_0008,ref_93,29,author_title,https://w3id.org/oc/meta/br/061202837785,10.1007/978-1-4613-8516-5_6,correct,
+80,sample_0010,ref_48,29,author_title,https://w3id.org/oc/meta/br/062302237336,10.4236/ns.2013.57104,correct,
+81,sample_0012,ref_2,29,author_title,https://w3id.org/oc/meta/br/06101291325,10.5862/mce.68.4,correct,
+82,sample_0013,ref_4,29,author_title,https://w3id.org/oc/meta/br/061801888228,10.17141/iconos.31.2008.267,correct,
+83,sample_0018,ref_75,29,author_title,https://w3id.org/oc/meta/br/061703282830,10.1002/9780470172513.ch26,correct,
+84,sample_0004,ref_92,28,author_title,https://w3id.org/oc/meta/br/06703622183,10.1017/ccol0521633230.011,related_record,"working paper, matched to the later book chapter"
+85,sample_0013,ref_1,28,author_title,https://w3id.org/oc/meta/br/0620574972,10.1109/tkde.2021.3118815,wrong,another work (same author or similar title)
+86,sample_0019,ref_68,28,author_title,https://w3id.org/oc/meta/br/062302691120,10.1007/bf01556838,correct,
+87,sample_0000,ref_46,26,year_volume_page,https://w3id.org/oc/meta/br/0620395153,10.1136/oem.44.5.317,correct,
+88,sample_0001,ref_44,26,year_volume_page,https://w3id.org/oc/meta/br/06240631949,10.1590/s1678-77572008000400006,correct,
+89,sample_0001,ref_93,26,year_volume_page,https://w3id.org/oc/meta/br/0680975414,10.1176/appi.focus.20170021,correct,
+90,sample_0002,ref_84,26,year_volume_page,https://w3id.org/oc/meta/br/062303727677,10.1016/0166-2236(90)90147-3,correct,
+91,sample_0003,ref_22,26,year_volume_page,https://w3id.org/oc/meta/br/062501023929,10.1111/j.1471-0528.2001.00088.x,correct,
+92,sample_0005,ref_4,26,year_volume_page,https://w3id.org/oc/meta/br/061102583846,10.2307/2684975,correct,
+93,sample_0007,ref_67,26,year_volume_page,https://w3id.org/oc/meta/br/062203334940,10.1016/s0924-0136(01)00996-7,correct,
+94,sample_0008,ref_20,26,year_volume_page,https://w3id.org/oc/meta/br/06240171558,10.1021/pr200189p,correct,
+95,sample_0008,ref_96,26,year_volume_page,https://w3id.org/oc/meta/br/06170756890,10.1098/rspa.1909.0059,correct,
+96,sample_0009,ref_88,26,year_author_page,https://w3id.org/oc/meta/br/061302201989,10.1155/2022/6889285,wrong,another work (same author or similar title)
+97,sample_0010,ref_31,26,year_volume_page,https://w3id.org/oc/meta/br/062401133704,10.3109/10731199209119713,correct,
+98,sample_0010,ref_75,26,year_volume_page,https://w3id.org/oc/meta/br/06120277209,10.2741/2408,correct,
+99,sample_0010,ref_85,26,year_volume_page,https://w3id.org/oc/meta/br/066085638,10.1016/s0021-9258(18)88566-0,correct,
+100,sample_0012,ref_73,26,year_volume_page,https://w3id.org/oc/meta/br/06029171358,N/A,correct_record_without_doi,
+101,sample_0014,ref_35,26,year_volume_page,https://w3id.org/oc/meta/br/062501503354,10.1080/15216549700201471,correct,
+102,sample_0014,ref_82,26,year_volume_page,https://w3id.org/oc/meta/br/06501211438,10.1080/02841860802657235,correct,
+103,sample_0016,ref_36,26,year_volume_page,https://w3id.org/oc/meta/br/06110928177,10.1016/0002-9378(72)90446-2,correct,
+104,sample_0000,ref_5,25,author_title,https://w3id.org/oc/meta/br/06301715473,10.13092/lo.16.798,correct,
+105,sample_0000,ref_25,25,author_title,https://w3id.org/oc/meta/br/06220755756,10.1152/ajpregu.1997.273.2.r479,correct,
+106,sample_0000,ref_59,25,author_title,https://w3id.org/oc/meta/br/061202184940,10.1186/1748-5908-4-50,correct,
+107,sample_0001,ref_56,25,author_title,https://w3id.org/oc/meta/br/061603052867,10.1177/074355489491007,correct,
+108,sample_0003,ref_96,25,author_title,https://w3id.org/oc/meta/br/06504214886,10.1016/s1286-4579(01)01419-8,correct,
+109,sample_0004,ref_6,25,author_title,https://w3id.org/oc/meta/br/06904323684,10.1073/pnas.2312323121,correct,
+110,sample_0005,ref_37,25,year_volume_page,https://w3id.org/oc/meta/br/0640391716,10.1007/bf02120154,correct,
+111,sample_0005,ref_63,25,author_title,https://w3id.org/oc/meta/br/062301318625,10.1070/rm1964v019n03abeh001149,correct,
+112,sample_0006,ref_26,25,year_volume_page,https://w3id.org/oc/meta/br/061602899019,10.1105/tpc.108.063768,correct,
+113,sample_0009,ref_19,25,author_title,https://w3id.org/oc/meta/br/062401928065,10.3390/su13105460,correct,
+114,sample_0009,ref_39,25,author_title,https://w3id.org/oc/meta/br/061902391117,10.1186/s13000-017-0623-6,correct,
+115,sample_0010,ref_38,25,author_title,https://w3id.org/oc/meta/br/06903153103,10.1007/bf02790503,correct,
+116,sample_0011,ref_65,25,author_title,https://w3id.org/oc/meta/br/06801360076,10.1142/s0218348x18400169,correct,
+117,sample_0012,ref_47,25,year_volume_page,https://w3id.org/oc/meta/br/06101565818,10.1109/59.193812,correct,
+118,sample_0012,ref_86,25,year_volume_page,https://w3id.org/oc/meta/br/0644023968,10.1541/ieejeiss.127.1865,correct,
+119,sample_0015,ref_38,25,author_title,https://w3id.org/oc/meta/br/06703133646,10.1038/77811,correct,
+120,sample_0015,ref_47,25,author_title,https://w3id.org/oc/meta/br/06202323022,10.1099/mgen.0.000294,correct,
+121,sample_0015,ref_64,25,year_volume_page,https://w3id.org/oc/meta/br/062102165630,10.1111/dech.12371,correct,
+122,sample_0015,ref_90,25,year_volume_page,https://w3id.org/oc/meta/br/062401589977,10.4314/evj.v17i1.5,correct,
+123,sample_0016,ref_28,25,author_title,https://w3id.org/oc/meta/br/062302863620,10.1200/jco.2004.12.012,correct,
+124,sample_0017,ref_65,25,author_title,https://w3id.org/oc/meta/br/061904410042,10.1016/j.heliyon.2024.e37650,correct,
+125,sample_0018,ref_46,25,author_title,https://w3id.org/oc/meta/br/061201472627,10.1115/1.3622753,correct,
+126,sample_0019,ref_11,25,author_title,https://w3id.org/oc/meta/br/06204847701,10.1002/mco2.701,correct,
+127,sample_0000,ref_67,24,year_author_volume,https://w3id.org/oc/meta/br/06290176673,10.1002/tpg2.20263,correct,
+128,sample_0002,ref_12,24,author_title,https://w3id.org/oc/meta/br/062601119667,10.2307/3631829,correct,
+129,sample_0004,ref_2,24,author_title,https://w3id.org/oc/meta/br/061101293710,10.1111/j.1600-0609.1990.tb00364.x,correct,
+130,sample_0006,ref_68,24,year_author_volume,https://w3id.org/oc/meta/br/06190762580,10.1152/ajpregu.1991.260.6.r1235,correct,
+131,sample_0009,ref_80,24,author_title,https://w3id.org/oc/meta/br/06404533805,10.32204/jids.28.3_5,correct,
+132,sample_0011,ref_50,24,author_title,https://w3id.org/oc/meta/br/06220342515,10.1038/nature26160,correct,
+133,sample_0012,ref_12,24,author_title,https://w3id.org/oc/meta/br/062201764264,10.1016/0027-5107(78)90277-4,correct,
+134,sample_0018,ref_79,24,author_title,https://w3id.org/oc/meta/br/061603547717,10.5539/gjhs.v9n4p156,correct,
+135,sample_0018,ref_94,24,year_author_volume,https://w3id.org/oc/meta/br/0660287930,10.1029/jb089ib10p08237,correct,
+136,sample_0019,ref_72,24,author_title,https://w3id.org/oc/meta/br/061201769780,10.5137/1019-5149.jtn.13008-14.0,correct,
+137,sample_0000,ref_17,22,author_title,https://w3id.org/oc/meta/br/06019137488,,correct_record_without_doi,
+138,sample_0000,ref_23,22,author_title,https://w3id.org/oc/meta/br/06304351935,10.2139/ssrn.4000312,related_record,"journal article, matched to its SSRN preprint"
+139,sample_0001,ref_55,22,author_title,https://w3id.org/oc/meta/br/06210796708,10.1016/j.vpoa.2019.100019,correct,
+140,sample_0001,ref_81,22,author_title,https://w3id.org/oc/meta/br/061602820966,10.1029/2018gl079813,correct,
+141,sample_0001,ref_88,22,author_title,https://w3id.org/oc/meta/br/06901168728,10.1007/s10973-019-08968-1,correct,
+142,sample_0002,ref_6,22,author_title,https://w3id.org/oc/meta/br/061303372376,10.1145/16894.16859,correct,
+143,sample_0002,ref_29,22,author_title,https://w3id.org/oc/meta/br/06019558137,10.1021/ed078p1023,wrong,book review of the cited book
+144,sample_0002,ref_45,22,author_title,https://w3id.org/oc/meta/br/06101926737,10.2514/6.2018-1903,correct,
+145,sample_0002,ref_57,22,author_title,https://w3id.org/oc/meta/br/06019135571,,correct_record_without_doi,
+146,sample_0002,ref_75,22,author_title,https://w3id.org/oc/meta/br/06160836733,10.3310/hta21540,correct,
+147,sample_0003,ref_37,22,author_title,https://w3id.org/oc/meta/br/06450148270,10.1111/j.1468-0149.1987.tb02791.x,wrong,book review of the cited book
+148,sample_0003,ref_89,22,author_title,https://w3id.org/oc/meta/br/062103455334,10.5772/29612,correct,
+149,sample_0004,ref_41,22,author_title,https://w3id.org/oc/meta/br/06402304766,10.7860/jcdr/2016/18268.8557,correct,
+150,sample_0004,ref_95,22,author_title,https://w3id.org/oc/meta/br/06502180890,10.1126/scisignal.aab4068,correct,
+151,sample_0005,ref_2,22,year_author_volume,https://w3id.org/oc/meta/br/061301972187,10.5455/2349-3933.ijam20150507,wrong,another work (same author or similar title)
+152,sample_0005,ref_13,22,author_title,https://w3id.org/oc/meta/br/06101357832,10.3182/20090706-3-fr-2004.00135,wrong,another work (same author or similar title)
+153,sample_0005,ref_23,22,author_title,https://w3id.org/oc/meta/br/06020029656,,correct_record_without_doi,
+154,sample_0005,ref_29,22,author_title,https://w3id.org/oc/meta/br/06303572471,10.1145/1935826.1935863,correct,
+155,sample_0005,ref_50,22,author_title,https://w3id.org/oc/meta/br/062402706310,10.1007/978-1-4614-7193-6_10,correct,
+156,sample_0005,ref_61,22,author_title,https://w3id.org/oc/meta/br/06501057874,10.1112/plms/s3-21.3.385,correct,
+157,sample_0005,ref_73,22,author_title,https://w3id.org/oc/meta/br/06019124901,10.1177/016146817407600113,wrong,book review of the cited book
+158,sample_0005,ref_79,22,author_title,https://w3id.org/oc/meta/br/061903451115,10.1007/s00382-022-06443-6,correct,
+159,sample_0006,ref_50,22,author_title,https://w3id.org/oc/meta/br/062103974559,10.1016/j.cej.2023.145066,correct,
+160,sample_0007,ref_21,22,author_title,https://w3id.org/oc/meta/br/061903030871,10.1037/12297-000,correct,
+161,sample_0007,ref_24,22,author_title,https://w3id.org/oc/meta/br/061301338970,10.1109/ted.2020.3048918,correct,
+162,sample_0007,ref_32,22,author_title,https://w3id.org/oc/meta/br/061302204853,10.7717/peerj.11788,correct,
+163,sample_0007,ref_40,22,author_title,https://w3id.org/oc/meta/br/06020448507,,correct_record_without_doi,
+164,sample_0007,ref_47,22,author_title,https://w3id.org/oc/meta/br/06303769376,10.1109/iccv.2005.165,correct,
+165,sample_0007,ref_52,22,author_title,https://w3id.org/oc/meta/br/061102828336,10.1007/978-94-007-2733-5,correct,
+166,sample_0007,ref_76,22,author_title,https://w3id.org/oc/meta/br/06019310098,,correct_record_without_doi,
+167,sample_0007,ref_100,22,year_author_volume,https://w3id.org/oc/meta/br/061601359559,10.1177/0218492309349258,wrong,another work (same author or similar title)
+168,sample_0008,ref_24,22,author_title,https://w3id.org/oc/meta/br/06401887173,10.1016/b978-0-12-815874-6.00029-0,correct,
+169,sample_0008,ref_46,22,author_title,https://w3id.org/oc/meta/br/06019703383,,correct_record_without_doi,
+170,sample_0008,ref_50,22,author_title,https://w3id.org/oc/meta/br/06019906903,,correct_record_without_doi,
+171,sample_0008,ref_74,22,author_title,https://w3id.org/oc/meta/br/0605126544,10.1177/15589250241309010,correct,
+172,sample_0008,ref_98,22,author_title,https://w3id.org/oc/meta/br/06020118575,,correct_record_without_doi,
+173,sample_0009,ref_4,22,author_title,https://w3id.org/oc/meta/br/06902259645,10.1016/j.gene.2020.144514,correct,
+174,sample_0009,ref_99,22,author_title,https://w3id.org/oc/meta/br/061602607808,10.1007/978-1-349-19865-8_1,correct,
+175,sample_0010,ref_29,22,author_title,https://w3id.org/oc/meta/br/06303691314,10.2973/dsdp.proc.95.118.1987,correct,
+176,sample_0010,ref_47,22,author_title,https://w3id.org/oc/meta/br/06019162038,,correct_record_without_doi,
+177,sample_0010,ref_97,22,author_title,https://w3id.org/oc/meta/br/06019137491,,correct_record_without_doi,
+178,sample_0011,ref_21,22,author_title,https://w3id.org/oc/meta/br/061503181096,10.1002/14651858.cd001484.pub2,correct,
+179,sample_0011,ref_60,22,author_title,https://w3id.org/oc/meta/br/06019547054,10.2307/2942794,wrong,book review of the cited book
+180,sample_0011,ref_74,22,author_title,https://w3id.org/oc/meta/br/06402945097,10.1109/icse.2015.336,correct,
+181,sample_0011,ref_78,22,author_title,https://w3id.org/oc/meta/br/06022983730,,correct_record_without_doi,no DOI in Meta
+182,sample_0012,ref_17,22,author_title,https://w3id.org/oc/meta/br/062303013278,10.2172/1009674,correct,
+183,sample_0012,ref_45,22,author_title,https://w3id.org/oc/meta/br/061603501501,10.1016/j.oceaneng.2022.112722,correct,
+184,sample_0012,ref_52,22,author_title,https://w3id.org/oc/meta/br/062602063841,10.1097/00124743-200012000-00008,wrong,another work (same author or similar title)
+185,sample_0012,ref_70,22,author_title,https://w3id.org/oc/meta/br/06203201987,10.1136/bmj.l6987,correct,
+186,sample_0012,ref_78,22,author_title,https://w3id.org/oc/meta/br/06602752120,10.1016/b978-0-08-100596-5.21259-6,correct,
+187,sample_0012,ref_98,22,author_title,https://w3id.org/oc/meta/br/06019772925,,correct_record_without_doi,
+188,sample_0013,ref_75,22,author_title,https://w3id.org/oc/meta/br/061703100470,10.1007/978-3-540-88055-4_34,correct,
+189,sample_0014,ref_39,22,author_title,https://w3id.org/oc/meta/br/0607394932,10.1016/j.apcatb.2025.125068,correct,
+190,sample_0014,ref_86,22,author_title,https://w3id.org/oc/meta/br/062303070540,10.3892/or.10.5.1271,correct,
+191,sample_0015,ref_27,22,author_title,https://w3id.org/oc/meta/br/06202972009,10.1109/dac.2014.6881482,correct,
+192,sample_0015,ref_66,22,author_title,https://w3id.org/oc/meta/br/06022293235,,correct_record_without_doi,
+193,sample_0015,ref_72,22,author_title,https://w3id.org/oc/meta/br/06019236354,,correct_record_without_doi,
+194,sample_0015,ref_80,22,author_title,https://w3id.org/oc/meta/br/06019648376,,correct_record_without_doi,
+195,sample_0016,ref_24,22,author_title,https://w3id.org/oc/meta/br/061102567132,10.1109/cvpr.2014.25,correct,
+196,sample_0016,ref_31,22,author_title,https://w3id.org/oc/meta/br/06101882386,10.1109/array.2013.6731869,correct,
+197,sample_0016,ref_38,22,author_title,https://w3id.org/oc/meta/br/061501559616,10.3389/fphar.2020.598326,correct,
+198,sample_0016,ref_54,22,author_title,https://w3id.org/oc/meta/br/06019286358,,correct_record_without_doi,
+199,sample_0016,ref_61,22,author_title,https://w3id.org/oc/meta/br/06019135879,,correct_record_without_doi,
+200,sample_0016,ref_67,22,author_title,https://w3id.org/oc/meta/br/06019868208,,correct_record_without_doi,
+201,sample_0017,ref_6,22,author_title,https://w3id.org/oc/meta/br/0670617456,10.1172/jci38746,correct,
+202,sample_0017,ref_15,22,author_title,https://w3id.org/oc/meta/br/06019169291,,correct_record_without_doi,
+203,sample_0017,ref_34,22,author_title,https://w3id.org/oc/meta/br/06020751392,,correct_record_without_doi,
+204,sample_0017,ref_35,22,author_title,https://w3id.org/oc/meta/br/061403497348,10.1007/s00431-004-1519-5,correct,
+205,sample_0018,ref_10,22,author_title,https://w3id.org/oc/meta/br/061502946778,10.1145/2487166.2487178,correct,
+206,sample_0018,ref_81,22,author_title,https://w3id.org/oc/meta/br/06020284267,,correct_record_without_doi,
+207,sample_0019,ref_25,22,author_title,https://w3id.org/oc/meta/br/06202711971,10.3133/sir20105180,correct,
+208,sample_0019,ref_84,22,author_title,https://w3id.org/oc/meta/br/061102752777,10.1007/978-3-642-35395-6_30,correct,
+209,sample_0019,ref_86,22,author_title,https://w3id.org/oc/meta/br/062103310688,10.1016/j.amc.2021.126254,correct,
+210,sample_0019,ref_89,22,author_title,https://w3id.org/oc/meta/br/06020447730,,correct_record_without_doi,
+211,sample_0000,ref_18,21,author_title,https://w3id.org/oc/meta/br/06801420181,10.1080/08905459808945421,related_record,"conference paper, matched to the journal version"
+212,sample_0000,ref_48,21,author_title,https://w3id.org/oc/meta/br/06019129620,10.2307/2141384,wrong,book review of the cited book
+213,sample_0000,ref_62,21,author_title,https://w3id.org/oc/meta/br/062601456109,10.30629/0023-2149-2021-99-7-8-436-439,wrong,another work (same author or similar title)
+214,sample_0000,ref_64,21,author_title,https://w3id.org/oc/meta/br/062101536131,10.2307/1162190,wrong,book review of the cited book
+215,sample_0000,ref_95,21,author_title,https://w3id.org/oc/meta/br/061502547336,10.1002/9781118785317.weom030017,wrong,"encyclopedia entry, not the cited book"
+216,sample_0001,ref_15,21,author_title,https://w3id.org/oc/meta/br/061202720506,10.1007/978-1-4613-9092-3_17,wrong,"a chapter by the author, not the cited book"
+217,sample_0002,ref_14,21,author_title,https://w3id.org/oc/meta/br/06130860411,10.2307/3121589,wrong,book review of the cited book
+218,sample_0002,ref_17,21,author_title,https://w3id.org/oc/meta/br/06012611788,10.1145/3696410.3714613,wrong,another work (same author or similar title)
+219,sample_0002,ref_87,21,author_title,https://w3id.org/oc/meta/br/06103355478,10.1016/b978-0-12-060305-3.50011-4,wrong,another publication of related content
+220,sample_0003,ref_34,21,author_title,https://w3id.org/oc/meta/br/06250651513,10.1504/ijep.2011.038443,wrong,later summary article of the cited guideline
+221,sample_0003,ref_67,21,author_title,https://w3id.org/oc/meta/br/06180748132,10.1007/s004420050242,wrong,another work (same author or similar title)
+222,sample_0004,ref_47,21,year_author_volume,https://w3id.org/oc/meta/br/0660602131,10.1364/ao.409404,wrong,another work (same author or similar title)
+223,sample_0005,ref_72,21,author_title,https://w3id.org/oc/meta/br/061502871581,10.1007/978-94-011-0669-6_11,correct,
+224,sample_0006,ref_28,21,author_title,https://w3id.org/oc/meta/br/061102858916,10.1007/978-1-4613-2045-6_14,wrong,another work (same author or similar title)
+225,sample_0006,ref_55,21,author_title,https://w3id.org/oc/meta/br/06019681594,,wrong,introduction of another book
+226,sample_0006,ref_63,21,author_title,https://w3id.org/oc/meta/br/06019351649,,correct_record_without_doi,
+227,sample_0007,ref_8,21,author_title,https://w3id.org/oc/meta/br/06020241976,,correct_record_without_doi,
+228,sample_0007,ref_20,21,author_title,https://w3id.org/oc/meta/br/0670978319,10.1007/pl00008795,wrong,another work (same author or similar title)
+229,sample_0007,ref_51,21,author_title,https://w3id.org/oc/meta/br/06020015198,10.48550/arx,correct,
+230,sample_0007,ref_56,21,year_volume_page,https://w3id.org/oc/meta/br/061503148662,10.1002/pmj.21534,wrong,a table of contents
+231,sample_0008,ref_2,21,author_title,https://w3id.org/oc/meta/br/06020426871,,correct_record_without_doi,
+232,sample_0008,ref_44,21,author_title,https://w3id.org/oc/meta/br/06702850201,10.1139/x91-039,correct,
+233,sample_0008,ref_48,21,author_title,https://w3id.org/oc/meta/br/062501660448,10.1049/ip-rsn:19990777,related_record,"conference paper, matched to the journal version"
+234,sample_0008,ref_71,21,author_title,https://w3id.org/oc/meta/br/061901299267,10.1080/09537287.2016.1233359,correct,
+235,sample_0008,ref_76,21,author_title,https://w3id.org/oc/meta/br/06301437672,10.1103/physrevd.70.023510,correct,
+236,sample_0009,ref_18,21,author_title,https://w3id.org/oc/meta/br/06020701847,,correct_record_without_doi,
+237,sample_0009,ref_42,21,author_title,https://w3id.org/oc/meta/br/06029420705,,correct_record_without_doi,
+238,sample_0009,ref_59,21,author_title,https://w3id.org/oc/meta/br/06302087996,10.1109/cvpr42600.2020.00201,correct,
+239,sample_0009,ref_90,21,author_title,https://w3id.org/oc/meta/br/06502352436,10.2307/417520,wrong,book review of the cited book
+240,sample_0010,ref_14,21,author_title,https://w3id.org/oc/meta/br/062301147716,10.1093/molbev/msu336,wrong,another work (same author or similar title)
+241,sample_0010,ref_67,21,author_title,https://w3id.org/oc/meta/br/06020679038,,correct_record_without_doi,
+242,sample_0010,ref_70,21,author_title,https://w3id.org/oc/meta/br/06014337517,10.17491/jgsi/2004/640404,related_record,"book chapter, matched to an article of the same title"
+243,sample_0011,ref_25,21,author_title,https://w3id.org/oc/meta/br/061202805856,10.1002/bbpc.19810851109,wrong,another work (same author or similar title)
+244,sample_0011,ref_26,21,author_title,https://w3id.org/oc/meta/br/06019256924,,correct_record_without_doi,
+245,sample_0011,ref_38,21,author_title,https://w3id.org/oc/meta/br/06104439970,10.48550/arxiv.2105.05233,correct,
+246,sample_0011,ref_56,21,author_title,https://w3id.org/oc/meta/br/06903485660,10.25241/stomaeduj.2017.4(3).bookreview.3,wrong,book review of the cited book
+247,sample_0011,ref_66,21,author_title,https://w3id.org/oc/meta/br/06180597200,10.1249/00005768-198504000-00073,wrong,another work (same author or similar title)
+248,sample_0012,ref_7,21,author_title,https://w3id.org/oc/meta/br/06019240709,,correct_record_without_doi,
+249,sample_0012,ref_37,21,author_title,https://w3id.org/oc/meta/br/062203251254,10.3386/w1392,related_record,"NBER chapter, matched to the working paper"
+250,sample_0012,ref_67,21,author_title,https://w3id.org/oc/meta/br/062101770624,10.3892/ijo_00000028,correct,
+251,sample_0013,ref_20,21,author_title,https://w3id.org/oc/meta/br/06804801097,10.4000/criminocorpus.4933,correct,
+252,sample_0013,ref_37,21,author_title,https://w3id.org/oc/meta/br/061503322091,10.1093/jjfinec/nbaa005,correct,
+253,sample_0013,ref_42,21,author_title,https://w3id.org/oc/meta/br/06702931104,10.1117/12.2084902,correct,
+254,sample_0013,ref_88,21,author_title,https://w3id.org/oc/meta/br/061403035548,10.1017/s0027763000015518,wrong,corrections to another paper of the author
+255,sample_0014,ref_5,21,author_title,https://w3id.org/oc/meta/br/061903331536,10.1093/jmammal/81.2.462,wrong,another work (same author or similar title)
+256,sample_0014,ref_10,21,author_title,https://w3id.org/oc/meta/br/0619062842,10.1007/978-94-009-9065-4,correct,
+257,sample_0014,ref_61,21,author_title,https://w3id.org/oc/meta/br/06022251077,,correct_record_without_doi,
+258,sample_0014,ref_72,21,author_title,https://w3id.org/oc/meta/br/06019325653,,wrong,another work (same author or similar title)
+259,sample_0014,ref_81,21,author_title,https://w3id.org/oc/meta/br/06023005023,,correct_record_without_doi,
+260,sample_0015,ref_13,21,author_title,https://w3id.org/oc/meta/br/06403083905,10.1017/cbo9781139878340,reprint_record,"1980 book, matched to the 1998 edition"
+261,sample_0015,ref_46,21,author_title,https://w3id.org/oc/meta/br/061401373941,10.1248/cpb.42.1163,correct,
+262,sample_0016,ref_6,21,author_title,https://w3id.org/oc/meta/br/061202190792,10.2307/1422534,wrong,book review of the cited book
+263,sample_0016,ref_99,21,author_title,https://w3id.org/oc/meta/br/061801772946,10.3892/ijo.25.1.161,correct,
+264,sample_0017,ref_12,21,author_title,https://w3id.org/oc/meta/br/0680485168,10.1113/jphysiol.1961.sp006691,related_record,"proceedings abstract (J Physiol 149:70P), matched to the full paper"
+265,sample_0018,ref_26,21,author_title,https://w3id.org/oc/meta/br/0680339591,10.2307/2258872,wrong,book review of the cited book
+266,sample_0019,ref_4,21,author_title,https://w3id.org/oc/meta/br/06260583474,10.1103/physrevd.94.094008,correct,
+267,sample_0019,ref_52,21,author_title,https://w3id.org/oc/meta/br/06702240833,10.1053/j.ajkd.2016.04.017,correct,
+268,sample_0019,ref_70,21,author_title,https://w3id.org/oc/meta/br/062103287481,10.1002/gps.2757,wrong,another work (same author or similar title)
+269,sample_0003,ref_29,20,author_title,https://w3id.org/oc/meta/br/061602577407,10.1016/b978-0-12-163650-0.50012-9,wrong,another work (same author or similar title)
+270,sample_0006,ref_49,20,author_title,https://w3id.org/oc/meta/br/06150307796,10.2139/ssrn.2169805,correct,"working paper, matched to the same paper on SSRN"
+271,sample_0008,ref_56,20,author_title,https://w3id.org/oc/meta/br/062101833925,10.1002/nme.1620110210,wrong,another work (same author or similar title)
+272,sample_0009,ref_12,20,author_title,https://w3id.org/oc/meta/br/06101457053,10.1016/j.plrev.2022.05.002,wrong,another work (same author or similar title)
+273,sample_0010,ref_8,20,author_title,https://w3id.org/oc/meta/br/06601398739,10.3762/bjoc.14.45,wrong,"journal article, not the cited patent"
+274,sample_0010,ref_95,20,author_title,https://w3id.org/oc/meta/br/06502722514,10.31228/osf.io/zrxmn,related_record,"journal article, matched to its OSF preprint"
+275,sample_0013,ref_57,20,author_title,https://w3id.org/oc/meta/br/06502571634,10.1002/abio.370050118,wrong,book review of the cited book
+276,sample_0013,ref_91,20,author_title,https://w3id.org/oc/meta/br/061203037570,10.1016/0743-1066(89)90020-4,correct,
+277,sample_0018,ref_15,20,author_title,https://w3id.org/oc/meta/br/061603010697,10.1109/icc.2011.5963011,wrong,another work (same author or similar title)
+278,sample_0019,ref_73,20,author_title,https://w3id.org/oc/meta/br/06603611821,10.1109/ahici.2009.5340297,related_record,"journal article, matched to the conference version"
+279,sample_0000,ref_28,19,year_author_page,https://w3id.org/oc/meta/br/06220751814,10.1111/j.1945-5100.1990.tb00717.x,correct,
+280,sample_0000,ref_43,19,year_author_page,https://w3id.org/oc/meta/br/06210239504,10.1016/j.flowmeasinst.2007.07.005,wrong,another work (same author or similar title)
+281,sample_0000,ref_69,19,year_author_page,https://w3id.org/oc/meta/br/06260668387,10.1021/acsnano.7b04646,wrong,another work (same author or similar title)
+282,sample_0002,ref_53,19,year_author_page,https://w3id.org/oc/meta/br/06380134642,10.18280/ts.390333,wrong,another work (same author or similar title)
+283,sample_0004,ref_5,19,year_author_page,https://w3id.org/oc/meta/br/0632034833,10.1080/12298093.2018.1454008,wrong,another work (same author or similar title)
+284,sample_0004,ref_32,19,year_author_page,https://w3id.org/oc/meta/br/06029193728,,wrong,another work (same author or similar title)
+285,sample_0004,ref_79,19,year_author_page,https://w3id.org/oc/meta/br/062301929416,10.1515/ijmr-1978-691206,correct,
+286,sample_0005,ref_40,19,year_author_page,https://w3id.org/oc/meta/br/061102771905,10.1142/s1793993311000191,wrong,another work (same author or similar title)
+287,sample_0006,ref_42,19,year_author_page,https://w3id.org/oc/meta/br/06160971122,10.3181/00379727-132-34221,correct,
+288,sample_0008,ref_91,19,year_author_page,https://w3id.org/oc/meta/br/06130994124,10.1213/00000539-197909000-00008,correct,
+289,sample_0009,ref_70,19,year_author_page,https://w3id.org/oc/meta/br/06210607501,10.1016/j.cellbi.2008.01.234,wrong,another work (same author or similar title)
+290,sample_0010,ref_43,19,year_author_page,https://w3id.org/oc/meta/br/06901134001,10.1055/s-2002-23535,correct,"the article title in the reference belongs to another work; author, journal, volume and page match"
+291,sample_0011,ref_17,19,year_author_page,https://w3id.org/oc/meta/br/062401023011,10.1673/031.014.79,wrong,another work (same author or similar title)
+292,sample_0011,ref_68,19,author_title,https://w3id.org/oc/meta/br/06202221941,10.1007/s00428-013-1387-3,wrong,another work (same author or similar title)
+293,sample_0011,ref_86,19,year_author_page,https://w3id.org/oc/meta/br/062501476329,10.1539/joh.14-0080-oa,wrong,another work (same author or similar title)
+294,sample_0013,ref_33,19,year_author_page,https://w3id.org/oc/meta/br/062303038152,10.1053/jhep.2002.36128,correct,
+295,sample_0013,ref_87,19,year_author_page,https://w3id.org/oc/meta/br/062203050403,10.1073/pnas.76.1.298,correct,
+296,sample_0017,ref_26,19,author_title,https://w3id.org/oc/meta/br/0680226594,10.1016/0377-0273(92)90044-e,wrong,another work (same author or similar title)
+297,sample_0017,ref_92,19,author_title,https://w3id.org/oc/meta/br/06023124536,,wrong,another work (same author or similar title)
+298,sample_0000,ref_100,18,author_title,https://w3id.org/oc/meta/br/06029180178,,wrong,another work (same author or similar title)
+299,sample_0001,ref_12,18,year_author_page,https://w3id.org/oc/meta/br/061601650673,10.1353/late.2013.0006,wrong,another work (same author or similar title)
+300,sample_0001,ref_68,18,author_title,https://w3id.org/oc/meta/br/06150601660,10.5325/jgeneeduc.62.2-3.144,wrong,another work (same author or similar title)
+301,sample_0001,ref_76,18,author_title,https://w3id.org/oc/meta/br/061402386961,10.22227/2305-5502.2013.4.2,wrong,another work (same author or similar title)
+302,sample_0005,ref_34,18,year_author_page,https://w3id.org/oc/meta/br/061401612310,10.3923/ijpp.2011.136.143,wrong,another work (same author or similar title)
+303,sample_0008,ref_11,18,year_author_page,https://w3id.org/oc/meta/br/061901602963,10.1016/s1005-8885(08)60289-7,wrong,another work (same author or similar title)
+304,sample_0009,ref_13,18,year_author_page,https://w3id.org/oc/meta/br/06303720722,10.1002/tal.336,wrong,another work (same author or similar title)
+305,sample_0010,ref_13,18,year_author_page,https://w3id.org/oc/meta/br/06604530133,10.15011/jasma.24.1.33,wrong,another work (same author or similar title)
+306,sample_0010,ref_15,18,author_title,https://w3id.org/oc/meta/br/06403903316,10.1007/978-981-19-6309-4_2,wrong,another work (same author or similar title)
+307,sample_0010,ref_18,18,author_title,https://w3id.org/oc/meta/br/0660868464,10.1007/s11274-004-3628-8,wrong,another work (same author or similar title)
+308,sample_0012,ref_60,18,year_author_page,https://w3id.org/oc/meta/br/06210840882,10.1002/num.22822,wrong,another work (same author or similar title)
+309,sample_0014,ref_92,18,author_title,https://w3id.org/oc/meta/br/06210946715,10.1016/j.ijheatmasstransfer.2018.01.114,wrong,another work (same author or similar title)
+310,sample_0016,ref_39,18,author_title,https://w3id.org/oc/meta/br/06170896493,10.1016/j.atmosres.2015.06.005,wrong,another work (same author or similar title)
+311,sample_0002,ref_35,17,author_title,https://w3id.org/oc/meta/br/06702336997,10.4324/9781003046110-6,wrong,another work (same author or similar title)
+312,sample_0004,ref_63,17,author_title,https://w3id.org/oc/meta/br/06260533601,10.1590/interface.190548,wrong,another work (same author or similar title)
+313,sample_0005,ref_38,17,author_title,https://w3id.org/oc/meta/br/061403022992,10.1080/07434618.2021.2021554,wrong,another work (same author or similar title)
+314,sample_0009,ref_35,17,author_title,https://w3id.org/oc/meta/br/06202523884,10.1177/1064804617735018,wrong,another work (same author or similar title)
+315,sample_0013,ref_59,17,author_title,https://w3id.org/oc/meta/br/06103729145,10.2113/gsecongeo.68.6.799,wrong,another work (same author or similar title)

@@ -1,0 +1,38 @@
+file,reference_id,meta_id,score,query_type,matched_doi,where,judgement,note
+sample_0000,ref_60,https://w3id.org/oc/meta/br/06103175357,21.0,author_title,10.1016/j.jhydrol.2014.09.037,early stop 18 early stop 20,wrong,another article with Robertson among the authors
+sample_0001,ref_2,https://w3id.org/oc/meta/br/06230129834,21.0,author_title,10.1016/j.cbi.2019.06.030,early stop 18 early stop 20,wrong,another article on glutathione
+sample_0001,ref_22,https://w3id.org/oc/meta/br/06019150042,20.0,author_title,N/A,early stop 18 early stop 20,wrong,"Mincer and Polachek, another work on human capital"
+sample_0003,ref_49,https://w3id.org/oc/meta/br/061501541664,21.0,author_title,10.1021/ja00750a017,early stop 18 early stop 20,wrong,"part II of the series, the reference cites part I"
+sample_0003,ref_95,https://w3id.org/oc/meta/br/061101208479,20.0,author_title,10.1256/qj.04.141,early stop 18 early stop 20,wrong,another article with Houze among the authors
+sample_0004,ref_45,https://w3id.org/oc/meta/br/06010842359,18.0,author_title,10.3390/ijms26083791,early stop 18,wrong,another article on brain arteriovenous malformations
+sample_0004,ref_45,https://w3id.org/oc/meta/br/06150285646,20.0,author_title,10.1097/00006123-199804000-00057,early stop 20,wrong,another article on spinal arteriovenous malformations
+sample_0004,ref_78,https://w3id.org/oc/meta/br/0680853603,18.0,author_title,10.1016/j.jchromb.2016.07.027,early stop 18,wrong,another GC-ECNICI-MS article of Hanff
+sample_0005,ref_40,https://w3id.org/oc/meta/br/06020697390,18.0,author_title,N/A,early stop 18,wrong,"another article of Makransky, the reference cites the meta-analysis"
+sample_0005,ref_48,https://w3id.org/oc/meta/br/06019228398,21.0,author_title,N/A,early stop 18 early stop 20,reprint_record,"1989 Princeton book, matched to the record of 1992"
+sample_0005,ref_59,https://w3id.org/oc/meta/br/06103940371,18.0,author_title,10.1107/s0365110x48000570,early stop 18,wrong,"Pauling article of 1948, the reference cites the book"
+sample_0006,ref_79,https://w3id.org/oc/meta/br/062402053304,21.0,author_title,10.1143/jpsj.45.1756,early stop 18 early stop 20,wrong,"part III of the series, the reference cites part I"
+sample_0007,ref_69,https://w3id.org/oc/meta/br/0630229978,21.0,author_title,10.1007/s10107-021-01709-z,early stop 18 early stop 20,correct,"right article (online 2021, Math Program 2022)"
+sample_0007,ref_92,https://w3id.org/oc/meta/br/061502571050,19.0,author_title,10.1109/acc.2010.5531631,early stop 18,wrong,another paper of Sayed Hassen and Petersen (ACC 2010)
+sample_0007,ref_92,https://w3id.org/oc/meta/br/061901298721,20.0,author_title,10.1088/0953-4075/42/17/175501,early stop 20,related_record,"IFAC 2008 paper, matched to the 2009 journal version"
+sample_0007,ref_94,https://w3id.org/oc/meta/br/062101201904,18.0,author_title,10.1007/bf01069203,early stop 18,wrong,another paper of Satimov (1975)
+sample_0008,ref_38,https://w3id.org/oc/meta/br/06019244302,18.0,author_title,N/A,early stop 18,wrong,"Payne S.G., The Concept of Fascism"
+sample_0008,ref_65,https://w3id.org/oc/meta/br/06019152680,18.0,author_title,N/A,early stop 18,wrong,"Keynes 1937 article The General Theory of Employment in the Collected Writings, not the 1936 book"
+sample_0009,ref_29,https://w3id.org/oc/meta/br/06012401404,19.0,author_title,10.1016/j.patrec.2025.04.006,early stop 18,wrong,another graph representation learning article
+sample_0010,ref_94,https://w3id.org/oc/meta/br/062201694043,18.0,author_title,10.1148/radiographics.14.4.7938770,early stop 18,wrong,another From the Archives of the AFIP article (1994)
+sample_0010,ref_94,https://w3id.org/oc/meta/br/062301696824,21.0,author_title,10.1148/radiographics.22.5.g02se281191,early stop 20,wrong,another From the Archives of the AFIP article (2002)
+sample_0011,ref_34,https://w3id.org/oc/meta/br/062601283369,33.0,year_author_page,10.1093/oxfordjournals.cje.a035309,best candidate 18 best candidate 20 best candidate 22 best candidate 24 best candidate 26,correct,right article with its DOI
+sample_0011,ref_45,https://w3id.org/oc/meta/br/061801420336,21.0,author_title,10.3390/ijms21113894,early stop 18 early stop 20,wrong,correction notice of the cited article
+sample_0012,ref_38,https://w3id.org/oc/meta/br/06160695243,21.0,author_title,10.1109/tap.2013.2291236,early stop 18 early stop 20,wrong,another article of Sarabandi
+sample_0013,ref_68,https://w3id.org/oc/meta/br/06120965287,20.0,author_title,10.1177/0149206314527128,early stop 18 early stop 20,wrong,"Anderson et al. 2014, another work with a similar title"
+sample_0013,ref_85,https://w3id.org/oc/meta/br/06022296173,22.0,author_title,N/A,early stop 18 early stop 20 early stop 22,related_record,"JMLR article, matched to its preprint"
+sample_0014,ref_18,https://w3id.org/oc/meta/br/061602020936,18.0,year_author_page,10.3343/alm.2013.33.2.111,early stop 18,wrong,"another article, same year, volume and page"
+sample_0014,ref_3,https://w3id.org/oc/meta/br/0617053168,21.0,author_title,10.1007/978-3-662-36255-6,early stop 18 early stop 20,related_record,"5th edition of 1923, matched to the 1920 edition"
+sample_0014,ref_34,https://w3id.org/oc/meta/br/06019202405,18.0,author_title,N/A,early stop 18,wrong,the edited book that contains the cited chapter
+sample_0014,ref_34,https://w3id.org/oc/meta/br/06019283544,21.0,author_title,N/A,early stop 20,correct_record_without_doi,"right chapter, second record"
+sample_0014,ref_79,https://w3id.org/oc/meta/br/06022288229,21.0,author_title,N/A,early stop 18 early stop 20,related_record,"ECCV 2016 workshop paper, matched to its arXiv preprint"
+sample_0015,ref_60,https://w3id.org/oc/meta/br/06010239698,18.0,author_title,10.1007/s11707-025-1148-z,early stop 18,wrong,another article on networks
+sample_0015,ref_60,https://w3id.org/oc/meta/br/06010640318,21.0,author_title,10.1016/j.inpsyc.2025.100092,early stop 20,wrong,another article on networks
+sample_0016,ref_24,https://w3id.org/oc/meta/br/0605748354,20.0,author_title,10.1016/j.est.2024.115096,early stop 18 early stop 20,wrong,"another article of Gao (liquid, 2025), the reference cites the compressed one (2024)"
+sample_0017,ref_44,https://w3id.org/oc/meta/br/061601132214,18.0,author_title,10.1111/j.1467-2494.2004.00244_2.x,early stop 18,wrong,another article with Kim among the authors
+sample_0018,ref_6,https://w3id.org/oc/meta/br/06102527518,19.0,year_author_page,10.4103/2277-9183.113209,early stop 18,wrong,"another article, same year, volume and page"
+sample_0019,ref_97,https://w3id.org/oc/meta/br/06019528934,20.0,author_title,10.1136/sbmj.0307258,early stop 18 early stop 20,wrong,DOI of a Student BMJ review of the book (Crossref: journal-article by Haivas)

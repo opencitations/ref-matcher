@@ -53,7 +53,8 @@ references. Three files are named `SCI_26-28` instead of `COM-SCI_26-28`.
 | Manual check of the 219 matches it adds from threshold 26 down to 18 | `manual_check.py` | `manual_check/below_26/` (same files) |
 | Matches already in the OpenCitations Index | `index_check.py` | `index_check_input.csv`, `index_check_140.csv` |
 | References without a DOI that no matcher can link | `unmatchable.py` | `unmatchable.txt` |
-| Every threshold on the random sample, with and without `partial_ratio` | `run_thresholds.sh`, `thresholds.py` | report written by the run |
+| Every threshold on the held-out, the 914 and the random sample: best candidate with and without `partial_ratio`, early stop | `run_thresholds.sh`, `thresholds.py` | `thresholds_report.txt` (run of 1 December 2026, GROBID 0.9.1) |
+| Early stop against best candidate on the random sample, the records chosen by only one of them judged by hand | `early_stop.py` | `early_stop_first_sample/` (`judgements.csv`, `side_by_side.txt`, `meta_records.json`, `evaluation.txt`) |
 | Five rules against wrong matches below 24 points, frozen on 1 December 2026; their test on a second random sample (seed 8) | `rules.py`, `second_sample.sh` | `rules_first_sample/` (where they were written), `random_sample_2/`, `rules_second_sample/` |
 
 ## How to regenerate
@@ -113,12 +114,18 @@ python thresholds.py dump-rate <output folder of match_bulk.py --batches>
 
 # every threshold, with and without partial_ratio (batch matcher, Meta tables, GROBID 0.9.1)
 OUT=<folder> TABLES=<Meta tables> bash run_thresholds.sh
+# early stop against best candidate on the random sample, from the folder of run_thresholds.sh
+python early_stop.py side-by-side <folder> results/early_stop_first_sample
+python early_stop.py evaluate <folder> results/early_stop_first_sample      # after judging the new records
+# the same precision at 26 and 24 (97.9%, 95.2%; one record differs); at 18, 74.4% with early stop, 79.2% best candidate
 
 # the rules: on the first sample (reproduces the numbers they were written with), then the second sample
 python rules.py evaluate results/random_sample results/rules_first_sample
 SRC=<no_doi_references.jsonl> OUT=<folder> TABLES=<Meta tables> bash second_sample.sh
 python rules.py side-by-side results/random_sample_2 <folder>/sample_2_best_candidate results/rules_second_sample
 python rules.py evaluate results/random_sample_2 results/rules_second_sample      # after judging every match
+# second sample: 133/136 at 26; at 18, 76.8% without the rules and 93.6% with them (93.4% on the first sample);
+# both samples: 24 with rules 96.2% [94.0-97.7], 18 with rules 93.5% [91.1-95.3]
 ```
 
 ## The results
@@ -149,6 +156,14 @@ python rules.py evaluate results/random_sample_2 results/rules_second_sample    
   record carries the reviewed book's title and author, chapters of the cited book, datasets of the cited article,
   and other works by the same author. 8 of the 89 matches at 22 points are wrong, 30 of the 76 at 21, and all 17
   at 17-18.
+- `thresholds_report.txt`: accepted, wrong, recall and precision of the held-out, rate of the 914 and of the random
+  sample, at every threshold from 26 to 16, for the best candidate with and without `partial_ratio` and for the
+  early stop (one run per threshold). Both choices accept the same references. On the held-out the early stop
+  loses 0.7 points of precision at 26, 1.0 at 24 and 9.7 at 18 (98.2% to 88.5%); part of its wrong records below
+  22 are other records of the same work.
+- `early_stop_first_sample/judgements.csv`: the same scale as `manual_check/` for the 37 records that only one of the
+  two choices takes on the random sample (32 references). With the 360 judgements of `rules_first_sample/`, every
+  record chosen at thresholds 26-18 is judged.
 - `index_check_140.csv`: for each match, whether the Index already has the citation. The values are
   `present`, `citing_work_without_it` and `citing_work_absent`. The Index queried was that of 28 July 2026,
   which has the Crossref data of February 2026.

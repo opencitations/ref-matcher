@@ -1,0 +1,50 @@
+HELD-OUT, DOI inferred by Crossref (Table 7): 1869 references. accepted / wrong / recall / precision
+  best candidate, with partial     26: 1498/17/79.2/98.9  24: 1550/21/81.8/98.6  22: 1570/24/82.7/98.5  20: 1746/30/91.8/98.3  18: 1747/31/91.8/98.2  16: 1793/65/92.5/96.4
+  best candidate, without partial  26: 1497/15/79.3/99.0  24: 1549/19/81.9/98.8  22: 1569/22/82.8/98.6  20: 1746/28/91.9/98.4  18: 1747/29/91.9/98.3  16: 1793/63/92.6/96.5
+  early stop, with partial         26: 1498/27/78.7/98.2  24: 1550/37/81.0/97.6  22: 1570/55/81.1/96.5  20: 1746/151/85.3/91.4  18: 1747/201/82.7/88.5  16: 1793/299/79.9/83.3
+
+HELD-OUT, DOI deposited by the publisher (control): 1594 references. accepted / wrong / recall / precision
+  best candidate, with partial     26: 560/4/34.9/99.3  24: 584/7/36.2/98.8  22: 588/10/36.3/98.3  20: 590/11/36.3/98.1  18: 591/12/36.3/98.0  16: 594/15/36.3/97.5
+  best candidate, without partial  26: 560/4/34.9/99.3  24: 583/7/36.1/98.8  22: 588/11/36.2/98.1  20: 590/12/36.3/98.0  18: 590/12/36.3/98.0  16: 593/15/36.3/97.5
+  early stop, with partial         26: 560/8/34.6/98.6  24: 584/11/35.9/98.1  22: 588/18/35.8/96.9  20: 590/32/35.0/94.6  18: 591/39/34.6/93.4  16: 594/114/30.1/80.8
+
+914 WITHOUT DOI (the paper's sample): rate (95% CI, bootstrap over 88 publications)
+  best candidate, with partial     26: 12.5% [4.9-25.0]  24: 17.9% [8.8-30.7]  22: 21.9% [12.2-34.6]  20: 22.6% [13.0-35.3]  18: 23.0% [13.2-35.7]  16: 26.6% [16.1-39.5]
+  best candidate, without partial  26: 12.3% [4.7-24.7]  24: 17.7% [8.6-30.4]  22: 21.7% [12.0-34.4]  20: 22.3% [12.6-35.0]  18: 22.6% [12.9-35.4]  16: 26.4% [15.9-39.3]
+  early stop, with partial         26: 12.5% [4.9-25.0]  24: 17.9% [8.8-30.7]  22: 21.9% [12.2-34.6]  20: 22.6% [13.0-35.3]  18: 23.0% [13.2-35.7]  16: 26.6% [16.1-39.5]
+
+RANDOM SAMPLE (2000 references of the June 2026 dump): rate (95% Wilson CI), projection on 779,472,572, correct links with the held-out precision of the same configuration
+  best candidate, with partial     threshold 26:  141 of 2000, 7.0% [6.0-8.3], 55M identified, 54M correct (held-out precision 98.9%)
+  best candidate, with partial     threshold 24:  230 of 2000, 11.5% [10.2-13.0], 90M identified, 88M correct (held-out precision 98.6%)
+  best candidate, with partial     threshold 22:  321 of 2000, 16.1% [14.5-17.7], 125M identified, 123M correct (held-out precision 98.5%)
+  best candidate, with partial     threshold 20:  353 of 2000, 17.6% [16.0-19.4], 138M identified, 135M correct (held-out precision 98.3%)
+  best candidate, with partial     threshold 18:  360 of 2000, 18.0% [16.4-19.7], 140M identified, 138M correct (held-out precision 98.2%)
+  best candidate, with partial     threshold 16:  462 of 2000, 23.1% [21.3-25.0], 180M identified, 174M correct (held-out precision 96.4%)
+  best candidate, without partial  threshold 26:  138 of 2000, 6.9% [5.9-8.1], 54M identified, 53M correct (held-out precision 99.0%)
+  best candidate, without partial  threshold 24:  227 of 2000, 11.3% [10.0-12.8], 88M identified, 87M correct (held-out precision 98.8%)
+  best candidate, without partial  threshold 22:  316 of 2000, 15.8% [14.3-17.5], 123M identified, 121M correct (held-out precision 98.6%)
+  best candidate, without partial  threshold 20:  350 of 2000, 17.5% [15.9-19.2], 136M identified, 134M correct (held-out precision 98.4%)
+  best candidate, without partial  threshold 18:  355 of 2000, 17.8% [16.1-19.5], 138M identified, 136M correct (held-out precision 98.3%)
+  best candidate, without partial  threshold 16:  458 of 2000, 22.9% [21.1-24.8], 178M identified, 172M correct (held-out precision 96.5%)
+  early stop, with partial         threshold 26:  141 of 2000, 7.0% [6.0-8.3], 55M identified, 54M correct (held-out precision 98.2%)
+  early stop, with partial         threshold 24:  230 of 2000, 11.5% [10.2-13.0], 90M identified, 87M correct (held-out precision 97.6%)
+  early stop, with partial         threshold 22:  321 of 2000, 16.1% [14.5-17.7], 125M identified, 121M correct (held-out precision 96.5%)
+  early stop, with partial         threshold 20:  353 of 2000, 17.6% [16.0-19.4], 138M identified, 126M correct (held-out precision 91.4%)
+  early stop, with partial         threshold 18:  360 of 2000, 18.0% [16.4-19.7], 140M identified, 124M correct (held-out precision 88.5%)
+  early stop, with partial         threshold 16:  462 of 2000, 23.1% [21.3-25.0], 180M identified, 150M correct (held-out precision 83.3%)
+
+REFERENCES WHOSE OUTCOME CHANGES WITHOUT partial_ratio, best candidate (thresholds 26, 24, 20): to read
+  sample sample_0000/ref_60 threshold 24: https://w3id.org/oc/meta/br/061702555063 -> None | with: 'Nitrogen Transformations' | without: 'Nitrous Oxide As An Indicator Of Nitrogen Transformation In A Septic S'
+  sample sample_0006/ref_92 threshold 20: https://w3id.org/oc/meta/br/061501231525 -> None | with: 'Dekubitusprävalenzen In Deutschen Pflegeheimen Und Kliniken – Welche R' | without: 'A Longitudinal Study Of Web Pages Continued: A Report After Six Years'
+  sample sample_0007/ref_69 threshold 26: https://w3id.org/oc/meta/br/062102168602 -> None | with: 'Lohas' | without: 'Stochastic Variance-Reduced Prox-Linear Algorithms For Nonconvex Compo'
+  sample sample_0012/ref_73 threshold 20: https://w3id.org/oc/meta/br/06023878196 -> None | with: 'Induced Polarization Imparts Piezoelectricity In Non-Crystalline Polym' | without: 'Induced Polarization Imparts Piezoelectricity In Non-Crystalline Polym'
+  sample sample_0013/ref_27 threshold 26: https://w3id.org/oc/meta/br/06250847881 -> None | with: 'Re' | without: 'Study On Economic Evaluation Of The Northern Sea Route: Taking The Voy'
+  sample sample_0013/ref_85 threshold 26: https://w3id.org/oc/meta/br/061101993152 -> None | with: 'The Rock Burst Hazard Evaluation Using Statistical Learning Approaches' | without: 'A Statistical Learning Approach To Modal Regression'
+  without_doi without_doi/ref_552 threshold 26: https://w3id.org/oc/meta/br/0670269040 -> None | with: 'Thalassospira Sp. Isolated From The Oligotrophic Eastern Mediterranean' | without: 'Thalassospira Sp. Isolated From The Oligotrophic Eastern Mediterranean'
+  without_doi without_doi/ref_714 threshold 20: https://w3id.org/oc/meta/br/06102810369 -> None | with: 'Analysis Of Characteristics Of Bent Rib Waveguides' | without: 'Fuzzy Predictive Control For A Tubular Heat Exchanger System'
+  without_doi without_doi/ref_803 threshold 26: https://w3id.org/oc/meta/br/061601995171 -> None | with: 'Nd' | without: '"A Kick In The Pants" Or Mentoring As "A Brain To Pick, An Ear To List'
+  without_doi without_doi/ref_820 threshold 20: https://w3id.org/oc/meta/br/06019181912 -> https://w3id.org/oc/meta/br/06101289789 | with: 'The Autism Diagnostic Observation Schedule-Generic: A Standard Measure' | without: 'Utility Of The Autism Diagnostic Observation Schedule And The Brief Ob'
+  heldout heldout/ref_1436 threshold 26: https://w3id.org/oc/meta/br/0611089980 -> None | with: 'Microthrombomodulin' | without: 'Microthrombomodulin'
+  heldout heldout/ref_1493 threshold 26: https://w3id.org/oc/meta/br/06501178949 -> https://w3id.org/oc/meta/br/06150793752 | with: 'Simpo' | without: 'Coumarins Improved Type 2 Diabetes Induced By High-Fat Diet And Strept'
+  heldout heldout/ref_2761 threshold 24: https://w3id.org/oc/meta/br/0624053616 -> None | with: 'Unsaponifiable Matter In Plant Seed Oils' | without: 'Total Content Of Unsaponifiable Matter And Content Of Corresponding Ch'
+  heldout heldout/ref_447 threshold 26: https://w3id.org/oc/meta/br/06902188046 -> https://w3id.org/oc/meta/br/061301789004 | with: 'Preface' | without: 'Preferentially Quantized Linker DNA Lengths In Saccharomyces Cerevisia'

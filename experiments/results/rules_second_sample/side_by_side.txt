@@ -1,0 +1,1344 @@
+#1 sample_0015/ref_10 score 48 year_and_doi
+  FIELDS: {"author": "Mashiko, W.", "article-title": "2016a", "volume": "144", "first-page": "1069"}
+  TEXT: Mashiko, W.,  2016a:  A numerical study of the 6 May 2012 Tsukuba City supercell tornado. Part I: Vorticity sources of low-level and midlevel mesocyclones. Mon. Wea. Rev., 144, 1069–1092, https://doi.org/10.1175/MWR-D-15-0123.1.
+  META: A Numerical Study Of The 6 May 2012 Tsukuba City Supercell Tornado. Part I: Vorticity Sources Of Low-Level And Midlevel Mesocyclones | Mashiko, Wataru | 2016-02-23 | Monthly Weather Review | v.144 p.1069-1092 | journal article | 10.1175/mwr-d-15-0123.1
+
+#2 sample_0000/ref_39 score 33 author_title
+  FIELDS: {"author": "Arya", "year": "1986", "article-title": "Three novel genes of human T-lymphotropic virus type III: Immune reactivity of their products with sera from acquired immune deficiency syndrome patients", "volume": "83", "first-page": "2209"}
+  META: Three Novel Genes Of Human T-lymphotropic Virus Type III: Immune Reactivity Of Their Products With Sera From Acquired Immune Deficiency Synd… | Arya, S K; Gallo, R C | 1986-04 | Proceedings Of The National Academy Of Sciences | v.83 p.2209-2213 | journal article | 10.1073/pnas.83.7.2209
+
+#3 sample_0000/ref_63 score 33 author_title
+  FIELDS: {"author": "Benavides", "year": "2015", "article-title": "Growth kinetics and fucoxanthin production of Phaeodactylum tricornutum and Isochrysis galbana cultures at different light and agitation conditions", "journal-title": "J. Appl. Phycol.", "volume": "28", "first-page": "849"}
+  META: Growth Kinetics And Fucoxanthin Production Of Phaeodactylum Tricornutum And Isochrysis Galbana Cultures At Different Light And Agitation Con… | Gomez-Loredo, Alma; Benavides, Jorge; Rito-Palomares, Marco | 2015-06-06 | Environmental Biology Of Fishes | v.28 p.849-860 | journal article | 10.1007/s10811-015-0635-0
+
+#4 sample_0001/ref_52 score 33 author_title
+  FIELDS: {"author": "NR Galloway", "year": "1967", "journal-title": "J. Ophthal", "volume": "51", "first-page": "261"}
+  TEXT: Galloway, N. R.: Early receptor potential in the human eye. Brit. J. Ophthal. 51, 261 (1967).
+  META: Early Receptor Potential In The Human Eye. | Galloway, N R | 1967-04-01 | British Journal Of Ophthalmology | v.51 p.261-264 | journal article | 10.1136/bjo.51.4.261
+
+#5 sample_0002/ref_37 score 33 author_title
+  FIELDS: {"author": "Gaballah", "year": "2013", "article-title": "Production of Iron from Mill Scale Industrial Waste via Hydrogen", "journal-title": "Open J. Inorg. Non-Met. Mater.", "volume": "03", "first-page": "23"}
+  META: Production Of Iron From Mill Scale Industrial Waste Via Hydrogen | Gaballah, N. M.; Zikry, A. F.; Khalifa, M. G. | 2013 | Open Journal Of Inorganic Non-metallic Materials | v.03 p.23-28 | journal article | 10.4236/ojinm.2013.33005
+
+#6 sample_0002/ref_58 score 33 author_title
+  FIELDS: {"author": "Asok", "year": "2016", "article-title": "Comparing Euler classes", "journal-title": "Q. J. Math.", "volume": "67", "first-page": "603"}
+  META: Comparing Euler Classes | Asok, A.; Fasel, J. | 2016-09-30 | The Quarterly Journal Of Mathematics | v.67 p.603-635 | journal article | 10.1093/qmath/haw033
+
+#7 sample_0003/ref_5 score 33 author_title
+  FIELDS: {"author": "M Urban", "year": "1996", "journal-title": "Mol Gen Genet", "volume": "251", "first-page": "31"}
+  TEXT: Urban M, Kahmann R, Bölker M. Identification of the pheromone response element in Ustilago maydis. Mol Gen Genet. 1996;251(1):31–7.
+  META: Identification Of The Pheromone Response Element In | Urban, Martin; Kahmann, Regine; Bölker, M. | 1996 | Molecular And General Genetics MGG | v.251 p.31 | journal article | 10.1007/s004380050136
+
+#8 sample_0003/ref_82 score 33 author_title
+  FIELDS: {"author": "Siegel", "year": "2025", "article-title": "Cancer statistics, 2025", "journal-title": "CA Cancer J. Clin.", "volume": "75", "first-page": "10"}
+  META: Cancer Statistics, 2025. | Siegel, Rebecca L; Kratzer, Tyler B; Giaquinto, Angela N | 2025 | CA: A Cancer Journal For Clinicians | v.75 p.10-45 | journal article | N/A
+
+#9 sample_0005/ref_43 score 33 year_author_page
+  FIELDS: {"author": "Hägglund", "year": "1958", "article-title": "‘Die Bedeutung der “regula fidei” als Grundlage theologischer Aussagen’", "journal-title": "StTh", "volume": "12", "first-page": "1"}
+  META: Die Bedeutung Der ≫Regula Fidei≪ Als Grundlage Theologischer Aussagen | Hägglund, Bengt | 1958-01 | Studia Theologica - Nordic Journal Of Theology | v.12 p.1-44 | journal article | 10.1080/00393385808599786
+
+#10 sample_0005/ref_52 score 33 author_title
+  FIELDS: {"year": "1980", "journal-title": "PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA-BIOLOGICAL SCIENCES", "volume": "77", "first-page": "6754"}
+  TEXT: WYMAN, A.R., A HIGHLY POLYMORPHIC LOCUS IN HUMAN DNA, PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA-BIOLOGICAL SCIENCES 77: 6754 (1980).
+  META: A Highly Polymorphic Locus In Human DNA. | Wyman, A R; White, R | 1980-11 | Proceedings Of The National Academy Of Sciences | v.77 p.6754-6758 | journal article | 10.1073/pnas.77.11.6754
+
+#11 sample_0005/ref_59 score 33 author_title
+  FIELDS: {"author": "Fuzier", "year": "2010", "article-title": "Anxiété : facteur prédictif d’échec du bloc axillaire sous neurostimulation ?", "journal-title": "AFAR", "volume": "29", "first-page": "776"}
+  META: Anxiété : Facteur Prédictif D’Échec Du Bloc Axillaire Sous Neurostimulation ? | Fuzier, R.; Lavidale, M.; Bataille, B. | 2010-11 | Annales Françaises d'Anesthésie Et De Réanimation | v.29 p.776-781 | journal article | 10.1016/j.annfar.2010.08.010
+
+#12 sample_0005/ref_90 score 33 author_title
+  FIELDS: {"author": "Mankin", "year": "1987", "article-title": "Lucilius and Archilochus: Fragment 698 (Marx)", "journal-title": "AJP", "volume": "108", "first-page": "405"}
+  META: Lucilius And Archilochus: Fragment 698 (Marx) | Mankin, David | 1987 | The American Journal Of Philology | v.108 p.405 | journal article | 10.2307/294828
+
+#13 sample_0006/ref_1 score 33 author_title
+  FIELDS: {"author": "Baccile", "year": "2011", "article-title": "Structural insights on nitrogen-containing hydrothermal carbon using solid-state magic angle spinning 13C and 15N nuclear magnetic resonance", "journal-title": "J. Phys. Chem.", "volume": "115", "first-page": "8976"}
+  META: Structural Insights On Nitrogen-Containing Hydrothermal Carbon Using Solid-State Magic Angle Spinning 13C And 15N Nuclear Magnetic Resonance | Baccile, Niki; Laurent, Guillaume; Coelho, Cristina | 2011-04-21 | The Journal Of Physical Chemistry C | v.115 p.8976-8982 | journal article | 10.1021/jp2015512
+
+#14 sample_0006/ref_16 score 33 author_title
+  FIELDS: {"author": "Teräsvirta", "year": "1994", "article-title": "Specification, estimation, and evaluation of smooth transition autoregressive models", "journal-title": "J. Am. Stat. Assoc.", "volume": "89", "first-page": "208"}
+  META: Specification, Estimation, And Evaluation Of Smooth Transition Autoregressive Models | Terasvirta, Timo | 1994-03 | Journal Of The American Statistical Association | v.89 p.208 | journal article | 10.2307/2291217
+
+#15 sample_0006/ref_39 score 33 author_title
+  FIELDS: {"author": "Alber", "year": "1985", "article-title": "A genetic screen for mutations that increase the thermal stability of phage T4 lysozyme", "volume": "82", "first-page": "747"}
+  META: A Genetic Screen For Mutations That Increase The Thermal Stability Of Phage T4 Lysozyme. | Alber, T; Wozniak, J A | 1985-02 | Proceedings Of The National Academy Of Sciences | v.82 p.747-750 | journal article | 10.1073/pnas.82.3.747
+
+#16 sample_0007/ref_2 score 33 author_title
+  FIELDS: {"author": "McAlpine, H.M.; Morton, J.J.; Leckie, B.; Rumley, A.; Gillen, G.; Dargie, H.J.", "year": "1988", "article-title": "Neuroendocrine activation after acute myocardial infarction", "journal-title": "BrHeart", "volume": "60", "first-page": "117"}
+  TEXT: McAlpine HM, Morton JJ, Leckie B, Rumley A, Gillen G, Dargie HJ. Neuroendocrine activation after acute myocardial infarction. BrHeart 1988;60:117-24. _
+  META: Neuroendocrine Activation After Acute Myocardial Infarction. | McAlpine, H M; Morton, J J; Leckie, B | 1988-08-01 | Heart | v.60 p.117-124 | journal article | 10.1136/hrt.60.2.117
+
+#17 sample_0007/ref_83 score 33 author_title
+  FIELDS: {"author": "Weymouth", "year": "1982", "article-title": "Symptomatic zinc deficiency in a premature infant", "journal-title": "Aust Paediatr J", "volume": "18", "first-page": "208"}
+  META: Symptomatic Zinc Deficiency In A Premature Infant | Weymouth, Robert D.; Kelly, Robert; Lansdell, Barry J. | 1982-09 | Journal Of Paediatrics And Child Health | v.18 p.208-210 | journal article | 10.1111/j.1440-1754.1982.tb02031.x
+
+#18 sample_0007/ref_85 score 33 author_title
+  FIELDS: {"author": "Hutzenthaler", "year": "2010", "article-title": "Strong and weak divergence in finite time of Euler’s method for stochastic differential equations with non-globally Lipschitz continuous coefficients", "journal-title": "Proc. R. Soc. Lond. Ser. A Math. Phys. Eng. Sci.", "volume": "467", "…
+  META: Strong And Weak Divergence In Finite Time Of Euler's Method For Stochastic Differential Equations With Non-Globally Lipschitz Continuous Coe… | Hutzenthaler, Martin; Jentzen, Arnulf; Kloeden, Peter E. | 2010-12-15 | Proceedings Of The Royal Society A: Mathematical, Physical A… | v.467 p.1563-1576 | journal article | 10.1098/rspa.2010.0348
+
+#19 sample_0008/ref_3 score 33 author_title
+  FIELDS: {"author": "Chow", "year": "2001", "article-title": "How (the) Inscrutable Chinese Led to Globalized Theory", "journal-title": "PMLA", "volume": "116", "first-page": "69"}
+  META: How (The) Inscrutable Chinese Led To Globalized Theory | Chow, Rey | 2001-01 | PMLA/Publications Of The Modern Language Association Of Amer… | v.116 p.69-74 | journal article | 10.1632/pmla.2001.116.1.69
+
+#20 sample_0013/ref_3 score 33 author_title
+  FIELDS: {"author": "Jones", "year": "1961", "article-title": "Volume of a swallow", "journal-title": "Am J Dis Child", "volume": "102", "first-page": "427"}
+  META: Volume Of A Swallow | Jones, Daniel V. | 1961-09-01 | Archives Of Pediatrics & Adolescent Medicine | v.102 p.427 | journal article | 10.1001/archpedi.1961.02080010429023
+
+#21 sample_0013/ref_34 score 33 author_title
+  FIELDS: {"author": "Vakkari", "year": "2012", "article-title": "Search effort degrades search output but improves task outcome", "journal-title": "Journal of the Association for Information Science and Technology", "volume": "63", "first-page": "657"}
+  META: Search Effort Degrades Search Output But Improves Task Outcome | Vakkari, Pertti; Huuskonen, Saila | 2012-01-17 | Journal Of The American Society For Information Science And … | v.63 p.657-670 | journal article | 10.1002/asi.21683
+
+#22 sample_0015/ref_28 score 33 author_title
+  FIELDS: {"author": "Navarro", "year": "2014", "article-title": "Efficacy and safety of a phyto-SERM as an alternative to hormone therapy", "journal-title": "Climacteric", "volume": "18", "first-page": "350"}
+  META: Efficacy And Safety Of A phyto-SERM As An Alternative To Hormone Therapy | Sánchez Borrego, Rafael; Navarro, M. C.; Llaneza, Placido | 2014-11-03 | Climacteric | v.18 p.350-357 | journal article | 10.3109/13697137.2014.960383
+
+#23 sample_0015/ref_39 score 33 author_title
+  FIELDS: {"author": "N Srivastava", "year": "2014", "journal-title": "J Mach Learn Res", "volume": "15", "first-page": "1929"}
+  TEXT: Srivastava N, Hinton G, Krizhevsky A, Sutskever I, Salakhutdinov R. Dropout: a simple way to prevent neural networks from overfitting. J Mach Learn Res. 2014;15(1):1929–58.
+  META: Dropout: A Simple Way To Prevent Neural Networks From Overfitting" | Srivastava, N; Hinton, G; Krizhevsky, A | 2014 | The Journal Of Machine Learning Research | v.15 p.1929-1958 | journal article | 10.5555/2627435.2670313
+
+#24 sample_0015/ref_86 score 33 author_title
+  FIELDS: {"author": "Shane", "year": "2000", "article-title": "The promise of entrepreneurship as a field of research", "journal-title": "Acad. Manag. Rev.", "volume": "25", "first-page": "217"}
+  META: The Promise Of Entrepreneurship As A Field Of Research | Shane, Scott; Venkataraman, S. | 2000-01 | Academy Of Management Review | v.25 p.217-226 | journal article | 10.5465/amr.2000.2791611
+
+#25 sample_0016/ref_23 score 33 author_title
+  FIELDS: {"author": "R. Jeltsch", "year": "1978", "journal-title": "B. I. T.", "volume": "18", "first-page": "170"}
+  TEXT: Jeltsch, R.: Stability on the imaginary axis andA-stability of linear multistep methods. B. I. T.18, 170–174 (1978).
+  META: Stability On The Imaginary Axis andA-stability Of Linear Multistep Methods | Jeltsch, R. | 1978-06 | Mythos | v.18 p.170-174 | journal article | 10.1007/bf01931693
+
+#26 sample_0016/ref_52 score 33 author_title
+  FIELDS: {"author": "Begent", "year": "1970", "article-title": "Growth rate in vivo of platelet thrombi, produced by iontophoresis of ADP, as a function of mean blood flow velocity", "volume": "227", "first-page": "926"}
+  META: Growth Rate In Vivo Of Platelet Thrombi, Produced By Iontophoresis Of ADP, As A Function Of Mean Blood Flow Velocity | Begent, Nicola; Born, G. V. R. | 1970-08 | Nature | v.227 p.926-930 | journal article | 10.1038/227926a0
+
+#27 sample_0016/ref_71 score 33 author_title
+  FIELDS: {"author": "Preusser", "year": "2008", "article-title": "Luminescence dating: basics, methods and applications", "journal-title": "Quat. Sci. J.", "volume": "57", "first-page": "95"}
+  META: Luminescence Dating: Basics, Methods And Applications | Preusser, Frank; Degering, Detlev; Fuchs, Markus | 2008-08-01 | E&G Quaternary Science Journal | v.57 p.95-149 | journal article | 10.23689/fidgeo-1272 10.3285/eg.57.1-2.5
+
+#28 sample_0017/ref_66 score 33 author_title
+  FIELDS: {"author": "A Roerden", "year": "2021", "journal-title": "J. Dtsch. Dermatol. Ges.", "volume": "19", "first-page": "352"}
+  TEXT: Roerden A, Neunhoeffer F, Götz A, Häfner H, Kofler L (2021) Vorteile, Sicherheit und Nebenwirkungen der Tumeszenz-Lokalanästhesie bei dermatologischen Operationen an Säuglingen. J Dtsch Dermatol Ges 19:352–358
+  META: Vorteile, Sicherheit Und Nebenwirkungen Der Tumeszenz‐Lokalanästhesie Bei Dermatologischen Operationen An Säuglingen | Roerden, Alisa; Neunhoeffer, Felix; Götz, Angelika | 2021-03 | JDDG: Journal Der Deutschen Dermatologischen Gesellschaft | v.19 p.352-358 | journal article | 10.1111/ddg.14340_g
+
+#29 sample_0017/ref_67 score 33 author_title
+  FIELDS: {"author": "Lin, C.", "year": "2020", "article-title": "Glycine enhances satellite cell proliferation, cell transplantation, and oligonucleotide efficacy in dystrophic muscle", "volume": "28", "first-page": "1339"}
+  TEXT: Lin, C., Han, G., Ning, H., Song, J., Ran, N., Yi, X., Seow, Y., and Yin, H. (2020). Glycine enhances satellite cell proliferation, cell transplantation, and oligonucleotide efficacy in dystrophic muscle. Molecular Therapy, 28(5): 1339–1358, https://doi.org/10.1016/j.ymthe.2020.03.003.
+  META: Glycine Enhances Satellite Cell Proliferation, Cell Transplantation, And Oligonucleotide Efficacy In Dystrophic Muscle | Lin, Caorui; Han, Gang; Ning, Hanhan | 2020-05 | Molecular Therapy | v.28 p.1339-1358 | journal article | 10.1016/j.ymthe.2020.03.003
+
+#30 sample_0019/ref_61 score 33 author_title
+  FIELDS: {"author": "L Casaburi", "year": "2022", "article-title": "Using Individual-Level Randomized Treatment to Learn about Market Structure", "journal-title": "American Economic Journal: Applied Economics", "volume": "14", "first-page": "58"}
+  META: Using Individual-Level Randomized Treatment To Learn About Market Structure | Casaburi, Lorenzo; Reed, Tristan | 2022-10-01 | American Economic Journal: Applied Economics | v.14 p.58-90 | journal article | 10.1257/app.20200306
+
+#31 sample_0001/ref_95 score 32 author_title
+  FIELDS: {"author": "Mudd", "year": "1955", "article-title": "Magnesium antagonism of the uncoupling of oxidative phosphorylation by iodothyronines", "volume": "41", "first-page": "571"}
+  META: Magnesium Antagonism Of The Uncoupling Of Oxidative Phosphorylation By Iodo-Thyronines | Mudd, S. Harvey; Park, Janey Harting; Lipmann, Fritz | 1955-08-15 | Cell Biology And Toxicology | v.41 p.571-576 | journal article | 10.1073/pnas.41.8.571
+
+#32 sample_0007/ref_25 score 32 author_title
+  FIELDS: {"author": "Rousseaux", "year": "2001", "article-title": "An LCA of alternative wastewater sludge treatment scenarios", "journal-title": "Resour. Conserv. Recycl.", "volume": "35", "first-page": "191"}
+  META: An LCA Of Alternative Wastewater Sludge Treatment Scenarios | Suh, Young-Jin; Rousseaux, Patrick | 2002-05 | Resources, Conservation And Recycling | v.35 p.191-200 | journal article | 10.1016/s0921-3449(01)00120-3
+
+#33 sample_0007/ref_54 score 32 author_title
+  FIELDS: {"author": "Morales-Nin", "year": "1996", "article-title": "Distribution and biology of Alepocephalus rostratus from the Mediterranean Sea", "journal-title": "J. Fish. Biol.", "volume": "48", "first-page": "1097"}
+  META: Distribution And Biology Of Alepocephalus Rostvatus From The Mediterranean Sea | Morales-Nin, B.; Massuti, E.; Stefanescu, C. | 1996-06 | Journal Of Eukaryotic Microbiology | v.48 p.1097-1112 | journal article | 10.1111/j.1095-8649.1996.tb01807.x
+
+#34 sample_0007/ref_74 score 32 author_title
+  FIELDS: {"author": "Abdullah", "year": "2013", "article-title": "Study on the relationship of the phenolic, flavonoid and tannin content to the antioxidant activity of Garcinia Antroviridis", "journal-title": "J Appl Sci", "volume": "1", "first-page": "95"}
+  META: Study On The Relationship Of The Phenolic, Flavonoid And Tannin Content To The Antioxidant Activity Of Garcinia Atroviridis | Abdullah, Ainnie Rahayu; Bakhari, Nor Aziyah; Osman, Hasnah | 2013-12 | Universal Journal Of Applied Science | v.1 p.95-100 | journal article | 10.13189/ujas.2013.010304
+
+#35 sample_0008/ref_8 score 32 author_title
+  FIELDS: {"author": "Yang-Snyder", "year": "1998", "article-title": "Spontaneous expression of interleukin-2 in vivo in specific tissues of young mice", "journal-title": "Dev. Immunol.", "volume": "5", "first-page": "223"}
+  META: Spontaneous Expression Of Interleukin-2In Vivoin Specific Tissues Of Young Mice | Yang-Snyder, Julia A.; Rothenberg, Ellen V. | 1998 | Developmental Immunology | v.5 p.223-245 | journal article | 10.1155/1998/12421
+
+#36 sample_0010/ref_22 score 32 author_title
+  FIELDS: {"author": "Rangarajan", "year": "2015", "article-title": "Process development and intensification for enhanced production of Bacillus lipopeptides", "journal-title": "BGER", "volume": "31", "first-page": "46"}
+  META: Process Development And Intensification For Enhanced Production ofBacilluslipopeptides | Rangarajan, Vivek; Clarke, Kim Gail | 2015-07-03 | Biotechnology And Genetic Engineering Reviews | v.31 p.46-68 | journal article | 10.1080/02648725.2016.1166335
+
+#37 sample_0010/ref_24 score 32 author_title
+  FIELDS: {"author": "Swan", "year": "1957", "article-title": "Localization of left to right shunts", "volume": "32", "first-page": "486"}
+  META: Localization Of Left-To-Right Shunts | Swan, H.J.C.; Wood, Earl H. | 1957-09 | Mayo Clinic Proceedings | v.32 p.486-491 | journal article | 10.1016/s0025-6196(25)10450-3
+
+#38 sample_0010/ref_25 score 32 year_author_page
+  FIELDS: {"author": "L.V. Mironova", "year": "2014", "journal-title": "Epidemiol. Infekts. Bolezn.", "volume": "19", "first-page": "27"}
+  TEXT: Mironova, L.V., Basov, E.A., Afanasev, M.V., and Hunheeva, Zh.Yu., MALDI-TOF mass-spectrometric analysis with molecular and genetic identification of Vibrio spp. in the system of the monitoring vibrio flora in surface water reservoirs, Epidemiol. Infekts. Bolezn., 2014, vol. 19, no. 6, pp. 27–36.
+  META: MALDI-ToF Mass Spectrometry Analysis With Molecular Genetic Identification Of Vibrio Spp. In The System Of The Monitoring Of Vibrio Flora Of… | Mironova, L. V; Basov, E. A; Afanasev, M. V | 2014-12-15 | Epidemiology And Infectious Diseases | v.19 p.27-36 | journal article | 10.17816/eid40838
+
+#39 sample_0013/ref_5 score 32 author_title
+  FIELDS: {"author": "D-Y Oh", "year": "2022", "journal-title": "Clin Oncol", "volume": "40", "first-page": "378"}
+  TEXT: Oh D-Y, He AR, Qin S, et al. A phase 3 randomized, double‐blind,placebo‐controlled study of durvalumab in combination with gemcitabine plus cisplatin (GemCis) in patients (pts) With advanced biliary tract cancer (BTC): TOPAZ‐1[J]. Clin Oncol. 2022;40(4suppl):378.
+  META: A Phase 3 Randomized, Double-Blind, Placebo-Controlled Study Of Durvalumab In Combination With Gemcitabine Plus Cisplatin (GemCis) In Patien… | Oh, Do-Youn; He, Aiwu Ruth; Qin, Shukui | 2022-02-01 | Journal Of Clinical Oncology | v.40 p.378 | journal article | 10.1200/jco.2022.40.4_suppl.378
+
+#40 sample_0014/ref_52 score 32 author_title
+  FIELDS: {"author": "AM Wazwaz", "year": "2008", "article-title": "N-soliton solution for the combined KdV-CDG equation and the KdV-Lax equation", "journal-title": "Appl Math Comput", "volume": "203", "first-page": "402"}
+  META: N-soliton Solutions For The Combined KdV–CDG Equation And The KdV–Lax Equation | Wazwaz, Abdul-Majid | 2008-09 | Applied Mathematics And Computation | v.203 p.402-407 | journal article | 10.1016/j.amc.2008.04.047
+
+#41 sample_0015/ref_77 score 32 author_title
+  FIELDS: {"author": "Townsend", "year": "1912", "article-title": "The northern elephant seal Macrorhnus angustirostris Gill", "journal-title": "Zoological", "volume": "1", "first-page": "159"}
+  META: The Northern Elephant Seal, Macrorhinus Angustirostris, Gill | Townsend, Charles Haskins | 1912-04-15 | Zoologica : Scientific Contributions Of The New York Zoologi… | v.1 p.159-173 | journal article | 10.5962/p.206594
+
+#42 sample_0018/ref_65 score 32 author_title
+  FIELDS: {"author": "Weiss", "year": "1993", "article-title": "Long-Term Changes in US Agricultural Output Per Worker, 1800–1900.", "journal-title": "Economic History Review", "volume": "46", "first-page": "324"}
+  META: Long-term Changes In US Agricultural Output Per Worker, 1800-1800 | Weiss, Thomas | 1993-05 | The Economic History Review | v.46 p.324-341 | journal article | 10.1111/j.1468-0289.1993.tb01336.x
+
+#43 sample_0001/ref_51 score 31 author_title
+  FIELDS: {"author": "yatsuk", "year": "2012", "article-title": "Regularities of frequency scanning in waveguide-slot antenna excited by slow wave", "journal-title": "Physical Basis of Instrumentation", "volume": "1", "first-page": "7"}
+  META: Regularities Of Frequency Scanning In Slotted Waveguide Antenna Excited With Slowed-Down Wave | Yatsuk, L.P.; Rus Харьковский Национальный Университет Им. В.Н. Каразина Украина… | 2012-03-15 | Физические Основы Приборостроения | v.1 p.7-15 | journal article | 10.25210/jfop-1201-007015
+
+#44 sample_0012/ref_10 score 31 author_title
+  FIELDS: {"author": "Li", "year": "2019", "article-title": "New adaptive Barzilai–Borwein step length and its application in solving large scale optimization problems", "journal-title": "ANZIAM J.", "volume": "61", "first-page": "76"}
+  META: New Adaptive Barzilai–Borwein Step Size And Its Application In Solving Large-Scale Optimization Problems | Li, Ting; Wan, Zhong | 2018-12-03 | The ANZIAM Journal | v.61 p.76-98 | journal article | 10.1017/s1446181118000263
+
+#45 sample_0018/ref_90 score 31 author_title
+  FIELDS: {"year": "1987", "journal-title": "Exp Clin Endocrinol", "volume": "90", "first-page": "264"}
+  TEXT: Besch W, Woltanski KP, Keilacker H, Diaz-Alonso JM, Schulz B, Amendt P, Kohnert KD, Ziegler M. Measurement of insulin in human sera using a new RIA kit, 1: insulin determination in the absence of insulin antibodies–conventional assay and micro modification. Exp Clin Endocrinol. 1987; 90: 264–270.
+  META: Measurement Of Insulin In Human Sera Using A New RIA Kit. 1. Insulin Determination In The Absence Of Insulin Antibodies — Conventional Assay… | Besch, W.; Woltanski, K.-P.; Keilacker, H. | 2009-07-16 | Experimental And Clinical Endocrinology | v.90 p.264-270 | journal article | 10.1055/s-0029-1210700
+
+#46 sample_0001/ref_22 score 30 author_title
+  FIELDS: {"author": "Arshad", "year": "2002", "article-title": "Ethylene in agriculture: synthetic and natural sources and applications", "first-page": "289"}
+  META: Ethylene In Agriculture: Synthetic And Natural Sources And Applications | Arshad, Muhammad; Frankenberger, William T. | 2002 | Ethylene | v. p.289-335 | book chapter | 10.1007/978-1-4615-0675-1_8
+
+#47 sample_0001/ref_41 score 30 author_title
+  FIELDS: {"author": "A El-Ajou", "year": "2015", "journal-title": "Appl Math Comput", "volume": "257", "first-page": "119"}
+  TEXT: El-Ajou A, Arqub OA, Momani S, Baleanu D, Alsaedi A (2015) A novel expansion iterative method for solving linear partial differential equations of fractional order. Appl Math Comput 257:119–133
+  META: A Novel Expansion Iterative Method For Solving Linear Partial Differential Equations Of Fractional Order | El-Ajou, Ahmad; Arqub, Omar Abu; Momani, Shaher | 2015-04 | Applied Mathematics And Computation | v.257 p.119-133 | journal article | 10.1016/j.amc.2014.12.121
+
+#48 sample_0001/ref_48 score 30 author_title
+  FIELDS: {"author": "W. F. Lever", "year": "1965", "volume-title": "Handbuch der Haut- und Geschlechtskrankheiten, Ergänzungswerk, Bd. II", "first-page": "608"}
+  TEXT: Lever, W. F.: Pemphigus. Pemphigoid. Pemphigus familiaris benignus. In: Jadassohn, J.: Handbuch der Haut- und Geschlechtskrankheiten, Ergänzungswerk, Bd. II, Teil 2, S. 608?700. Berlin, Heidelberg, New York: Springer 1965.
+  META: Pemphigus. Pemphigoid. Pemphigus Familiaris Benignus | Lever, Walter F. | 1965 | Entzündliche Dermatosen II | v. p.608-700 | book chapter | 10.1007/978-3-642-86596-1_18
+
+#49 sample_0002/ref_66 score 30 author_title
+  FIELDS: {"author": "JB Foster", "year": "2016", "volume-title": "Changing our environment, changing ourselves", "first-page": "101"}
+  TEXT: Foster, J. B., & Clark, B. (2016b). Marx’s universal metabolism of nature and the Frankfurt School: Dialectical contradictions and critical syntheses. In J. S. Ormrod (Ed.), Changing our environment, changing ourselves (pp. 101–135). Palgrave Macmillan.
+  META: Marx’s Universal Metabolism Of Nature And The Frankfurt School: Dialectical Contradictions And Critical Syntheses | Foster, John Bellamy; Clark, Brett | 2016 | Changing Our Environment, Changing Ourselves | v. p.101-135 | book chapter | 10.1057/978-1-137-56991-2_5
+
+#50 sample_0003/ref_16 score 30 author_title
+  FIELDS: {"author": "A. Ghouila-Houri", "year": "1967", "journal-title": "Revue d’informatique et de Recherche opérationnelle", "volume": "4", "first-page": "7"}
+  TEXT: Ghouila-Houri, A.: Sur la généralisation de la notion de commande d’un système guidable. Revue d’informatique et de Recherche opérationnelle 4, 7–32 (1967)
+  META: Sur La Généralisation De La Notion De Commande D'Un Système Guidable | Ghouila-Houri, Alain | 1967 | Revue Française D'Informatique Et De Recherche Opérationnell… | v.1 p.7-32 | journal article | 10.1051/m2an/1967010400071
+
+#51 sample_0003/ref_70 score 30 author_title
+  FIELDS: {"author": "N Adler", "year": "2014", "journal-title": "Transp Res A", "volume": "64", "first-page": "92"}
+  TEXT: Adler N, Liebert V (2014) Joint impact of competition, ownership form and economic regulation airport performance and pricing. Transp Res A 64:92–109
+  META: Joint Impact Of Competition, Ownership Form And Economic Regulation On Airport Performance And Pricing | Adler, Nicole; Liebert, Vanessa | 2014-06 | Transportation Research Part A: Policy And Practice | v.64 p.92-109 | journal article | 10.1016/j.tra.2014.03.008
+
+#52 sample_0004/ref_44 score 30 author_title
+  FIELDS: {"author": "Chan", "year": "2015", "article-title": "Pcanet: A simple deep learning baseline for image classification", "first-page": "5017"}
+  META: PCANet: A Simple Deep Learning Baseline For Image Classification? | Chan, Tsung-Han; Jia, Kui; Gao, Shenghua | 2015-12 | IEEE Transactions On Image Processing | v.24 p.5017-5032 | journal article | 10.1109/tip.2015.2475625
+
+#53 sample_0005/ref_26 score 30 author_title
+  FIELDS: {"author": "Awika,", "year": "2017", "article-title": "Bioactive polyphenols and peptides in cowpea (Vigna unguiculata) and their health promoting properties: A review", "volume": "38", "first-page": "686"}
+  META: Bioactive Polyphenols And Peptides In Cowpea ( Vigna Unguiculata ) And Their Health Promoting Properties: A Review | Awika, Joseph M.; Duodu, Kwaku G. | 2017-11 | Journal Of Functional Foods | v.38 p.686-697 | journal article | 10.1016/j.jff.2016.12.002
+
+#54 sample_0005/ref_51 score 30 year_author_page
+  FIELDS: {"author": "Milani", "year": "1988", "article-title": "Basement control, and transfer tectonics in the Recôncavo-Tucano-Jatoba rift, northeast Brazil", "volume-title": "Tectonophysics", "first-page": "41"}
+  META: Basement Control And Transfer Tectonics In The Recôncavo-Tucano-Jatobá Rift, Northeast Brazil | Milani, Edison José; Davison, Ian | 1988-11 | Tectonophysics | v.154 p.41-70 | journal article | 10.1016/0040-1951(88)90227-2
+
+#55 sample_0005/ref_70 score 30 author_title
+  FIELDS: {"author": "G Adomavicius", "year": "2021", "article-title": "Context-aware recommender systems: From foundations to recent developments context-aware recommender systems", "journal-title": "Recommender Systems Handbook", "first-page": "211"}
+  META: Context-Aware Recommender Systems: From Foundations To Recent Developments | Adomavicius, Gediminas; Bauman, Konstantin; Tuzhilin, Alexander | 2021-11-22 | Recommender Systems Handbook | v. p.211-250 | book chapter | 10.1007/978-1-0716-2197-4_6
+
+#56 sample_0005/ref_98 score 30 author_title
+  FIELDS: {"author": "Benoit", "year": "1998", "article-title": "Evaluation of the antibody response after oral immunization by microparticles containing an antigen from Schistosoma mansoni", "first-page": "137"}
+  META: Evaluation Of The Antibody Response After Oral Immunization By Microparticles Containing An Antigen From Schistosoma Mansoni | Benoit, Marie-Ange; Baras, Benoît; Poulain-Godefroy, Odile | 1998 | Biomedical Science And Technology | v. p.137-144 | book chapter | 10.1007/978-1-4615-5349-6_15
+
+#57 sample_0006/ref_32 score 30 author_title
+  FIELDS: {"author": "Clark", "year": "1966", "article-title": "Thermal conductivity", "journal-title": "AAPG Mem", "volume": "97", "first-page": "459"}
+  META: Section 21: Thermal Conductivity | Clark, Sydney P. | 1966 | Geological Society Of America Memoirs | v. p.459-482 | book chapter | 10.1130/mem97-p459
+
+#58 sample_0006/ref_34 score 30 author_title
+  FIELDS: {"author": "D Gwatkin", "year": "2000", "journal-title": "Bulletin of the World Health Organization", "volume": "78", "first-page": "3"}
+  TEXT: Gwatkin, D. (2000). Health inequalities and the health of the poor: what do we know? What can we do? Bulletin of the World Health Organization, 78(1), 3–17.
+  META: Health Inequalities And The Health Of The Poor: What Do We Know? What Can We Do?" | Gwatkin, D R | 2000 | Bulletin Of The World Health Organization | v.78 p.3-18 | journal article | N/A
+
+#59 sample_0006/ref_69 score 30 author_title
+  FIELDS: {"author": "Deines", "year": "1980", "article-title": "The isotopic composition of reduced organic carbon", "volume": "vol. 1", "first-page": "329"}
+  META: The Isotopic Composition Of Reduced Organic Carbon | Deines, Peter | 1980 | The Terrestrial Environment, A | v. p.329-406 | book chapter | 10.1016/b978-0-444-41780-0.50015-8
+
+#60 sample_0007/ref_46 score 30 author_title
+  FIELDS: {"author": "J Kempe", "year": "2003", "volume-title": "Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (Proceedings of the 7th International Workshop on Randomization and Approximation Techniques in Computer Sciences (RANDOM’03), Princeton, NJ, USA, August 24–…
+  TEXT: J. Kempe, “Discrete Quantum Walks Hit Exponentially Faster,” in Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (Proceedings of the 7th International Workshop on Randomization and Approximation Techniques in Computer Sciences (RANDOM’03), Princeton, NJ, USA, A…
+  META: Discrete Quantum Walks Hit Exponentially Faster | Kempe, Julia | 2003 | Approximation, Randomization, And Combinatorial Optimization… | v. p.354-369 | book chapter | 10.1007/978-3-540-45198-3_30
+
+#61 sample_0008/ref_89 score 30 author_title
+  FIELDS: {"author": "Wassily W. Leontief", "year": "1953", "journal-title": "Proceedings of the American Philosophical Society", "volume": "97", "first-page": "332"}
+  TEXT: Leontief, Wassily W., “Domestic Production and Foreign Trade: The American Capital Position Re-examined.”Proceedings of the American Philosophical Society, Vol. 97, 1953, pp. 332–349.
+  META: Domestic Production And Foreign Trade; The American Capital Position Re-Examined | Leontief, W | 1953 | Proceedings Of The American Philosophical Society | v.97 p.332-349 | journal article | N/A
+
+#62 sample_0009/ref_56 score 30 author_title
+  FIELDS: {"author": "Trovão", "year": "2020", "article-title": "Digital Transformation, Systemic Design, and Automotive Electronics", "journal-title": "IEEE Xplore", "first-page": "149"}
+  META: Digital Transformation, Systemic Design, And Automotive Electronics [Automotive Electronics] | Trovao, Joao P. | 2020-06 | Faculty Dental Journal | v.15 p.149-159 | journal article | 10.1109/mvt.2020.2980097
+
+#63 sample_0009/ref_84 score 30 author_title
+  FIELDS: {"author": "RW Beatty", "year": "1960", "journal-title": "Transact. Inst. Radio Engrs.", "volume": "J-9", "first-page": "219"}
+  TEXT: R. W. Beatty, G.F. Engen u. W.J. Anson: Measurement of Reflections and Losses of Waveguide Joints and Connectors Using Microwave Reflectometer Techniques. Transact. Inst. Radio Engrs. J-9 (1960) S.219.
+  META: Measurement Of Reflections And Losses Of Waveguide Joints And Connectors Using Microwave Reflectometer Techniques | Beatty, R. W.; Engen, G. F.; Anson, W. J. | 1960-09 | IRE Transactions On Instrumentation | v.I-9 p.219-226 | journal article | 10.1109/ire-i.1960.5006921
+
+#64 sample_0010/ref_10 score 30 author_title
+  FIELDS: {"author": "Hage", "year": "1960", "article-title": "Surgical approach to the external and internal nose: with a supplementary report on two cases of nasal glioma.", "volume": "12", "first-page": "327"}
+  META: Surgical Approach To The External And Internal Nose: With A Supplementary Report On Two Cases Of Nasal Glioma. | Hage, J. | 1960 | British Journal Of Plastic Surgery | v. p.327-339 | journal article | 10.1016/s0007-1226(59)80048-5
+
+#65 sample_0010/ref_40 score 30 author_title
+  FIELDS: {"author": "M Afzal", "year": "2016", "journal-title": "Appl Math Comput", "volume": "290", "first-page": "154"}
+  TEXT: Afzal M, Nawaz R, Ullah A (2016) Attenuation of dissipative device involving coupled wave scattering. Appl Math Comput 290:154–163
+  META: Attenuation Of Dissipative Device Involving Coupled Wave Scattering And Change In Material Properties | Afzal, Muhammad; Nawaz, Rab; Ullah, Aasim | 2016-11 | Applied Mathematics And Computation | v.290 p.154-163 | journal article | 10.1016/j.amc.2016.06.001
+
+#66 sample_0012/ref_25 score 30 author_title
+  FIELDS: {"author": "B Kamp", "year": "2018", "volume-title": "International business in the information and digital age (progress in international business research)", "first-page": "273"}
+  TEXT: Kamp B (2018) Expanding international business via smart services: insights from ‘Hidden Champions’ in the machine tool industry. In: van Tulder R, Verbeke A, Piscitello L (eds) International business in the information and digital age (progress in international business research), vol 13. Emerald P…
+  META: Chapter 11 Expanding International Business Via Smart Services: Insights From ‘Hidden Champions’ In The Machine Tool Industry | Kamp, Bart | 2018-11-02 | Progress In International Business Research | v. p.273-293 | book chapter | 10.1108/s1745-886220180000013012
+
+#67 sample_0012/ref_30 score 30 author_title
+  FIELDS: {"author": "Garcia", "year": "2015", "article-title": "Why we hook up: searching for sex or looking for love?", "first-page": "238"}
+  META: Why We Hook Up | Garcia, Justin R.; Fisher, Helen E. | 2015-06-19 | Gender, Sex, And Politics | v. p.238-250 | book chapter | 10.4324/9781315817798-25
+
+#68 sample_0012/ref_85 score 30 author_title
+  FIELDS: {"author": "Zuo", "year": "2024", "article-title": "UFineBench: Towards text-based person retrieval with ultra-fine granularity", "first-page": "22010"}
+  META: UFineBench: Towards Text-based Person Retrieval With Ultra-fine Granularity | Zuo, Jialong; Zhou, Hanyu; Nie, Ying | 2024-06-16 | 2024 IEEE/CVF Conference On Computer Vision And Pattern Reco… | v. p.22010-22019 | proceedings article | 10.1109/cvpr52733.2024.02078
+
+#69 sample_0014/ref_17 score 30 author_title
+  FIELDS: {"author": "Russo", "year": "2013", "article-title": "Managing diabetic patients with moderate or severe renal impairment using DPP-4 inhibitors: Focus on vildagliptin", "journal-title": "Diabetes Metab. Syndr. Obes.", "volume": "6", "first-page": "161"}
+  META: Managing Diabetic Patients With Moderate Or Severe Renal Impairment Using DPP-4 Inhibitors: Focus On Vildagliptin | Penno, Giuseppe; Russo,; Prato, S.Del | 2013-04 | Diabetes, Metabolic Syndrome And Obesity: Targets And Therap… | v. p.161 | journal article | 10.2147/dmso.s28951
+
+#70 sample_0018/ref_36 score 30 author_title
+  FIELDS: {"author": "J Hajishafieiha", "year": "2020", "journal-title": "Appl. Math. Comput.", "volume": "367"}
+  TEXT: Hajishafieiha, J., Abbasbandy, S.: A new class of polynomial functions for approximate solution of generalized Benjamin–Bona–Mahony–Burgers (gBBMB) equations. Appl. Math. Comput. 367, 124765 (2020)
+  META: A New Class Of Polynomial Functions For Approximate Solution Of Generalized Benjamin–Bona–Mahony–Burgers (gBBMB) Equations | Hajishafieiha, J.; Abbasbandy, Saeid | 2020-02 | Applied Mathematics And Computation | v.367 p.124765 | journal article | 10.1016/j.amc.2019.124765
+
+#71 sample_0019/ref_54 score 30 author_title
+  FIELDS: {"author": "D Hilton", "year": "2001", "journal-title": "Journal of Behavioral Finance", "volume": "II", "first-page": "37"}
+  TEXT: Hilton, D. (2001). The psychology of financial decision-making: Applications to trading, dealing, and investment analysis. Journal of Behavioral Finance, II(1), 37–53.
+  META: The Psychology Of Financial Decision-Making: Applications To Trading, Dealing, And Investment Analysis | Hilton, Denis J. | 2001-03 | Journal Of Psychology And Financial Markets | v.2 p.37-53 | journal article | 10.1207/s15327760jpfm0201_4
+
+#72 sample_0019/ref_71 score 30 year_and_doi
+  FIELDS: {"author": "Kramer CG", "year": "2020", "article-title": "Veterinarians in a changing global climate: educational disconnect and a path forward", "volume": "7", "first-page": "613620"}
+  TEXT: Kramer CG, McCaw KA, Zarestky J, Duncan CG. Veterinarians in a changing global climate: educational disconnect and a path forward. Front Vet Sci. 2020;7:613620. doi:10.3389/fvets.2020.613620.
+  META: Veterinarians In A Changing Global Climate: Educational Disconnect And A Path Forward | Kramer, Collin G.; McCaw, Katherine A.; Zarestky, Jill | 2020-12-17 | Frontiers In Veterinary Science | v.7 p. | journal article | 10.3389/fvets.2020.613620
+
+#73 sample_0019/ref_81 score 30 author_title
+  FIELDS: {"author": "A Lysyanskaya", "year": "2006", "journal-title": "Adv. Cryptol. CRYPTO", "volume": "2006", "first-page": "180"}
+  TEXT: Lysyanskaya, A., Triandopoulos, N.: Rationality and adversarial behavior in multi-party computation. Adv. Cryptol. CRYPTO 2006, 180–197 (2006)
+  META: Rationality And Adversarial Behavior In Multi-party Computation | Lysyanskaya, Anna; Triandopoulos, Nikos | 2006 | Lecture Notes In Computer Science | v. p.180-197 | book chapter | 10.1007/11818175_11
+
+#74 sample_0000/ref_93 score 29 author_title
+  FIELDS: {"author": "D Boulter", "year": "1978", "volume-title": "Plant proteins", "first-page": "3"}
+  TEXT: Boulter, D., Derbyshire, E.: The general properties, classification and distribution of plant proteins. In: Plant proteins (Ed.: Norton G. ), p. 3, Butter-worths: London. 1978
+  META: The General Properties, Classification And Distribution Of Plant Proteins | Boulter, D.; Derbyshire, E. | 1977 | Plant Proteins | v. p.3-24 | book chapter | 10.1016/b978-0-408-70918-7.50006-5
+
+#75 sample_0003/ref_71 score 29 author_title
+  FIELDS: {"author": "A EngstrÖM", "year": "1956", "volume-title": "Structure of bone from the anatomical to the molecular level. Ciba Found. Symposium on Bone Structure and Metabolism", "first-page": "3"}
+  TEXT: EngstrÖM, A.: Structure of bone from the anatomical to the molecular level. Ciba Found. Symposium on Bone Structure and Metabolism. London: Churchill 1956, p. 3–13.
+  META: Structure Of Bone From The Anatomical To The Molecular Level | Engstrom, Arne | 2008-05-27 | Ciba Foundation Symposium - Bone Structure And Metabolism | v. p.3-13 | book chapter | 10.1002/9780470715222.ch2
+
+#76 sample_0003/ref_93 score 29 author_title
+  FIELDS: {"author": "Haupt", "year": "2012", "article-title": "Molecularly imprinted polymers", "first-page": "1"}
+  META: Molecularly Imprinted Polymers | Haupt, Karsten; Linares, Ana V.; Bompart, Marc | 2011 | Topics In Current Chemistry | v. p.1-28 | book chapter | 10.1007/128_2011_307
+
+#77 sample_0004/ref_39 score 29 year_author_page
+  FIELDS: {"author": "Lee", "year": "2010", "article-title": "The audit expectation gap in Thailand", "journal-title": "S. Afr. J. Account. Audit. Res.", "volume": "10", "first-page": "1"}
+  META: A | Aidlin, Timothy; Boyd, Craig D.; Cho, S. Y. | 2009-09 | The Wiley Encyclopedia Of Packaging Technology | v. p.1-70 |  | 10.1002/9780470541395.ch1
+
+#78 sample_0006/ref_56 score 29 author_title
+  FIELDS: {"author": "Green", "year": "1977", "article-title": "Senile macular degeneration: a histopathologic study", "journal-title": "Trans Am Ophthalmol Soc", "volume": "75", "first-page": "180"}
+  META: Senile Macular Degeneration: A Histopathologic Study* | Green, W Richard; Key, Samuel N. | 2005-07 | Retina | v.25 p.180-254 | journal article | 10.1097/00006982-200507001-00005
+
+#79 sample_0008/ref_93 score 29 author_title
+  FIELDS: {"author": "Steiner", "year": "1984", "article-title": "Radiosurgery in cerebral arteriovenous malformations", "volume": "Vol 4", "first-page": "1161"}
+  META: Radiosurgery In Cerebral Arteriovenous Malformations | Steiner, Ladislau | 1985 | Cerebrovascular Surgery | v. p.1161-1215 | book chapter | 10.1007/978-1-4613-8516-5_6
+
+#80 sample_0010/ref_48 score 29 author_title
+  FIELDS: {"author": "Thamer", "year": "2013", "article-title": "Biodegradation of Kirkuk light crude oil by Bacillus thuringiensis, Northern of Iraq", "journal-title": "Nat. Sci.", "volume": "5", "first-page": "865"}
+  META: Biodegradation Of Kirkuk Light Crude Oil By <i>Bacillus Thuringiensis</I>, Northern Of Iraq | Thamer, Marwah; Al-Kubaisi, Abdul Rahman; Zahraw, Zahraa | 2013 | Natural Science | v.05 p.865-873 | journal article | 10.4236/ns.2013.57104
+
+#81 sample_0012/ref_2 score 29 author_title
+  FIELDS: {"author": "Bondarenko", "year": "2016", "article-title": "Main inorganic ions and electric conductivity of polluted urban streams", "journal-title": "Mag. Civ. Eng.", "volume": "8", "first-page": "37"}
+  META: Main Inorganic Ions And Electric Conductivity Of Polluted Urban Streams | Bondarenko, E.A.; Il'ina, K.H.; Andrianova, Maria | 2017-04 | Magazine Of Civil Engineering | v.68 p.37-44 | journal article | 10.5862/mce.68.4
+
+#82 sample_0013/ref_4 score 29 author_title
+  FIELDS: {"author": "Welp", "year": "2008", "article-title": "La participación ciudadana en la encrucijada: los mecanismos de democracia directa en Ecuador, Perú y Argentina", "journal-title": "Íconos: Revista de Ciencias Sociales", "volume": "40", "first-page": "117"}
+  META: La Participación Ciudadana En La Encrucijada. Los Mecanismos De Democracia Directa En Ecuador, Perú Y Argentina | Welp, Yanina | 2013-08-30 | Íconos - Revista De Ciencias Sociales | v.0 p.117 | journal article | 10.17141/iconos.31.2008.267
+
+#83 sample_0018/ref_75 score 29 author_title
+  FIELDS: {"author": "Suslick", "year": "1997", "article-title": "Sonochemistry and sonoluminescence", "first-page": "271"}
+  META: Sonochemistry And Sonoluminescence | Suslick, Kenneth S.; Crum, Lawrence A. | 2007-12-12 | Encyclopedia Of Acoustics | v. p.271-281 | book chapter | 10.1002/9780470172513.ch26
+
+#84 sample_0004/ref_92 score 28 author_title
+  FIELDS: {"author": "Pesaran", "year": "1995", "article-title": "An autoregressive distributed lag modelling approach to cointegration analysis", "journal-title": "Cambridge Work. Pap. Econ.", "volume": "9514", "first-page": "371"}
+  META: An Autoregressive Distributed-Lag Modelling Approach To Cointegration Analysis | Pesaran, M. Hashem | 1999 | Econometrics And Economic Theory In The 20Th Century: The Ra… | v. p.371-413 | book chapter | 10.1017/ccol0521633230.011
+
+#85 sample_0013/ref_1 score 28 author_title
+  FIELDS: {"author": "Z Wu", "year": "2021", "article-title": "A comprehensive survey on graph neural networks", "journal-title": "IEEE Transactions on Neural Networks and Learning Systems", "volume": "32", "first-page": "1"}
+  META: A Comprehensive Survey On Graph Anomaly Detection With Deep Learning | Ma, Xiaoxiao; Wu, Jia; Xue, Shan | 2021 | IEEE Transactions On Knowledge And Data Engineering | v. p.1 | journal article | 10.1109/tkde.2021.3118815
+
+#86 sample_0019/ref_68 score 28 author_title
+  FIELDS: {"author": "Robbins, G.F.; Berg, J.", "article-title": "Curability of patients with invasive breast carcinoma based on a 30 year study", "journal-title": "WorldJa Surg", "volume": "1977", "first-page": "284"}
+  TEXT: 3 Robbins GF, Berg J. Curability of patients with invasive breast carcinoma based on a 30 year study. WorldJa Surg 1977;,:284-6.
+  META: Curability Of Patients With Invasive Breast Carcinoma Based On A 30-Year Study | Robbins, Guy F.; Berg, John | 1977-05 | World Journal Of Surgery | v.1 p.284-286 | journal article | 10.1007/bf01556838
+
+#87 sample_0000/ref_46 score 26 year_volume_page
+  FIELDS: {"author": "Ratcliffe JM", "year": "1987", "article-title": "Semen quality in papaya workers with long term exposure to ethylene dibromide", "journal-title": "Br J Ind Med", "volume": "44", "first-page": "317"}
+  META: Semen Quality In Papaya Workers With Long Term Exposure To Ethylene Dibromide. | Ratcliffe, J M; Schrader, S M; Steenland, K | 1987-05-01 | British Journal Of Industrial Medicine | v.44 p.317-326 | journal article | 10.1136/oem.44.5.317
+
+#88 sample_0001/ref_44 score 26 year_volume_page
+  FIELDS: {"year": "2008", "article-title": "Surface degradation of composite resins by acidic medicines and pH-cycling", "volume": "16", "first-page": "257"}
+  TEXT: Valinoti               AC,                                         Neves               BG,                                         da Silva               EM,              & 						MaiaLC( 					2008) 					Surface degradation of composite resins by acidic medicines and pH-cyclingJournal of Applied Oral…
+  META: Surface Degradation Of Composite Resins By Acidic Medicines And Ph-Cycling | Valinoti, Ana Carolina; Neves, Beatriz Gonçalves; Silva, Eduardo Moreira Da | 2008-08 | Journal Of Applied Oral Science | v.16 p.257-265 | journal article | 10.1590/s1678-77572008000400006
+
+#89 sample_0001/ref_93 score 26 year_volume_page
+  FIELDS: {"author": "SAM", "year": "2017", "article-title": "Expanding the reach of effective PTSD treatment into primary care: prolonged exposure for primary care", "journal-title": "Focus (Am. Psychiatr. Publ).", "volume": "15", "first-page": "406"}
+  META: Expanding The Reach Of Effective PTSD Treatment Into Primary Care: Prolonged Exposure For Primary Care | Rauch, Sheila A. M.; Cigrang, Jeffrey; Austern, David | 2017-10 | Focus | v.15 p.406-410 | journal article | 10.1176/appi.focus.20170021
+
+#90 sample_0002/ref_84 score 26 year_volume_page
+  FIELDS: {"author": "Landis", "year": "1990", "article-title": "Target regulation of neurotransmitter phenotype (Review)", "journal-title": "TINS", "volume": "13", "first-page": "344"}
+  META: Target Regulation Of Neurotransmitter Phenotype | S C Landis | 1990-08 | Trends In Neurosciences | v.13 p.344-350 | journal article | 10.1016/0166-2236(90)90147-3
+
+#91 sample_0003/ref_22 score 26 year_volume_page
+  FIELDS: {"year": "2001", "article-title": "Effects of mode of delivery and infant feeding on the risk of mother-to-child transmission of hepatitis C virus. European Paediatric Hepatitis C Virus Network", "journal-title": "BJOG", "volume": "108", "first-page": "371"}
+  META: Effects Of Mode Of Delivery And Infant Feeding On The Risk Of Mother-To-Child Transmission Of Hepatitis C Virus | European Paediatric Hepatitis C Virus Network | 2001-04 | Addiction | v.108 p.371-377 | journal article | 10.1111/j.1471-0528.2001.00088.x
+
+#92 sample_0005/ref_4 score 26 year_volume_page
+  FIELDS: {"author": "Peixoto J. L.", "year": "1993", "article-title": "Incorrect F formulas in regression analysis", "journal-title": "Am. Stat.", "volume": "47", "first-page": "194"}
+  META: Incorrect F Formulas In Regression Analysis | Peixoto, Julio L. | 1993-08 | The American Statistician | v.47 p.194 | journal article | 10.2307/2684975
+
+#93 sample_0007/ref_67 score 26 year_volume_page
+  FIELDS: {"author": "W Chang", "year": "2001", "journal-title": "J Mater Process Technol", "volume": "116", "first-page": "114"}
+  TEXT: Chang W (2001) Manufacturing models for the design and nc grinding of a revolving tool with a circular arc generatrix. J Mater Process Technol 116(2–3):114–123
+  META: Manufacturing Models For The Design And NC Grinding Of A Revolving Tool With A Circular Arc Generatrix | Wu, Chang-Tzuoh; Chen, Cha’o-Kuang | 2001-10 | Journal Of Materials Processing Technology | v.116 p.114-123 | journal article | 10.1016/s0924-0136(01)00996-7
+
+#94 sample_0008/ref_20 score 26 year_volume_page
+  FIELDS: {"author": "Kulyyassov A.", "year": "2011", "article-title": "PUB‐MS: a mass spectrometry‐based method to monitor protein–protein proximity in vivo", "journal-title": "J. Proteome Res.", "volume": "10", "first-page": "4416"}
+  META: PUB-MS: A Mass Spectrometry-based Method To Monitor Protein–Protein Proximity In Vivo | Kulyyassov, Arman; Shoaib, Muhammad; Pichugin, Andrei | 2011-09-02 | Journal Of Proteome Research | v.10 p.4416-4427 | journal article | 10.1021/pr200189p
+
+#95 sample_0008/ref_96 score 26 year_volume_page
+  FIELDS: {"author": "Poynting", "year": "1909", "article-title": "On pressure perpendicular to the shear planes in finite pure shears, and on the lengthening of loaded wires when twisted", "journal-title": "Proc. R. Soc. Lond. Ser. A Math. Phys. Eng. Sci.", "volume": "82", "first-page": "546"}
+  META: On Pressure Perpendicular To The Shear Planes In Finite Pure Shears , And On The Lengthening Of Loaded Wires When Twisted |  | 1909-07-31 | Proceedings Of The Royal Society Of London. Series A, Contai… | v.82 p.546-559 | journal article | 10.1098/rspa.1909.0059
+
+#96 sample_0009/ref_88 score 26 year_author_page
+  FIELDS: {"author": "V Beltrán", "year": "2022", "journal-title": "J oral res (Impresa)", "volume": "1", "first-page": "1"}
+  TEXT: Beltrán V, Acuña-Mardones P, Díaz J, Alvarado E, Von Marttens A. Tego: a new concept of teledentistry for the elderly through a web platform and mobile app in the context of the covid-19 pandemic. J oral res (Impresa). S 2022;1:1–8.
+  META: Implementation Of A Teledentistry Platform For Dental Emergencies For The Elderly In The Context Of The COVID-19 Pandemic In Chile | Beltrán, Víctor; Von Marttens, Alfredo; Acuña-Mardones, Pablo | 2022-03-22 | BioMed Research International | v.2022 p.1-8 | journal article | 10.1155/2022/6889285
+
+#97 sample_0010/ref_31 score 26 year_volume_page
+  FIELDS: {"author": "Bleeker W K", "year": "1992", "article-title": "Effect of polymerization on clearance and degradation of free hemoglobin", "journal-title": "Biomat Artif Cells Immob Biotech", "volume": "20", "first-page": "747"}
+  TEXT: Bleeker W K, Berbers G AM, den Boer P J, Agterberg J, Rigter G, Bakker J C. Effect of polymerization on clearance and degradation of free hemoglobin. Biomat Artif Cells Immob Biotech 1992; 20((2–4))747–750
+  META: Effect Of Polymerization On Clearance And Degradation Of Free Hemoglobin | Bleeker, Wim K.; Berbers, Guy A. M.; Den Boer, Piet J. | 1992-01 | Biomaterials, Artificial Cells And Immobilization Biotechnol… | v.20 p.747-750 | journal article | 10.3109/10731199209119713
+
+#98 sample_0010/ref_75 score 26 year_volume_page
+  FIELDS: {"year": "2007", "article-title": "Triplex DNA and human disease", "journal-title": "Frontiers in Bioscience-Landmark", "volume": "12", "first-page": "4536"}
+  META: Triplex DNA And Human Disease | Bissler, J J | 2007 | Frontiers In Bioscience | v.12 p.4536 | journal article | 10.2741/2408
+
+#99 sample_0010/ref_85 score 26 year_volume_page
+  FIELDS: {"author": "Ringer A. I.", "year": "1913", "article-title": "The chemistry of gluconeogenesis. III. The fate of isobutyric, isovalerianic and isocaproic acids in the diabetic organism, with consideration of the intermediary metabolism of leucine and valine", "journal-title": "J. Biol. Chem.", "volum…
+  META: The Chemistry Of Gluconeogenesis | Ringer, A.I.; Frankel, E.M.; Jonas, L. | 1913-06 | Journal Of Biological Chemistry | v.14 p.525-538 | journal article | 10.1016/s0021-9258(18)88566-0
+
+#100 sample_0012/ref_73 score 26 year_volume_page
+  FIELDS: {"author": "De Sio", "year": "2020", "article-title": "The impact of COVID-19 on doctors' well-being: Results of a web survey during the lockdown in Italy", "journal-title": "Eur Rev Med Pharmacol Sci", "volume": "24", "first-page": "7869"}
+  META: The Impact Of COVID-19 On Doctors' Well-Being: Results Of A Web Survey During The Lockdown In Italy. | De Sio, S; Buomprisco, G; La Torre, G | 2020 | European Review For Medical And Pharmacological Sciences | v.24 p.7869-7879 | journal article | N/A
+
+#101 sample_0014/ref_35 score 26 year_volume_page
+  FIELDS: {"author": "Gagliardi S", "year": "1997", "article-title": "A novel property of adenine nucleotides: sensitivity to helium‐neon laser in mitochondrial reactions", "journal-title": "Biochem Mol Biol Int", "volume": "41", "first-page": "449"}
+  META: A Novel Property Of Adenine Nucleotides: Sensitivity To Helium-Neon Laser In Mitochondrial Reactions | Gagliardi, S.; Atlante, A.; Passarella, S. | 1997-03 | Biochemistry And Molecular Biology International | v.41 p.449-460 | journal article | 10.1080/15216549700201471
+
+#102 sample_0014/ref_82 score 26 year_volume_page
+  FIELDS: {"author": "Bittencourt\n              AL,", "year": "2009", "article-title": "Adult T-cell leukemia/lymphoma (ATL) presenting in the skin: clinical, histological and immunohistochemical features of 52 cases", "volume": "48", "first-page": "598"}
+  TEXT: Bittencourt               AL,                             Barbosa               HS,                             Vieira               MD,                             Farré               L.                       Adult T-cell leukemia/lymphoma (ATL) presenting in the skin: clinical, histological and im…
+  META: Adult T-cell Leukemia/Lymphoma (ATL) Presenting In The Skin: Clinical, Histological And Immunohistochemical Features Of 52 Cases | Bittencourt, Achiléa L.; Barbosa, Helenemarie S.; Vieira, Maria Das Graças | 2009-01 | Acta Oncologica | v.48 p.598-604 | journal article | 10.1080/02841860802657235
+
+#103 sample_0016/ref_36 score 26 year_volume_page
+  FIELDS: {"author": "Tyson JE", "year": "1972", "article-title": "Studies of prolactin secretion in human pregnancy", "journal-title": "Am J Gastroenterol", "volume": "113", "first-page": "14"}
+  META: Studies Of Prolactin Secretion In Human Pregnancy | Tyson, J.E.; Hwang, P.; Guyda, H. | 1972-05 | American Journal Of Obstetrics And Gynecology | v.113 p.14-20 | journal article | 10.1016/0002-9378(72)90446-2
+
+#104 sample_0000/ref_5 score 25 author_title
+  FIELDS: {"author": "Thieroff", "year": "2003", "article-title": "Die Bedienung des Automatens durch den Mensch Deklination der schwachen Maskulina als Zweifelsfall in Linguistik online", "volume": "16", "first-page": "105"}
+  META: Die Bedienung Des Automatens Durch Den Mensch. Deklination Der Schwachen Maskulina Als Zweifelsfall | Thieroff, Rolf | 2003-09-30 | Linguistik Online | v.16 p. | journal article | 10.13092/lo.16.798
+
+#105 sample_0000/ref_25 score 25 author_title
+  FIELDS: {"author": "Grigson", "year": "1997", "article-title": "Reward comparison in chronic decerebrate rats", "journal-title": "American Journal of Physiology", "volume": "273", "first-page": "R479"}
+  META: Reward Comparison In Chronic Decerebrate Rats | Grigson, P. S.; Kaplan, J. M.; Roitman, M. F. | 1997-08-01 | American Journal Of Physiology-Legacy Content | v.273 p.479-486 | journal article | 10.1152/ajpregu.1997.273.2.r479
+
+#106 sample_0000/ref_59 score 25 author_title
+  FIELDS: {"author": "Damschroder, L.J.", "year": "2009", "article-title": "Fostering implementation of health services research findings into practice: a consolidated framework for advancing implementation science", "volume": "4", "first-page": "1"}
+  TEXT: Damschroder, L.J., Aron, D.C., Keith, R.E., Kirsh, S.R., Alexander, J.A. and Lowery, J.C. (2009) Fostering implementation of health services research findings into practice: a consolidated framework for advancing implementation science, Implementation Science, 4: 1–15, doi: 10.1186/1748-5908-4-50
+  META: Fostering Implementation Of Health Services Research Findings Into Practice: A Consolidated Framework For Advancing Implementation Science | Damschroder, Laura; Aron, David C; Keith, Rosalind E | 2009-08-07 | Implementation Science | v.4 p.50 | journal article | 10.1186/1748-5908-4-50
+
+#107 sample_0001/ref_56 score 25 author_title
+  TEXT: Foshee V, Bauman KE. Parental attachment and adolescent cigarette smoking initiation. <i>Journal of Adolescent Research.</i> 1994;9(1):88-104.
+  META: Parental Attachment And Adolescent Cigarette Smoking Initiation | Foshee, Vangie; Bauman, Karl E. | 1994-01 | Journal Of Adolescent Research | v.9 p.88-104 | journal article | 10.1177/074355489491007
+
+#108 sample_0003/ref_96 score 25 author_title
+  FIELDS: {"year": "2001", "journal-title": "Microbes Infect.", "volume": "3", "first-page": "1"}
+  TEXT: Lalmanach, A.-C., A. Montagne, P. Menanteau, and F. Lantier. 2001. Effect of the mouse Nramp1 genotype on the expression of IFN-γ gene in early response to Salmonella infection. Microbes Infect.3:1-6.
+  META: Effect Of The Mouse Nramp1 Genotype On The Expression Of IFN-gamma Gene In Early Response To Salmonella Infection. | Lalmanach, A.-C; A Montagne; P Menanteau | 2001 | Microbes And Infection | v.3 p.44-639 | journal article | 10.1016/s1286-4579(01)01419-8
+
+#109 sample_0004/ref_6 score 25 author_title
+  FIELDS: {"author": "Leitão", "year": "2024", "article-title": "Babbling opens the sensory phase for imitative vocal learning", "journal-title": "Proceedings of the National Academy of Sciences of the United States of America", "volume": "121"}
+  META: Babbling Opens The Sensory Phase For Imitative Vocal Learning | Leitão, Albertine; Gahr, Manfred | 2024-04-15 | Proceedings Of The National Academy Of Sciences | v.121 p. | journal article | 10.1073/pnas.2312323121
+
+#110 sample_0005/ref_37 score 25 year_volume_page
+  FIELDS: {"author": "Voss W.", "year": "1930", "article-title": "Beitrage zur Kenntnis der Alchenkrankheit der Chrysanthemum. Z", "journal-title": "Par-asitenk", "volume": "2", "first-page": "310"}
+  META: BeitrÄge Zur Kenntnis Der Älchenkrankheit Der Chrysanthemen | Voss, Walter | 1930-01 | Parasitology Research | v.2 p.310-356 | journal article | 10.1007/bf02120154
+
+#111 sample_0005/ref_63 score 25 author_title
+  TEXT: Agranovich, M. S. and Vishik, M. I.: Elliptic problems with a parameter and parabolic problems of general type (Russian). Uspehi Mat. Nauk 19 (3)(117), 53–161 (1964). English translation: Russian Math. Surveys, 19 (3), 53–157 (1964)
+  META: Elliptic Problems With A Parameter And Parabolic Problems Of General Type | Agranovich, M S; Vishik, M I | 1964-06-30 | Russian Mathematical Surveys | v.19 p.53-157 | journal article | 10.1070/rm1964v019n03abeh001149
+
+#112 sample_0006/ref_26 score 25 year_volume_page
+  FIELDS: {"author": "Ogawa M", "year": "2009", "article-title": "Arabidopsis dehiscence zone polygalacturonase 1 (ADPG1), ADPG2, and QUARTET2 are polygalacturonases required for cell separation during reproductive development in Arabidopsis.", "volume": "21", "first-page": "216"}
+  TEXT: Ogawa M, Kay P, Wilson S, Swain SM. 2009. Arabidopsis dehiscence zone polygalacturonase 1 (ADPG1), ADPG2, and QUARTET2 are polygalacturonases required for cell separation during reproductive development in Arabidopsis. Plant Cell. 21(1):216–233. https://doi.org/10.1105/tpc.108.063768.
+  META: ARABIDOPSIS DEHISCENCE ZONE POLYGALACTURONASE1 (ADPG1), ADPG2, And QUARTET2 Are Polygalacturonases Required For Cell Separation During Repro… | Ogawa, Mikihiro; Kay, Pippa; Wilson, Sarah | 2009 | PLOS Genetics | v.21 p.216-233 | journal article | 10.1105/tpc.108.063768
+
+#113 sample_0009/ref_19 score 25 author_title
+  FIELDS: {"author": "Tarigan", "year": "2021", "article-title": "Impact of internal integration, supply chain partnership, supply chain agility, and supply chain resilience on sustainable advantage", "journal-title": "Sustain. (Switz. )", "volume": "13"}
+  META: Impact Of Internal Integration, Supply Chain Partnership, Supply Chain Agility, And Supply Chain Resilience On Sustainable Advantage | Tarigan, Zeplin Jiwa Husada; Siagian, Hotlan; Jie, Ferry | 2021-05-13 | Sustainability | v.13 p.5460 | journal article | 10.3390/su13105460
+
+#114 sample_0009/ref_39 score 25 author_title
+  FIELDS: {"author": "Petruzzi", "year": "2017.", "article-title": "Role of tumour-associated macrophages in oral squamous cells carcinoma progression: An update on current knowledge.", "journal-title": "Diagnostic Pathology", "volume": "12", "first-page": "pp.1"}
+  META: Role Of Tumour-Associated Macrophages In Oral Squamous Cells Carcinoma Progression: An Update On Current Knowledge | Petruzzi, Maria Noel Marzano Rodrigues; Cherubini, Karen; Salum, Fernanda Gonçal… | 2017-04-05 | Diagnostic Pathology | v.12 p. | journal article | 10.1186/s13000-017-0623-6
+
+#115 sample_0010/ref_38 score 25 author_title
+  FIELDS: {"author": "Davis", "year": "1997", "article-title": "The transition to adulthood for youth who have serious emotional disturbance: Developmental transition and young adult outcomes", "journal-title": "Journal of Mental Health Administration", "volume": "24", "first-page": "400–427"}
+  META: The Transition To Adulthood For Youth Who Have Serious Emotional Disturbance: Developmental Transition And Young Adult Outcomes | Davis, Maryann; Stoep, Ann | 1997-09 | Gender Issues | v.24 p.400-427 | journal article | 10.1007/bf02790503
+
+#116 sample_0011/ref_65 score 25 author_title
+  FIELDS: {"author": "Liu", "year": "2018", "article-title": "Comparison of pore fractal characteristics between marine and Continental shales", "journal-title": "Fractals - Complex Geometry, Patterns, Scaling Nat Soc", "volume": "26"}
+  META: Comparison Of Pore Fractal Characteristics Between Marine And Continental Shales | Liu, Jun; Yao, Yanbin; Liu, Dameng | 2018-04 | Fractals | v.26 p.1840016 | journal article | 10.1142/s0218348x18400169
+
+#117 sample_0012/ref_47 score 25 year_volume_page
+  FIELDS: {"author": "grag", "year": "1989", "article-title": "WEMAP &#x2013; A Computer Aided Instructional Tool for Electromagnetic", "journal-title": "IEEE Trans PAS", "volume": "4", "first-page": "426"}
+  META: WEMAP-a Computer Aided Instructional Tool For Electromagnetics | Garg, V.K.; Ware, L.E.; Bogden, F.J. | 1989-05 | IEEE Transactions On Power Systems | v.4 p.426-433 | journal article | 10.1109/59.193812
+
+#118 sample_0012/ref_86 score 25 year_volume_page
+  FIELDS: {"author": "Yuasa M", "year": "2007", "article-title": "Brain activity associated with emoticons: An fMRI study. Effects of facial expressions in personal communications over a computer network", "journal-title": "Trans IEEJ", "volume": "127", "first-page": "1865"}
+  META: Brain Activity Associated With Emoticons: An fMRI Study-Effects Of Facial Expressions In Personal Communications Over Computer Network- | Yuasa, Masahide; Saito, Keiichi; Mukawa, Naoki | 2007 | IEEJ Transactions On Electronics, Information And Systems | v.127 p.1865-1870 | journal article | 10.1541/ieejeiss.127.1865
+
+#119 sample_0015/ref_38 score 25 author_title
+  TEXT: 7) Yoshimoto T, Mizutani H, Tsutsui H et al.: IL-18 induction of IgE : dependence on CD4+ T cells, IL-4 and STAT6. Nat Immunol 1 (2) : 132-137, 2000
+  META: IL-18 Induction Of IgE: Dependence On CD4+ T Cells, IL-4 And STAT6 | Yoshimoto, Tomohiro; Mizutani, Hitoshi; Tsutsui, Hiroko | 2000-08 | Nature Immunology | v.1 p.132-137 | journal article | 10.1038/77811
+
+#120 sample_0015/ref_47 score 25 author_title
+  FIELDS: {"author": "Shaw", "year": "2019", "article-title": "Comparison of long-read sequencing technologies in the hybrid assembly of complex bacterial genomes", "journal-title": "Microb. Genom.", "volume": "5", "first-page": "e000294"}
+  META: Comparison Of Long-Read Sequencing Technologies In The Hybrid Assembly Of Complex Bacterial Genomes | De Maio, Nicola; Shaw, Liam P; Hubbard, Alasdair Tm | 2019-09-01 | Microbial Genomics | v.5 p. | journal article | 10.1099/mgen.0.000294
+
+#121 sample_0015/ref_64 score 25 year_volume_page
+  FIELDS: {"year": "2018", "article-title": "The international dimension of financialization in developing and emerging economies", "volume": "49", "first-page": "375"}
+  TEXT: Bortz, P. and A. Kaltenbrunner (2018), ‘The international dimension of financialization in developing and emerging economies’, Development and Change, 49(2), 375–393.
+  META: The International Dimension Of Financialization In Developing And Emerging Economies | Bortz, Pablo G.; Kaltenbrunner, Annina | 2017-12-19 | Development And Change | v.49 p.375-393 | journal article | 10.1111/dech.12371
+
+#122 sample_0015/ref_90 score 25 year_volume_page
+  FIELDS: {"author": "Sisay A.", "year": "2013", "article-title": "Ectoparasites of sheep and goats in North‐West Amhara regional state, Ethiopian", "journal-title": "Ethiopian Veterinary Journal", "volume": "17", "first-page": "55"}
+  META: Ectoparasites Of Sheep And Goats In North-West Amhara Regional State, Ethiopia | Amare, S; Asfaw, Y; Tolossa, Yh | 2014-01-09 | Ethiopian Veterinary Journal | v.17 p.55 | journal article | 10.4314/evj.v17i1.5
+
+#123 sample_0016/ref_28 score 25 author_title
+  TEXT: 2) Garden A.S., Harris J., Vokes E.E., et al: Preliminary results of Radiation Therapy Oncology Group 97-03: A randomized phase II trial of concurrent radiationand chemotherapy for advanced squamous cell carcinomas of the head and neck. J Clin Oncol 22: 2856-2864, 2004
+  META: Preliminary Results Of Radiation Therapy Oncology Group 97-03: A Randomized Phase II Trial Of Concurrent Radiation And Chemotherapy For Adva… | Garden, Adam S; Harris, J.; Vokes, E.E. | 2004-07-15 | Journal Of Clinical Oncology | v.22 p.2856-2864 | journal article | 10.1200/jco.2004.12.012
+
+#124 sample_0017/ref_65 score 25 author_title
+  FIELDS: {"author": "H Hu", "year": "2024", "article-title": "Rapid identification of moxa wool storage period based on hyperspectral imaging technology and machine learning", "journal-title": "Heliyon", "volume": "10"}
+  META: Rapid Identification Of Moxa Wool Storage Period Based On Hyperspectral Imaging Technology And Machine Learning | Hu, Huiqiang; Mei, Yunlong; Wei, Yunpeng | 2024-09 | Heliyon | v.10 p.e37650 | journal article | 10.1016/j.heliyon.2024.e37650
+
+#125 sample_0018/ref_46 score 25 author_title
+  TEXT: S. Azzi, G. Reymond, F. Mérienne, and A. Kemeny, “Eco-driving performance assessment with in-car visual and haptic feedback assistance,” J. Comput. Inf. Sci. Eng., vol. 11, no. 4, pp. 041005.1-041005.5, 2011.
+  META: Eco-Driving Performance Assessment With in-Car Visual And Haptic Feedback Assistance | Azzi, S.; Reymond, G.; Mérienne, F. | 2011-09-13 | Journal Of Computing And Information Science In Engineering | v.11 p. | journal article | 10.1115/1.3622753
+
+#126 sample_0019/ref_11 score 25 author_title
+  FIELDS: {"author": "Liu", "year": "2024", "article-title": "Endoplasmic reticulum stress in diseases", "journal-title": "MedComm (2020)", "volume": "5"}
+  META: Endoplasmic Reticulum Stress In Diseases | Liu, Yingying; Xu, Chunling; Gu, Renjun | 2024-08-26 | MedComm | v.5 p. | journal article | 10.1002/mco2.701
+
+#127 sample_0000/ref_67 score 24 year_author_volume
+  FIELDS: {"author": "S Ray", "year": "2023", "article-title": "Comparing artificial-intelligence techniques with state-of-the-art parametric prediction models for predicting soybean traits", "journal-title": "Plant Genome", "volume": "16"}
+  META: Comparing Artificial‐Intelligence Techniques With State‐Of‐The‐Art Parametric Prediction Models For Predicting Soybean Traits | Howard, Reka; Jarquín, Diego; Ray, Susweta | 2022-12-09 | The Plant Genome | v.16 p. | journal article | 10.1002/tpg2.20263
+
+#128 sample_0002/ref_12 score 24 author_title
+  TEXT: Goodblatt, D. M. (1979), ‘The poll tax in Sassanian Babylonia: the Talmudic evidence’, JESHO 22, pp. 233–95
+  META: The Poll Tax In Sasanian Babylonia: The Talmudic Evidence | Goodblatt, David M. | 1979-10 | Journal Of The Economic And Social History Of The Orient | v.22 p.233 | journal article | 10.2307/3631829
+
+#129 sample_0004/ref_2 score 24 author_title
+  FIELDS: {"author": "BL Hannisdal", "year": "1990", "journal-title": "Eur J Haematol", "volume": "44", "first-page": "131"}
+  TEXT: Hannisdal BL, Abrahamsen F, Kvaloy S, Langholm R. Extramedullary plasmacytomas and solitary plasma cell tumours of bone.Eur J Haematol 1990;44: 131–134.
+  META: Extramedullary Plasmacytomas And Solitary Plasma Cell Tumours Of Bone | Brinch, Lorentz; Hannisdal, Einar; Abrahamsen, Arne Foss | 2009-04-24 | European Journal Of Haematology | v.44 p.132-135 | journal article | 10.1111/j.1600-0609.1990.tb00364.x
+
+#130 sample_0006/ref_68 score 24 year_author_volume
+  FIELDS: {"author": "Cannon", "year": "1991", "article-title": "The accute phase response in exercise II: Associations between vitamin E, cytokines and muscle proteolysis", "journal-title": "Am J Physiol", "volume": "260", "first-page": "R1235"}
+  META: Acute Phase Response In Exercise. II. Associations Between Vitamin E, Cytokines, And Muscle Proteolysis | Cannon, J. G.; Meydani, S. N.; Fielding, R. A. | 1991-06-01 | American Journal Of Physiology-Regulatory, Integrative And C… | v.260 p.1235-1240 | journal article | 10.1152/ajpregu.1991.260.6.r1235
+
+#131 sample_0009/ref_80 score 24 author_title
+  TEXT: Ogawa H (2019) Normality of international norms: power, interests, and knowledge in Japan s ODA politics. J Int Dev Stud 28(3)
+  META: Normality Of International Norms: Power, Interests, And Knowledge In Japan&apos;s ODA Politics | Ogawa, Hiroko | 2019-12-26 | 国際開発研究 | v.28 p.5-18 | journal article | 10.32204/jids.28.3_5
+
+#132 sample_0011/ref_50 score 24 author_title
+  FIELDS: {"author": "Y Cao", "year": "2018", "journal-title": "Nature", "volume": "556", "first-page": "50"}
+  TEXT: Cao Y, Fatemi V, Fang S, Watanabe K, Taniguchi T, Kaxiras E, Herrero PJ (2018) Unconventional superconductivity in magic-angle graphene super lattices. Nature 556:50
+  META: Unconventional Superconductivity In Magic-Angle Graphene Superlattices | Cao, Yuan; Fatemi, Valla; Fang, Shiang | 2018-03-05 | Nature | v.556 p.43-50 | journal article | 10.1038/nature26160
+
+#133 sample_0012/ref_12 score 24 author_title
+  FIELDS: {"author": "JL Epler", "year": "1978", "journal-title": "Mutat. Res.", "volume": "57", "first-page": "266"}
+  TEXT: Epler, J.L., J.A. Young, A.A. Hardigree, T.K. Rao, M.R. Guerin, J.B. Rubin, C.-H. Ho, and B.R. Clark. 1978. Analytical and biological analyses of test materials from the synthetic fuel technologies. I. Mutagenicity of crude oils determined by the Salmonella typhimuriumlmicrosomdil activation system.…
+  META: Analytical And Biological Analyses Of Test Materials From The Synthetic Fuel Technologies I. Mutagenicity Of Crude Oils Determined By The Sa… | Epler, J.L.; Young, Jennifer A.; Hardigree, A.A. | 1978-01 | Mutation Research/Fundamental And Molecular Mechanisms Of Mu… | v.57 p.265-276 | journal article | 10.1016/0027-5107(78)90277-4
+
+#134 sample_0018/ref_79 score 24 author_title
+  FIELDS: {"author": "X Tao", "year": "2017", "journal-title": "Glob J Health Sci", "volume": "9", "first-page": "157"}
+  TEXT: Tao X, Peng H, Qian L et al (2017) Occupational exposure to positive blood and body fluids among health care workers in a Chinese university hospital: a Three Years Retrospective Study. Glob J Health Sci 9:157–162
+  META: Occupational Exposure To Positive Blood And Body Fluids Among Health Care Workers In A Chinese University Hospital: A Three Years Retrospect… | Tao, Xiubin; Peng, Hui; Qian, Lihua | 2016-08-11 | Global Journal Of Health Science | v.9 p.156 | journal article | 10.5539/gjhs.v9n4p156
+
+#135 sample_0018/ref_94 score 24 year_author_volume
+  FIELDS: {"author": "S Blake", "year": "1984", "journal-title": "J Geophys Res", "volume": "89", "first-page": "8327"}
+  TEXT: Blake S (1984) Volatilc oversaturation during the evolution of silicic magma chambers as an eruption trigger. J Geophys Res 89:8327?8244
+  META: Volatile Oversaturation During The Evolution Of Silicic Magma Chambers As An Eruption Trigger | Blake, Stephen | 1984 | Journal Of Geophysical Research: Space Physics | v.89 p.8237 | journal article | 10.1029/jb089ib10p08237
+
+#136 sample_0019/ref_72 score 24 author_title
+  FIELDS: {"author": "Yilmaz", "year": "2016", "article-title": "Pericallosal lipomas: A series of 10 cases with clinical and radiological features", "journal-title": "Turk Neurosurg", "volume": "26", "first-page": "364"}
+  META: Pericallosal Lipomas: A Series Of 10 Cases With Clinical And Radiological Features | Yilmaz, Muhammet Bahadir; Genc, Ali; Egemen, Emrah | 2014 | Turkish Neurosurgery | v.26 p.8-364 | journal article | 10.5137/1019-5149.jtn.13008-14.0
+
+#137 sample_0000/ref_17 score 22 author_title
+  FIELDS: {"author": "K Chen", "year": "2010", "volume-title": "Asia as method: Toward deimperialization"}
+  TEXT: Chen, K. (2010). Asia as method: Toward deimperialization. Durham: Duke University Press.
+  META: Asia As Method: Toward Deimperialization | Chen, Kuan Hsing | 2010 |  | v. p. | book | no DOI
+
+#138 sample_0000/ref_23 score 22 author_title
+  FIELDS: {"author": "Wang", "year": "2022", "article-title": "Biological control efficacy of Bacillus licheniformis HG03 against soft rot disease of postharvest peach", "journal-title": "Food Control", "volume": "145"}
+  META: Biological Control Efficacy Of Bacillus Licheniformis Hg03 Against Soft Rot Disease Of Postharvest Peach | Ding, Zhipeng; Li, Xiran; Liu, Zao | 2022 | SSRN Electronic Journal | v. p. | journal article | 10.2139/ssrn.4000312
+
+#139 sample_0001/ref_55 score 22 author_title
+  FIELDS: {"author": "Toscano", "year": "2019", "article-title": "Morada Nova sheep breed: resistant or resilient to Haemonchus contortus infection?", "journal-title": "Vet. Parasitol.", "volume": "2"}
+  META: Morada Nova Sheep Breed: Resistant Or Resilient To Haemonchus Contortus Infection? | Toscano, João Henrique Barbosa; Dos Santos, Isabella Barbosa; Von Haehling, Mare… | 2019 | Veterinary Parasitology: X | v.276 p.100019 | journal article | 10.1016/j.vpoa.2019.100019
+
+#140 sample_0001/ref_81 score 22 author_title
+  TEXT: Lay T. Ye L. Bai Y. Cheung K. F. & Kanamori H. The 2018 M W 7.9 Gulf of Alaska
+  META: The 2018 MW 7.9 Gulf Of Alaska Earthquake: Multiple Fault Rupture In The Pacific Plate | Lay, Thorne; Ye, Lingling; Bai, Yefei | 2018-09-22 | Geophysical Research Letters | v.45 p.9542-9551 | journal article | 10.1029/2018gl079813
+
+#141 sample_0001/ref_88 score 22 author_title
+  FIELDS: {"author": "D Jani", "year": "2019", "journal-title": "J. Therm. Anal. Calorimetry", "volume": "1", "first-page": "1"}
+  TEXT: Jani, D., Bhabhor, K., Dadi, M., Doshi, S., Jotaniya, P., Ravat, H., Bhatt, K.: A review on use of TRNSYS as simulation tool in performance prediction of desiccant cooling cycle. J. Therm. Anal. Calorimetry 1, 1–21 (2019)
+  META: A Review On Use Of TRNSYS As Simulation Tool In Performance Prediction Of Desiccant Cooling Cycle | Jani, D. B.; Bhabhor, Kiran; Dadi, Mohsin | 2019-11-08 | Journal Of Thermal Analysis And Calorimetry | v.140 p.2011-2031 | journal article | 10.1007/s10973-019-08968-1
+
+#142 sample_0002/ref_6 score 22 author_title
+  FIELDS: {"author": "Bancilhon", "year": "1986", "article-title": "An amateur's introduction to recursive query processing strategies"}
+  META: An Amateur'S Introduction To Recursive Query Processing Strategies | Bancilhon, Francois; Ramakrishnan, Raghu | 1986 | Proceedings Of The 1986 ACM SIGMOD International Conference … | v. p. | proceedings article | 10.1145/16894.16859
+
+#143 sample_0002/ref_29 score 22 author_title
+  FIELDS: {"author": "T. H. Levere", "year": "2001", "volume-title": "Transforming matter – A history of chemistry from alchemy to the buckyball"}
+  TEXT: Levere, T. H. (2001). Transforming matter – A history of chemistry from alchemy to the buckyball. Baltimore and London: John Hopkins University Press.
+  META: Transforming Matter: A History Of Chemistry From Alchemy To The Buckyball |  | 2001 |  | v. p. | book | 10.1021/ed078p1023
+
+#144 sample_0002/ref_45 score 22 author_title
+  FIELDS: {"author": "Zhang", "year": "2018", "article-title": "Application of convolutional neural network to predict airfoil lift coefficient", "first-page": "1903"}
+  META: Application Of Convolutional Neural Network To Predict Airfoil Lift Coefficient | Zhang, Yao; Sung, Woong Je; Mavris, Dimitri N. | 2018-01-07 | 2018 AIAA/ASCE/AHS/ASC Structures, Structural Dynamics, And … | v. p. | proceedings article | 10.2514/6.2018-1903
+
+#145 sample_0002/ref_57 score 22 author_title
+  TEXT: Heidegger, M. (1962). Being and time (J. Macquarrie, & E. Robinson, Trans.). Oxford: Blackwell.
+  META: Being And Time | Heidegger, M | 1962 |  | v. p. | book | no DOI
+
+#146 sample_0002/ref_75 score 22 author_title
+  FIELDS: {"author": "P Langhorne", "year": "2017", "article-title": "A Very Early Rehabilitation Trial after stroke (AVERT): A Phase III, multicentre, randomised controlled trial", "journal-title": "Health Technol Assess", "first-page": "21"}
+  META: A Very Early Rehabilitation Trial After Stroke (AVERT): A Phase III, Multicentre, Randomised Controlled Trial | Langhorne, Peter; Wu, Olivia; Rodgers, Helen | 2017-09 | Health Technology Assessment | v.21 p.1-120 | journal article | 10.3310/hta21540
+
+#147 sample_0003/ref_37 score 22 author_title
+  FIELDS: {"author": "DK Lewis", "year": "1986", "volume-title": "On the Plurality of Worlds"}
+  TEXT: Lewis, D.K. 1986. On the Plurality of Worlds. Oxford: Basil Blackwell.
+  META: On The Plurality Of Worlds | Lewis, David | 1986 |  | v. p. | book | 10.1111/j.1468-0149.1987.tb02791.x
+
+#148 sample_0003/ref_89 score 22 author_title
+  FIELDS: {"author": "Dubois-Brissonnet", "year": "2012", "article-title": "Adaptation of Salmonella to antimicrobials in food-processing environments", "first-page": "123"}
+  META: Adaptation Of Salmonella To Antimicrobials In Food-Processing Environments | Dubois-Brissonnet, Florence | 2012-07-18 | Salmonella - Distribution, Adaptation, Control Measures And … | v. p. | book chapter | 10.5772/29612
+
+#149 sample_0004/ref_41 score 22 author_title
+  FIELDS: {"author": "Jain", "year": "2016", "article-title": "Clinical and Radiologic Evaluation of Regenerative Potential of NHA Paste and DBM in the Treatment of Periodontal Intra-bony Defects -A Randomized Control Trial [J]", "journal-title": "J Clin Diagn Res", "volume": "10", "first-page": "Zc74"}
+  META: Clinical And Radiologic Evaluation Of Regenerative Potential Of NHA Paste And DBM In The Treatment Of Periodontal Intra-bony Defects -A Rand… | Jain, Deepti | 2016 | Journal Of Clinical And Diagnostic Research : JCDR | v. p. | journal article | 10.7860/jcdr/2016/18268.8557
+
+#150 sample_0004/ref_95 score 22 author_title
+  FIELDS: {"author": "Masuho", "year": "2015", "article-title": "Distinct profiles of functional discrimination among G proteins determine the actions of G protein-coupled receptors", "journal-title": "Sci. Signal.", "first-page": "8ra123"}
+  META: Distinct Profiles Of Functional Discrimination Among G Proteins Determine The Actions Of G Protein–Coupled Receptors | Masuho, Ikuo; Ostrovskaya, Olga; Kramer, Grant M. | 2015-12 | Science Signaling | v.8 p. | journal article | 10.1126/scisignal.aab4068
+
+#151 sample_0005/ref_2 score 22 year_author_volume
+  FIELDS: {"author": "Saha", "year": "2015", "article-title": "Erectile dysfunction and reduced libidnal urge in cases of alcohol dependence syndrome", "journal-title": "Indian J Med Res Pharm Sci", "volume": "2", "first-page": "18"}
+  META: Prevalence Of Sexual Dysfunction In Cases Of Alcohol Dependence Syndrome | Saha, Amitabh | 2015 | International Journal Of Advances In Medicine | v.2 p.110 | journal article | 10.5455/2349-3933.ijam20150507
+
+#152 sample_0005/ref_13 score 22 author_title
+  TEXT: Schoukens, J., and Ljung, L. (2009). Wiener-Hammerstein Benchmark, Linköping University Electronic Press.
+  META: Identification Of Wiener-Hammerstein Benchmark Data By Means Of Support Vector Machines | Marconato, Anna; Schoukens, Johan | 2009 | IFAC Proceedings Volumes | v.42 p.816-819 | journal article | 10.3182/20090706-3-fr-2004.00135
+
+#153 sample_0005/ref_23 score 22 author_title
+  TEXT: Stearns J (2012) North Kivu: the background to conflict in North Kivu Province of eastern Congo. Rift Valley Institute, Nairobi.
+  META: North Kivu: The Background To Conflict In North Kivu Province Of Eastern Congo | Stearns, J | 2012 |  | v. p. | book | no DOI
+
+#154 sample_0005/ref_29 score 22 author_title
+  FIELDS: {"author": "Yang", "year": "2011", "article-title": "Patterns of temporal variation in online media", "first-page": "177"}
+  META: Patterns Of Temporal Variation In Online Media | Yang, Jaewon; Leskovec, Jure | 2011 | Proceedings Of The Fourth ACM International Conference On We… | v. p. | proceedings article | 10.1145/1935826.1935863
+
+#155 sample_0005/ref_50 score 22 author_title
+  FIELDS: {"author": "Neeb", "year": "2013", "article-title": "Holomorphic realization of unitary representations of Banach-Lie groups", "first-page": "pp 185"}
+  META: Holomorphic Realization Of Unitary Representations Of Banach–Lie Groups | Neeb, Karl-Hermann | 2013 | Lie Groups: Structure, Actions, And Representations | v. p.185-223 | book chapter | 10.1007/978-1-4614-7193-6_10
+
+#156 sample_0005/ref_61 score 22 author_title
+  FIELDS: {"author": "Smith", "year": "1970", "article-title": "On the intersection theorem", "journal-title": "Proc. London Math. Soc.", "volume": "3"}
+  META: On The Intersection Theorem | Smith, P. F. | 1970-11 | Proceedings Of The London Mathematical Society | v.s3-21 p.385-398 | journal article | 10.1112/plms/s3-21.3.385
+
+#157 sample_0005/ref_73 score 22 author_title
+  TEXT: Geertz, Clifford, The Interpretation of Cultures (New York: Basic Books, 1973)
+  META: The Interpretation Of Cultures: Selected Essays | Geertz, Clifford | 1973 |  | v. p. | book | 10.1177/016146817407600113
+
+#158 sample_0005/ref_79 score 22 author_title
+  FIELDS: {"author": "Ullah", "year": "2022", "article-title": "Spatiotemporal characteristics of meteorological drought variability and trends (1981–2020) over South Asia and the associated large-scale circulation patterns", "journal-title": "Clim. Dynam.", "volume": "60", "first-page": "2261"}
+  META: Spatiotemporal Characteristics Of Meteorological Drought Variability And Trends (1981–2020) Over South Asia And The Associated Large-Scale C… | Ullah, Irfan; Ma, Xieyao; Yin, Jun | 2022-08-11 | Climate Dynamics | v. p. | journal article | 10.1007/s00382-022-06443-6
+
+#159 sample_0006/ref_50 score 22 author_title
+  FIELDS: {"author": "Yan", "year": "2023", "article-title": "Photocatalysis for synergistic water remediation and H2 production: A review", "journal-title": "Chem. Eng. J."}
+  META: Photocatalysis For Synergistic Water Remediation And H2 Production: A Review | Chu, Yinghao; Fang, Ningjie; Shu, Song | 2023-09 | Chemical Engineering Journal | v.472 p.145066 | journal article | 10.1016/j.cej.2023.145066
+
+#160 sample_0007/ref_21 score 22 author_title
+  FIELDS: {"author": "Herbert Spencer", "year": "1870", "volume-title": "The Principles of Psychology"}
+  TEXT: Spencer, Herbert. 1870. The Principles of Psychology, vol. 1. London: Williams.
+  META: The Principles Of Psychology, Vol 1 (2Nd Ed.). | Spencer, Herbert | 1870 |  | v. p. | book | 10.1037/12297-000
+
+#161 sample_0007/ref_24 score 22 author_title
+  FIELDS: {"author": "Wang", "year": "2021", "article-title": "Artificial neural network-based compact modeling methodology for advanced transistors", "journal-title": "IEEE Trans. Electron Devices"}
+  META: Artificial Neural Network-Based Compact Modeling Methodology For Advanced Transistors | Wang, Jing; Kim, Yo-Han; Ryu, Jisu | 2021-03 | IEEE Transactions On Electron Devices | v.68 p.1318-1325 | journal article | 10.1109/ted.2020.3048918
+
+#162 sample_0007/ref_32 score 22 author_title
+  TEXT: H. Li, C.P. De Fabrègues, S. Bi, et al.  "PeerJ."  9, "The largest theropod track site in Yunnan, China: a footprint assemblage from the Lower Jurassic Fengjiahe Formation." e11788 (2021)
+  META: The Largest Theropod Track Site In Yunnan, China: A Footprint Assemblage From The Lower Jurassic Fengjiahe Formation | Li, Hongqing; Peyre De Fabrègues, Claire; Bi, Shundong | 2021-10-05 | PeerJ | v.9 p.e11788 | journal article | 10.7717/peerj.11788
+
+#163 sample_0007/ref_40 score 22 author_title
+  FIELDS: {"author": "ioffe", "year": "2015", "article-title": "Batch normalization: Accelerating deep network training by reducing internal covariate shift", "journal-title": "arXiv 1502 03167"}
+  META: Batch Normalization: Accelerating Deep Network Training By Reducing Internal Covariate Shift" | Ioffe, S; Szegedy, C | 2015 | International Conference On Machine Learning. Pmlr | v. p.448-456 | proceedings article | no DOI
+
+#164 sample_0007/ref_47 score 22 author_title
+  FIELDS: {"author": "Wang", "year": "2005", "article-title": "Mutual information-based 3D surface matching with applications to face recognition and brain mapping", "volume": "vol. 1", "first-page": "527"}
+  META: Mutual Information-Based 3D Surface Matching With Applications To Face Recognition And Brain Mapping | Wang, Yalin; Ming-Chang Chiang,; Thompson, P.M. | 2005 | Tenth IEEE International Conference On Computer Vision (ICCV… | v. p. | proceedings article | 10.1109/iccv.2005.165
+
+#165 sample_0007/ref_52 score 22 author_title
+  FIELDS: {"author": "Mechtcherine", "year": "2012", "article-title": "Application of Super Absorbent Polymers (SAP) in Concrete Construction, State-of-the-Art Report Prepared by Technical Committee 225-SAP", "journal-title": "RILEM", "first-page": "165"}
+  META: Application Of Super Absorbent Polymers (SAP) In Concrete Construction |  | 2012 |  | v. p. | book | 10.1007/978-94-007-2733-5
+
+#166 sample_0007/ref_76 score 22 author_title
+  FIELDS: {"author": "FW Scharpf", "year": "1970", "volume-title": "Demokratietheorie zwischen Utopie und Anpassung"}
+  TEXT: Scharpf, F.W. (1970): Demokratietheorie zwischen Utopie und Anpassung, Konstanz.
+  META: Demokratietheorie Zwischen Utopie Und Anpassung | Scharpf, Fritz | 1970 |  | v. p. |  | no DOI
+
+#167 sample_0007/ref_100 score 22 year_author_volume
+  FIELDS: {"author": "Fawzy", "year": "2008", "article-title": "Immediate and long-term results of mitral balloon valvuloplasty in patients with severe pulmonary hypertension", "journal-title": "J Heart Valve Dis", "volume": "17", "first-page": "485"}
+  META: Long-Term Results Up To 19 Years Of Mitral Balloon Valvuloplasty | Fawzy, Mohamed Eid | 2009-12 | Asian Cardiovascular And Thoracic Annals | v.17 p.627-633 | journal article | 10.1177/0218492309349258
+
+#168 sample_0008/ref_24 score 22 author_title
+  FIELDS: {"author": "SO Becker", "year": "2021", "volume-title": "The Handbook of Historical Economics"}
+  TEXT: Becker, S. O., Rubin, J., & Woessmann, L. (2021). Religion in economic history: A survey. In A. Bisin & G. Federico (Eds.), The Handbook of Historical Economics. London: Elsevier.
+  META: Religion In Economic History: A Survey | Becker, Sascha O.; Rubin, Jared; Woessmann, Ludger | 2021 | The Handbook Of Historical Economics | v. p.585-639 | book chapter | 10.1016/b978-0-12-815874-6.00029-0
+
+#169 sample_0008/ref_46 score 22 author_title
+  FIELDS: {"author": "American Psychiatric Association", "year": "1980", "volume-title": "Diagnostic and Statistical Manual"}
+  TEXT: American Psychiatric Association (1980).Diagnostic and Statistical Manual (3rd. ed.). Washington, D.C.: Author
+  META: Diagnostic And Statistical Manual O F Mental Disorders | Association, American Psychiatric | 1980 |  | v. p. | book | no DOI
+
+#170 sample_0008/ref_50 score 22 author_title
+  FIELDS: {"author": "MM Grabka", "year": "2020", "volume-title": "Der Niedriglohnsektor in Deutschland. Falle oder Sprungbrett für Beschäftigte?"}
+  TEXT: Grabka, M. M., und K. Göbler. 2020. Der Niedriglohnsektor in Deutschland. Falle oder Sprungbrett für Beschäftigte? Gütersloh: Bertelsmann Stiftung.
+  META: Der Niedriglohnsektor In Deutschland. Falle Oder Sprungbrett Für Beschäftigte? | Grabka, Markus Köhler; Konstantin, | 2020 | In | v. p. | book chapter | no DOI
+
+#171 sample_0008/ref_74 score 22 author_title
+  FIELDS: {"author": "Hussain", "year": "2024", "article-title": "Response surface optimized green approach for silk and cotton dyeing using Beta vulgaris peels extract as a dye and pomegranate rind as bio-mordant: waste to craft", "journal-title": "J. Eng. Fiber. Fabr.", "volume": "19"}
+  META: Response Surface Optimized Green Approach For Silk And Cotton Dyeing Using Beta Vulgaris Peels Extract As A Dye And Pomegranate Rind As Bio-… | Hussain, Hafiz Nawaz; Imtiaz, Faiza; Sajid, Arfaa | 2024-01 | Journal Of Engineered Fibers And Fabrics | v.19 p. | journal article | 10.1177/15589250241309010
+
+#172 sample_0008/ref_98 score 22 author_title
+  FIELDS: {"author": "H Thiersch", "year": "1986", "volume-title": "Die Erfahrung der Wirklichkeit. Perspektiven einer alltagsorientierten Sozialpädagogik"}
+  TEXT: Thiersch, H. (1986). Die Erfahrung der Wirklichkeit. Perspektiven einer alltagsorientierten Sozialpädagogik. Weinheim, München: Juventa.
+  META: Die Erfahrung Der Wirklichkeit. Perspektiven Einer Alltagsorientierten Sozialpädagogik | Thiersch, Hans | 1986 |  | v. p. | book | no DOI
+
+#173 sample_0009/ref_4 score 22 author_title
+  FIELDS: {"author": "Niu", "year": "2020", "article-title": "Identification of wheat DREB genes and functional characterization of TaDREB3 in response to abiotic stresses", "journal-title": "Gene", "volume": "1"}
+  META: Identification Of Wheat DREB Genes And Functional Characterization Of TaDREB3 In Response To Abiotic Stresses | Niu, Xin; Luo, Tengli; Zhao, Hongyan | 2020-05 | Gene | v.740 p.144514 | journal article | 10.1016/j.gene.2020.144514
+
+#174 sample_0009/ref_99 score 22 author_title
+  FIELDS: {"author": "Anthias", "year": "1989", "article-title": "Introduction"}
+  META: Introduction | Anthias, Floya; Yuval-Davis, Nira | 1989 | Woman-Nation-State | v. p.1-15 | book chapter | 10.1007/978-1-349-19865-8_1
+
+#175 sample_0010/ref_29 score 22 author_title
+  FIELDS: {"author": "Thein", "year": "1987", "article-title": "Silica diagenesis in continental rise and slope sediments off Eastern North America (Sites 603 and 605, Leg 93; Sites 612 and 613, Leg 95)", "volume": "95", "first-page": "501"}
+  META: Silica Diagenesis In Continental Slope And Rise Sediments Off Eastern North America (Sites 603 And 605, Leg 93; Sites 612 And 613, Leg 95) | Thein, J.; Von Rad, U. | 1987-04 | Initial Reports Of The Deep Sea Drilling Project, 95 | v. p. | book chapter | 10.2973/dsdp.proc.95.118.1987
+
+#176 sample_0010/ref_47 score 22 author_title
+  TEXT: Hair, J. F., Black, W. C., Babin, B. J., Anderson, R. E., & Tatham, R. L. (2006). Multivariate Data Analysis (6th ed.). Pearson Prentice Hall.
+  META: Multivariate Data Analysis | Hair, J F; Black, B; Babin, B | 2006 |  | v. p. | book | no DOI
+
+#177 sample_0010/ref_97 score 22 author_title
+  FIELDS: {"author": "R Connell", "year": "2007", "volume-title": "Southern theory: The global dynamics of knowledge in social science"}
+  TEXT: Connell, R. (2007). Southern theory: The global dynamics of knowledge in social science. Allen & Unwin.
+  META: Southern Theory: The Global Dynamics Of Knowledge In Social Science | Connell, Raewyn | 2007 |  | v. p. | book | no DOI
+
+#178 sample_0011/ref_21 score 22 author_title
+  FIELDS: {"author": "Sachdeva", "year": "2010", "article-title": "Elastic compression stockings for prevention of deep vein thrombosis", "journal-title": "Cochrane Database Syst Rev", "first-page": "CD001484"}
+  META: Elastic Compression Stockings For Prevention Of Deep Vein Thrombosis | Sachdeva, Ashwin; Dalton, Mark; Amaragiri, Sachiendra V | 2010-07-07 | The Cochrane Database Of Systematic Reviews | v. p. | reference entry | 10.1002/14651858.cd001484.pub2
+
+#179 sample_0011/ref_60 score 22 author_title
+  TEXT: Sandhu, K.S. 1969.Indians in Malaya: Some Aspects of Their Immigration and Settlement, 1786–1957, 106–106. London: Cambridge University Press.
+  META: Indians In Malaya: Some Aspects Of Their Immigration And Settlement | Sandhu, K S | 1969 |  | v. p. | book | 10.2307/2942794
+
+#180 sample_0011/ref_74 score 22 author_title
+  FIELDS: {"author": "nguyen", "year": "2015", "article-title": "Graph-based statistical language model for code", "journal-title": "Proceedings of the International Conference on Software Engineering ICSE'94", "first-page": "858"}
+  META: Graph-Based Statistical Language Model For Code | Nguyen, Anh Tuan; Nguyen, Tien N. | 2015-05 | 2015 IEEE/ACM 37Th IEEE International Conference On Software… | v. p. | proceedings article | 10.1109/icse.2015.336
+
+#181 sample_0011/ref_78 score 22 author_title
+  TEXT: Wei, J., et al.: Emergent abilities of large language models. arXiv preprint arXiv:2206.07682 (2022)
+  META: Emergent Abilities Of Large Language Models | Wei, Jason; Tay, Yi; Bommasani, Rishi | 2022 |  | v. p. | preprint | no DOI
+
+#182 sample_0012/ref_17 score 22 author_title
+  FIELDS: {"author": "macknick", "year": "2011", "article-title": "A review of operational water consumption and withdrawal factors for electricity generating technologies", "journal-title": "Contract", "volume": "303", "first-page": "275"}
+  META: Review Of Operational Water Consumption And Withdrawal Factors For Electricity Generating Technologies | Macknick, Jordan; Newmark, Robin; Heath, Garvin | 2011-03-01 |  | v. p. | report | 10.2172/1009674
+
+#183 sample_0012/ref_45 score 22 author_title
+  FIELDS: {"author": "Zhang", "year": "2022", "article-title": "The research on the transverse vibration active control model of ship propulsion shaft with the active control force on the bearing support", "journal-title": "Ocean. Eng.", "volume": "266"}
+  META: The Research On The Transverse Vibration Active Control Model Of Ship Propulsion Shaft With The Active Control Force On The Bearing Support | Zhang, Cong; Wang, Gui; Wei, Dongyao | 2022-12 | Ocean Engineering | v.266 p.112722 | journal article | 10.1016/j.oceaneng.2022.112722
+
+#184 sample_0012/ref_52 score 22 author_title
+  FIELDS: {"author": "J. Braun", "year": "2000", "journal-title": "Clin Rheumatol", "volume": "19", "first-page": "51"}
+  TEXT: Braun J, Sieper J, Bollow M (2000) Imaging of sacroiliitis. Clin Rheumatol 19:51–57
+  META: Imaging Of Inflammatory Rheumatic Diseases Of The Axial Skeleton (Sacroiliitis): When And How Should We Use MRI? | Braun, Jrgen; Bollow, Matthias | 2000-12 | JCR: Journal Of Clinical Rheumatology | v.6 p.339-349 | journal article | 10.1097/00124743-200012000-00008
+
+#185 sample_0012/ref_70 score 22 author_title
+  FIELDS: {"author": "H Forbes", "year": "2020", "article-title": "Risk of herpes zoster after exposure to varicella to explore the exogenous boosting hypothesis: self controlled case series study using UK electronic healthcare data", "journal-title": "BMJ", "volume": "368"}
+  META: Risk Of Herpes Zoster After Exposure To Varicella To Explore The Exogenous Boosting Hypothesis: Self Controlled Case Series Study Using UK E… | Forbes, Harriet; Douglas, Ian; Finn, Adam | 2020-01-22 | Bmj | v. p.l6987 | journal article | 10.1136/bmj.l6987
+
+#186 sample_0012/ref_78 score 22 author_title
+  FIELDS: {"author": "Sabarez", "year": "2017", "article-title": "Computational modeling of drying processes of food materials", "journal-title": "Ref. Mod Food Sci.", "first-page": "1"}
+  META: Computational Modeling Of Drying Processes Of Food Materials | Sabarez, Henry | 2017 | Reference Module In Food Science | v. p. | book chapter | 10.1016/b978-0-08-100596-5.21259-6
+
+#187 sample_0012/ref_98 score 22 author_title
+  FIELDS: {"author": "Blaxter, M.", "year": "1990", "article-title": "Health and lifestyles"}
+  TEXT: Blaxter M. Health and lifestyles. London: Tavistock/Routledge, 1990.
+  META: Health And Lifestyles | Blaxter, M | 1990 |  | v. p.50 | book | no DOI
+
+#188 sample_0013/ref_75 score 22 author_title
+  FIELDS: {"author": "Lodders", "year": "2009", "article-title": "Abundances of the elements in the solar system", "first-page": "560"}
+  META: 4.4 Abundances Of The Elements In The Solar System | Lodders, K.; Palme, H.; Gail, H.-P. | 2009 | Landolt-Börnstein - Group VI Astronomy And Astrophysics | v. p.712-770 | book chapter | 10.1007/978-3-540-88055-4_34
+
+#189 sample_0014/ref_39 score 22 author_title
+  FIELDS: {"author": "W Wu", "year": "2025", "article-title": "Regulating electronic structure from local charge transfer of Fe-V dual-sites for efficient peroxymonosulfate activation", "journal-title": "Applied Catalysis B: Environment and Energy", "volume": "366"}
+  META: Regulating Electronic Structure From Local Charge Transfer Of Fe-V Dual-Sites For Efficient Peroxymonosulfate Activation | Wu, Wenlong; Zhu, Weijie; Zhao, Shouhui | 2025-06 | Applied Catalysis B: Environmental | v.366 p.125068 | journal article | 10.1016/j.apcatb.2025.125068
+
+#190 sample_0014/ref_86 score 22 author_title
+  FIELDS: {"author": "A. Yokoi", "year": "2003", "journal-title": "Oncol Rep", "volume": "10", "first-page": "1271"}
+  TEXT: Yokoi A, McCrudden KW, Huang J et al. Blockade of her2/neu decreases VEGF expression but does not alter HIF-1 distribution in experimental Wilms tumor. Oncol Rep 2003; 10: 1271–1274.
+  META: Blockade Of Her2/Neu Decreases VEGF Expression But Does Not Alter HIF-1 Distribution In Experimental Wilms Tumor | Yokoi, Akiko; McCrudden, Kimberly; Huang, Jianzhong | 2003-09-01 | Oncology Reports | v. p. | journal article | 10.3892/or.10.5.1271
+
+#191 sample_0015/ref_27 score 22 author_title
+  FIELDS: {"author": "liu", "year": "2014", "article-title": "Hardware trojan detection through golden chip-free statistical side-channel fingerprinting", "journal-title": "Proceedings of the 51st Annual Design Automation Conference", "first-page": "1"}
+  META: Hardware Trojan Detection Through Golden Chip-Free Statistical Side-Channel Fingerprinting | Liu, Yu; Huang, Ke; Makris, Yiorgos | 2014-06 | 2014 51St ACM/EDAC/IEEE Design Automation Conference (DAC) | v. p. | proceedings article | 10.1109/dac.2014.6881482
+
+#192 sample_0015/ref_66 score 22 author_title
+  FIELDS: {"author": "Yi Li", "year": "2017", "article-title": "Fully Convolutional Instance-aware Semantic Segmentation", "journal-title": "in Computer Vision and Pattern Recognition (CVPR)"}
+  META: Fully Convolutional Instance-aware Semantic Segmentation | Li, Yi; Qi, Haozhi; Dai, Jifeng | 2017 |  | v. p. | preprint | no DOI
+
+#193 sample_0015/ref_72 score 22 author_title
+  TEXT: Hart K., The Concept of Law, London 1961.
+  META: The Concept Of Law | Hart, H L A | 1961 |  | v. p. |  | no DOI
+
+#194 sample_0015/ref_80 score 22 author_title
+  FIELDS: {"author": "krizhevsky", "year": "2012", "article-title": "Imagenet classification with deep convolutional neural networks", "journal-title": "NIPS"}
+  META: ImageNet Classification With Deep Convolutional Neural Networks" | Krizhevsky, Alex; Sutskever, Ilya; Hinton, Geoffrey | 2012 | Advances In Neural Information Processing Systems | v. p.1097-1105 | book chapter | no DOI
+
+#195 sample_0016/ref_24 score 22 author_title
+  FIELDS: {"author": "Gardner", "year": "2014", "article-title": "Measuring distance between unordered sets of different sizes", "first-page": "137"}
+  META: Measuring Distance Between Unordered Sets Of Different Sizes | Gardner, Andrew; Kanno, Jinko; Duncan, Christian A. | 2014-06 | 2014 IEEE Conference On Computer Vision And Pattern Recognit… | v. p. | proceedings article | 10.1109/cvpr.2014.25
+
+#196 sample_0016/ref_31 score 22 author_title
+  FIELDS: {"author": "Cheung", "year": "2013", "article-title": "Time delay digital beamforming for wideband pulsed radar implementation", "first-page": "448"}
+  META: Time Delay Digital Beamforming For Wideband Pulsed Radar Implementation | Cheung, Colman; Shah, Ronak; Parker, Michael | 2013-10 | 2013 IEEE International Symposium On Phased Array Systems An… | v. p. | proceedings article | 10.1109/array.2013.6731869
+
+#197 sample_0016/ref_38 score 22 author_title
+  FIELDS: {"author": "S. Raj", "year": "2020", "article-title": "Sirt6 deacetylase: a potential key regulator in the prevention of obesity, diabetes and neurodegenerative disease", "journal-title": "Frontiers in Pharmacology", "volume": "11"}
+  META: Sirt6 Deacetylase: A Potential Key Regulator In The Prevention Of Obesity, Diabetes And Neurodegenerative Disease | Raj, Swapnil; Dsouza, Liston Augustine; Singh, Shailendra Pratap | 2020-12-07 | Frontiers In Pharmacology | v.11 p. | journal article | 10.3389/fphar.2020.598326
+
+#198 sample_0016/ref_54 score 22 author_title
+  FIELDS: {"author": "H Arendt", "year": "1973", "volume-title": "The Origins of Totalitarianism"}
+  TEXT: Arendt H. The Origins of Totalitarianism. Harcourt Brace; 1973.
+  META: The Origins Of Totalitarianism | Arendt, H | 1973 |  | v. p. | book | no DOI
+
+#199 sample_0016/ref_61 score 22 author_title
+  FIELDS: {"author": "WH Greene", "year": "2003", "volume-title": "Econometric analysis"}
+  TEXT: Greene WH: Econometric analysis. New Jersey: Pearson Education International; 2003.
+  META: Econometric Analysis | Greene, William | 2003 |  | v. p. | book | no DOI
+
+#200 sample_0016/ref_67 score 22 author_title
+  TEXT: Manovich, L. (2016). Instagram and Contemporary Image. [Archivo PDF] http://manovich.net/content/04-projects/160-instagram-and-contemporary-image/instagram_book_manovich_2017.pdf
+  META: Instagram And Contemporary Image. Three Chapters Have Already Been Published | Manovich, L | 2016 |  | v. p. |  | no DOI
+
+#201 sample_0017/ref_6 score 22 author_title
+  FIELDS: {"author": "Regales", "year": "2009", "article-title": "Dual targeting of EGFR can overcome a major drug resistance mutation in mouse models of EGFR mutant lung cancer", "journal-title": "J. Clin. Investig.", "volume": "119", "first-page": "3000"}
+  META: Dual Targeting Of EGFR Can Overcome A Major Drug Resistance Mutation In Mouse Models Of EGFR Mutant Lung Cancer | Regales, Lucia; Gong, Yixuan; Shen, Ronglai | 2009-09-14 | Journal Of Clinical Investigation | v. p. | journal article | 10.1172/jci38746
+
+#202 sample_0017/ref_15 score 22 author_title
+  TEXT: Fontana, A. and Frey, J.H. (1994), “Interviewing: the art of science”, in Denzin, N.K. and Lincoln, Y.S. (Eds), Handbook of Qualitative Research, Sage, Thousand Oaks, CA.
+  META: Interviewing: The Art Of Science | Fontana, Andrea; Frey, James | 1994 | Hand- Book Of Qualitative Research | v. p.361-376 | book chapter | no DOI
+
+#203 sample_0017/ref_34 score 22 author_title
+  TEXT: Andrews, S. (2010). FastQC A Quality Control Tool for High Throughput Sequence Data.
+  META: FastQC: A Quality Control Tool For High Throughput Sequence Data | Andrews, S | 2010 |  | v. p. |  | no DOI
+
+#204 sample_0017/ref_35 score 22 author_title
+  FIELDS: {"author": "Kokalj-Vokac", "year": "2004", "article-title": "Subterminal deletion/duplication event in an affected male due to maternal X chromosome pericentric inversion", "journal-title": "Eur. J. Pediatr", "volume": "163", "first-page": "658"}
+  META: Subterminal Deletion/Duplication Event In An Affected Male Due To Maternal X Chromosome Pericentric Inversion | Kokalj-Vokac, Nadja; Marcun-Varda, Natasa; Zagorac, Andreja | 2004-08-12 | European Journal Of Pediatrics | v. p. | journal article | 10.1007/s00431-004-1519-5
+
+#205 sample_0018/ref_10 score 22 author_title
+  FIELDS: {"author": "Ardakanian", "year": "2013", "article-title": "Distributed control of electric vehicle charging", "first-page": "101"}
+  META: Distributed Control Of Electric Vehicle Charging | Ardakanian, Omid; Rosenberg, Catherine; Keshav, Srinivasan | 2013 | Proceedings Of The The Fourth International Conference On Fu… | v. p. | proceedings article | 10.1145/2487166.2487178
+
+#206 sample_0018/ref_81 score 22 author_title
+  TEXT: Zellner, A. (1986). On assessing prior distributions and Bayesian regression analysis with $g$-prior distributions. In <i>Bayesian Inference and Decision Techniques</i>: <i>Essays in Honor of Bruno de Finetti</i> (A. Zellner, ed.) 389–399. North-Holland, Amsterdam.
+  META: On Assessing Prior Distributions And Bayesian Regression Analysis With G-Prior Distributions | Zellner, A | 1986 | Bayesian Inference And Decision Techniques: Essays In Honor … | v. p.233-243 | book chapter | no DOI
+
+#207 sample_0019/ref_25 score 22 author_title
+  TEXT: Pool, D.R., Blasch, K.W., Callegary, J.B., Leake, S.A., and Graser, L.F., 2011, Regional groundwater-flow model of the Redwall-Muav, Coconino, and alluvial basin aquifer systems of northern and central Arizona: U.S. Geological Survey Scientific Investigations Report 2010–5180, v. 1.1, 101 p., access…
+  META: Regional Groundwater-Flow Model Of The Redwall-Muav, Coconino, And Alluvial Basin Aquifer Systems Of Northern And Central Arizona | Pool, D.R.; Blasch, Kyle; Callegary, James | 2011 | Scientific Investigations Report | v. p. |  | 10.3133/sir20105180
+
+#208 sample_0019/ref_84 score 22 author_title
+  FIELDS: {"author": "Anguita", "year": "2012", "article-title": "Human activity recognition on smartphones using a multiclass hardware-friendly support vector machine"}
+  META: Human Activity Recognition On Smartphones Using A Multiclass Hardware-Friendly Support Vector Machine | Anguita, Davide; Ghio, Alessandro; Oneto, Luca | 2012 | Journal On Data Semantics | v. p.216-223 | book chapter | 10.1007/978-3-642-35395-6_30
+
+#209 sample_0019/ref_86 score 22 author_title
+  FIELDS: {"author": "Song", "year": "2021", "article-title": "Memory-based movement with spatiotemporal distributed delays in diffusion and reaction", "journal-title": "Appl. Math. Comput.", "volume": "404"}
+  META: Memory-based Movement With Spatiotemporal Distributed Delays In Diffusion And Reaction | Song, Yongli; Wu, Shuhao; Wang, Hao | 2021-09 | Applied Mathematics And Computation | v.404 p.126254 | journal article | 10.1016/j.amc.2021.126254
+
+#210 sample_0019/ref_89 score 22 author_title
+  TEXT: Kortenkamp, A., Backhaus, T., and Faust, M. (2009). State of the Art Report on Mixture Toxicity, European Commission.
+  META: State Of The Art Report On Mixture Toxicity | Kortenkamp, A; Backhaus, T; Faust, M | 2009 | Report For The Directorate General For The Environment Of Th… | v. p. | book chapter | no DOI
+
+#211 sample_0000/ref_18 score 21 author_title
+  TEXT: L. Gaul, J. Lenz, D. Sachau, Active Damping of Space Structures by Contact Pressure Control in Joints, 15th Intl. Modal Analysis Conf. (IMAC), Orlando, Florida, 1997.
+  META: Active Damping Of Space Structures By Contact Pressure Control In Joints∗ | Gaul, L.; Lenz, J.; Sachau, Delf | 1998-01 | Mechanics Of Structures And Machines | v.26 p.81-100 | journal article | 10.1080/08905459808945421
+
+#212 sample_0000/ref_48 score 21 author_title
+  TEXT: Taylor, Frederick Winslow (1923): »The principles of scientific management«, London/New York: Harper & Brothers Publishers.
+  META: The Principles Of Scientific Management | Taylor, F D | 1911 |  | v. p. |  | 10.2307/2141384
+
+#213 sample_0000/ref_62 score 21 author_title
+  TEXT: V. B. Simonenko, Neuroendocrine Tumors [in Russian], Moscow (2003).
+  META: Neuroendocrine Tumors In Patients Of The Medical Examination Group | Krynyukov, P. E.; Simonenko, A. V.; Abashin, V. G. | 2022-01-04 | Clinical Medicine (Russian Journal) | v.99 p.436-439 | journal article | 10.30629/0023-2149-2021-99-7-8-436-439
+
+#214 sample_0000/ref_64 score 21 author_title
+  FIELDS: {"author": "Carol Chomsky", "year": "1969", "volume-title": "The Acquisition of Syntax in Children from 5 to 10"}
+  TEXT: Chomsky, Carol. 1969.The Acquisition of Syntax in Children from 5 to 10. Cambridge, Mass.: M.I.T. Press.
+  META: The Acquisition Of Syntax In Children From 5 To 10 | Prentice, Joan L.; Chomsky, Carol | 1971-03 | American Educational Research Journal | v.8 p.391 | journal article | 10.2307/1162190
+
+#215 sample_0000/ref_95 score 21 author_title
+  FIELDS: {"author": "MH Morris", "year": "2002", "volume-title": "Corporate entrepreneurship"}
+  TEXT: Morris, M. H., & Kuratko, D. E. (2002). Corporate entrepreneurship. Mason, OH: Thomson South-western.
+  META: Corporate Entrepreneurship | Kuratko, Donald F.; Morris, Michael H.; Covin, Jeffrey G. | 2015-01-21 | Wiley Encyclopedia Of Management | v. p.1-5 | reference entry | 10.1002/9781118785317.weom030017
+
+#216 sample_0001/ref_15 score 21 author_title
+  FIELDS: {"author": "R.E. Moore", "year": "1966", "volume-title": "Interval Analysis"}
+  TEXT: Moore, R.E.: Interval Analysis (Prentice-Hall, Englewood Cliffs) (1966)
+  META: Interval Tools For Computer Aided Proofs In Analysis | Moore, Ramon E. | 1991 | Computer Aided Proofs In Analysis | v. p.211-216 | book chapter | 10.1007/978-1-4613-9092-3_17
+
+#217 sample_0002/ref_14 score 21 author_title
+  FIELDS: {"author": "NJ Entwistle", "year": "1983", "volume-title": "Understanding Student Learning"}
+  TEXT: Entwistle NJ, Ramsden P. Understanding Student Learning. Beckenham, Kent, UK: Croom Helm; 1983.
+  META: Understanding Student Learning | Graham, N. C.; Entwistle, Noel; Ramsden, Paul | 1984-10 | British Journal Of Educational Studies | v.32 p.284 | journal article | 10.2307/3121589
+
+#218 sample_0002/ref_17 score 21 author_title
+  TEXT: Wang, T., Zhu, J., Torralba, A., Efros, A.A.: Dataset distillation. CoRR abs/1811.10959 (2018). http://arxiv.org/abs/1811.10959
+  META: TD3: Tucker Decomposition Based Dataset Distillation Method For Sequential Recommendation | Zhang, Jiaqing; Yin, Mingjia; Wang, Hao | 2025-04-22 | Proceedings Of The ACM On Web Conference 2025 | v. p.3994-4003 | proceedings article | 10.1145/3696410.3714613
+
+#219 sample_0002/ref_87 score 21 author_title
+  TEXT: J. J.Kaufman “Physicochemical quantum chemical and other theoretical studies of the mechanism of action of CNS agents: Anesthetics narcotics and narcotic antagonists and psychotropic drugs ” presented as part of an invited lecture at the International Symposium on Quantum Biology and Quantum Pharmac…
+  META: Physicochemical, Quantum Chemical, And Other Theoretical Techniques For The Understanding Of The Mechanism Of Action Of CNS Agents: Psychoac… | Kaufman, Joyce J.; Koski, Walter S. | 1975 | Drug Design | v. p.251-340 | book chapter | 10.1016/b978-0-12-060305-3.50011-4
+
+#220 sample_0003/ref_34 score 21 author_title
+  FIELDS: {"author": "Franke", "year": "2007", "article-title": "Best practice guideline for the CFD simulation of flows in the urban environment", "journal-title": "COST Action", "volume": "732"}
+  META: The COST 732 Best Practice Guideline For CFD Simulation Of Flows In The Urban Environment: A Summary | Franke, Joerg; Hellsten, Antti; Schlunzen, K. Heinke | 2011 | International Journal Of Environment And Pollution | v.44 p.419 | journal article | 10.1504/ijep.2011.038443
+
+#221 sample_0003/ref_67 score 21 author_title
+  FIELDS: {"author": "Esselink", "year": "2017", "article-title": "Salt marshes"}
+  META: Nutrient Limitation And Plant Species Composition In Temperate Salt Marshes | Kiehl, K.; Esselink, P.; Bakker, J. P. | 1997 | Oecologia | v.111 p.325 | journal article | 10.1007/s004420050242
+
+#222 sample_0004/ref_47 score 21 year_author_volume
+  FIELDS: {"author": "Rao", "year": "2020", "article-title": "Performance analysis of all-optical NAND, NOR, and XNOR logic gates using photonic crystal waveguide for optical computing applications", "journal-title": "Opt. Eng.", "volume": "59", "first-page": "057101"}
+  META: Design Of All-Optical Reversible Logic Gates Using Photonic Crystal Waveguides For Optical Computing And Photonic Integrated Circuits | Rao, Dalai Gowri Sankar; Swarnakar, Sandip; Kumar, Santosh | 2020-12-03 | Applied Optics | v.59 p.11003 | journal article | 10.1364/ao.409404
+
+#223 sample_0005/ref_72 score 21 author_title
+  TEXT: Diebold, F.X. and J.A. Lopez (1996). “Modeling Volatility Dynamics,” Chapter 11 in Macroeconomics: Developments, Tensions and Prospects, K. Hoover (ed.). Kluwer, Boston.
+  META: Modeling Volatility Dynamics | Diebold, Francis X.; Lopez, Jose A. | 1995 | Macroeconometrics | v. p.427-472 | book chapter | 10.1007/978-94-011-0669-6_11
+
+#224 sample_0006/ref_28 score 21 author_title
+  FIELDS: {"author": "CA Baldamus", "year": "1983", "volume-title": "Nephrology ’83", "first-page": "163"}
+  TEXT: Baldamus CA (1983) Hemofiltration. In: D’Amico G, Colasanti G (eds) Nephrology ’83. Wichtig, Milan, p 163
+  META: Cardiovascular Stability In Hemodialysis And Hemofiltration | Baldamus, C. A.; Shaldon, S.; Koch, K. M. | 1987 | Short Dialysis | v. p.321-364 | book chapter | 10.1007/978-1-4613-2045-6_14
+
+#225 sample_0006/ref_55 score 21 author_title
+  TEXT: Urry, ‘Introduction’, p. 10.
+  META: Introduction | Featherstone, Mike | 2005 |  | v. p.1-24 | book | no DOI
+
+#226 sample_0006/ref_63 score 21 author_title
+  FIELDS: {"author": "WH Masters", "year": "1970", "volume-title": "Die Sexuelle Reaktion"}
+  TEXT: Masters WH, Johnson VE (1970) Die Sexuelle Reaktion. Rowohlt, Reinbeck bei Hamburg (rororo TB, Nr. 8032/33)
+  META: Die Sexuelle Reaktion | Masters, William; Johnson, Virginia | 1967 |  | v. p. | book | no DOI
+
+#227 sample_0007/ref_8 score 21 author_title
+  TEXT: Abadi, M., Agarwal, A., Barham, P., Brevdo, E., Chen, Z., Citro, C., Corrado, G.S., Davis, A., Dean, J., and Devin, M. (2022, February 15). TensorFlow: Large-Scale Machine Learning on Heterogeneous Systems, 2015. Available online: tensorflow.org.
+  META: Tensorflow: Large-scale Machine Learning On Heterogeneous Distributed Systems | Abadi, M; Agarwal, A; Barham, P | 2016 |  | v. p. |  | no DOI
+
+#228 sample_0007/ref_20 score 21 author_title
+  TEXT: S.E.A. Mohammed,Stochastic Functional Differential Equations, Pitman (1984).
+  META: Stochastic Functional Differential Equations On Manifolds | Léandre, Rémi; Mohammed, Salah-Eldin A. | 2001-09 | Probability Theory And Related Fields | v.121 p.117-135 | journal article | 10.1007/pl00008795
+
+#229 sample_0007/ref_51 score 21 author_title
+  FIELDS: {"author": "Radford", "article-title": "Learning Transferable Visual Models from Natural Language Supervision", "volume-title": "Proc. 38th Int. Conf. Machine Learning (ICML)"}
+  META: Learning Transferable Visual Models From Natural Language Supervision | Radford, Alec; Kim, Jong Wook; Hallacy, Chris | 2021 |  | v. p. |  | 10.48550/arx
+
+#230 sample_0007/ref_56 score 21 year_volume_page
+  FIELDS: {"author": "Abu-Muriefah", "year": "2015", "article-title": "Effects of silicon on membrane characteristics, photosynthetic pigments, antioxidative ability, and mineral element contents of faba bean (Vicia faba l.) plants grown under cd and Pb stress", "journal-title": "Int. J. Adv. Res. Biol. Sci."…
+  META: Table Of Contents |  | 2016-03-22 | Ciências Sociais Unisinos | v.47 p.1 | journal article | 10.1002/pmj.21534
+
+#231 sample_0008/ref_2 score 21 author_title
+  FIELDS: {"author": "A Krizhevsky", "year": "2009", "volume-title": "Learning multiple layers of features from tiny images"}
+  TEXT: Krizhevsky A, Hinton G (2009) Learning multiple layers of features from tiny images. Tech. rep., Citeseer
+  META: Learning Multiple Layers Of Fea- Tures From Tiny Images | Krizhevsky, Alex; Hinton, Geoffrey | 2009 |  | v. p. | report | no DOI
+
+#232 sample_0008/ref_44 score 21 author_title
+  FIELDS: {"author": "Luckert,", "year": "1990", "article-title": "The Perceived Security of Institutional Investment Environments of Some British Columbia Forest Tenures", "journal-title": "Canadian Journal of Forest Research"}
+  META: The Perceived Security Of Institutional Investment Environments Of Some British Columbia Forest Tenures | Luckert, Martin K. | 1991-03-01 | Canadian Journal Of Forest Research | v.21 p.318-325 | journal article | 10.1139/x91-039
+
+#233 sample_0008/ref_48 score 21 author_title
+  FIELDS: {"author": "albrecht", "year": "1998", "article-title": "Application of Momentary Fourier Transform to the SPECAN SAR Processing Algorithm", "journal-title": "Proceedings of the IX European Signal Processing Conference"}
+  META: Application Of Momentary Fourier Transform To SAR Processing | Albrecht, S.; Cumming, I.; Albrecht, S. | 1999 | IEE Proceedings - Radar, Sonar And Navigation | v.146 p.285 | journal article | 10.1049/ip-rsn:19990777
+
+#234 sample_0008/ref_71 score 21 author_title
+  FIELDS: {"author": "Belvedere", "year": "2017", "article-title": "ICT-enabled time performance: an investigation of value creation mechanisms", "journal-title": "Prod. Plan. Control.", "volume": "28", "first-page": "75"}
+  META: ICT-enabled Time Performance: An Investigation Of Value Creation Mechanisms | Belvedere, Valeria; Grando, Alberto | 2016-09-20 | Production Planning & Control | v. p.1-14 | journal article | 10.1080/09537287.2016.1233359
+
+#235 sample_0008/ref_76 score 21 author_title
+  FIELDS: {"author": "Basu", "year": "2004", "article-title": "On the injection spectrum of ultrahigh energy cosmic rays in the top down scenario", "journal-title": "Phys. Rev.", "volume": "D70", "first-page": "023510"}
+  META: Injection Spectrum Of Ultrahigh Energy Cosmic Rays In The Top-Down Scenario | Basu, Rahul; Bhattacharjee, Pijushpani | 2004-07-27 | Physical Review D | v.70 p. | journal article | 10.1103/physrevd.70.023510
+
+#236 sample_0009/ref_18 score 21 author_title
+  TEXT: Goldstine, H. H., and J. von Neumann 1963. On the Principles of Large Scale Computing Machines. In vol. 5 of John von Neumann: Collected Works. New York: Pergamon.
+  META: John Von: On The Principles Of Large Scale Computing Machines | Goldstine, Herman; Neumann, | 1946 |  | v. p.1-32 | book | no DOI
+
+#237 sample_0009/ref_42 score 21 author_title
+  TEXT: Fonoll, X., Zhu, K., Aley, L., Shrestha, S., Raskin, L., Simulating rumen conditions using an anaerobic dynamic membrane bioreactor to enhance hydrolysis of lignocellulosic biomass.
+  META: Simulating Rumen Conditions Using An Anaerobic Dynamic Membrane Bioreactor To Enhance Hydrolysis Of Lignocellulosic Biomass. | Fonoll, Xavier; Zhu, Kuang; Aley, Lucy | 2024 | Environmental Science & Technology | v.58 p.1741-1751 | journal article | no DOI
+
+#238 sample_0009/ref_59 score 21 author_title
+  FIELDS: {"author": "wen", "year": "2020", "article-title": "Point cloud completion by skip-attention network with hi-erarchical folding", "journal-title": "Proceedings of the IEEE/CVF Con-ference on Computer Vision and Pattern Recognition", "first-page": "1939"}
+  META: Point Cloud Completion By Skip-Attention Network With Hierarchical Folding | Wen, Xin; Li, Tianyang; Han, Zhizhong | 2020-06 | 2020 IEEE/CVF Conference On Computer Vision And Pattern Reco… | v. p. | proceedings article | 10.1109/cvpr42600.2020.00201
+
+#239 sample_0009/ref_90 score 21 author_title
+  TEXT: Dunbar RI (1998). Grooming, gossip, and the evolution of language. Harvard, USA, Harvard University Press.
+  META: Grooming, Gossip, And The Evolution Of Language | Turkel, William J.; Dunbar, Robin | 1999-03 | Language | v.75 p.191 | journal article | 10.2307/417520
+
+#240 sample_0010/ref_14 score 21 author_title
+  TEXT: Thompson B , Wickens M , Kimble J . 2007. Translational control in development. In Translational control in biology and medicine (ed. Mathews MB .), pp. 507–544. Cold Spring Harbor Laboratory Press, Cold Spring Harbor, NY.
+  META: Trans-Splicing And Operons In Metazoans: Translational Control In Maternally Regulated Development And Recovery From Growth Arrest | Danks, Gemma; Raasholm, Martina; Campsteijn, Coen | 2015-03 | Molecular Biology And Evolution | v.32 p.585-599 | journal article | 10.1093/molbev/msu336
+
+#241 sample_0010/ref_67 score 21 author_title
+  TEXT: Vaswani, A., et al.: Attention is all you need. In: Advances in Neural Information Processing Systems, vol. 30 (2017)
+  META: Attention Is All You Need | Vaswani, A; Shazeer, N; Parmar, N | 2023 |  | v. p. |  | no DOI
+
+#242 sample_0010/ref_70 score 21 author_title
+  FIELDS: {"author": "VS Kale", "year": "2003", "volume-title": "Palaeohydrology: understanding Global Change", "first-page": "213"}
+  TEXT: Kale VS, Gupta A, Singhvi AK (2003) Late Pleistocene-Holocene palaeohydrology of Monsoon Asia. In: Gregory KJ, Benito G (eds) Palaeohydrology: understanding Global Change. Wiley, Chichester, UK, pp 213–232
+  META: Late Pleistocene-Holocene Palaeohydrology Of Monsoon Asia | Kale, Vishwas S.; Gupta, Avijit; Singhvi, Ashok K | 2004-10-01 | Journal Of The Geological Society Of India | v.64 p.403-417 | journal article | 10.17491/jgsi/2004/640404
+
+#243 sample_0011/ref_25 score 21 author_title
+  FIELDS: {"author": "Rowlinson", "year": "1982", "article-title": "Liquid and liquid mixtures", "journal-title": "Butterworths"}
+  META: Molecular Theory Of Liquids And Liquid Mixtures | Rowlinson, J. S. | 1981-11 | Berichte Der Bunsengesellschaft Für Physikalische Chemie | v.85 p.970-979 | journal article | 10.1002/bbpc.19810851109
+
+#244 sample_0011/ref_26 score 21 author_title
+  FIELDS: {"author": "Alasdair MacIntyre", "year": "1990", "volume-title": "Whose Justice? Which Rationality"}
+  TEXT: MacIntyre, Alasdair (1990). Whose Justice? Which Rationality. London: Duckworth.
+  META: Whose Justice? Which Rationality? | MacIntyre, A | 1985 |  | v. p. | book | no DOI
+
+#245 sample_0011/ref_38 score 21 author_title
+  TEXT: Prafulla Dhariwal and Alex Nichol. 2021. Diffusion models beat GANs on image synthesis. arXiv:2105.05233. Retrieved from https://arxiv.org./abs/2105.05233
+  META: Diffusion Models Beat GANs On Im- Age Synthesis | Dhariwal, Prafulla; Nichol, Alex | 2021 |  | v. p. |  | 10.48550/arxiv.2105.05233
+
+#246 sample_0011/ref_56 score 21 author_title
+  TEXT: 6. Laskaris G. Color Atlas of Oral Diseases. Thieme Medical Publishers, Inc., New York. 1994; 262-3.
+  META: Color Atlas Of Oral Diseases: Diagnosis And Treatment Endodontics Review A Study Guide | Laskaris, George | 2017 | Stomatology Edu Journal | v.4 p.227 | journal article | 10.25241/stomaeduj.2017.4(3).bookreview.3
+
+#247 sample_0011/ref_66 score 21 author_title
+  FIELDS: {"author": "LaPorte", "year": "1985", "article-title": "Assessment of physical activity in epidemiologic research. Problems and prospects", "journal-title": "Public Health Rep", "volume": "100", "first-page": "131"}
+  META: Assessment Of Physical Activity In Epidemiologic Studies | Washburn, R A; Cook, T C; LaPorte, R E | 1985-04 | Medicine & Science In Sports & Exercise | v.17 p.196-197 | journal article | 10.1249/00005768-198504000-00073
+
+#248 sample_0012/ref_7 score 21 author_title
+  TEXT: Handschuck, Sabine/Schröer, Hubertus, Interkulturelle Orientierung und Öffnung: Theoretische Grundlagen und 50 Aktivitäten zur Umsetzung, Augsburg 2011.
+  META: Interkulturelle Orientierung Und Öffnung: Theoretische Grundlagen Und 50 Aktivitäten Zur Umsetzung | Handschuck, S; Schröer, H | 2002 | Ziel | v. p. | journal article | no DOI
+
+#249 sample_0012/ref_37 score 21 author_title
+  FIELDS: {"author": "Blanchard", "year": "1986", "article-title": "Are Business Cycles All Alike?", "first-page": "123"}
+  META: Are Business Cycles All Alike? | Blanchard, Olivier; Watson, Mark | 1984-06 |  | v. p. | report | 10.3386/w1392
+
+#250 sample_0012/ref_67 score 21 author_title
+  FIELDS: {"author": "Yoshioka", "year": "2008", "article-title": "LC3, an autophagosome marker, is highly expressed in gastrointestinal cancers", "journal-title": "Int. J. Oncol.", "volume": "33", "first-page": "461"}
+  META: LC3, An Autophagosome Marker, Is Highly Expressed In Gastrointestinal Cancers | Yoshioka, | 1992 | International Journal Of Oncology | v. p. | journal article | 10.3892/ijo_00000028
+
+#251 sample_0013/ref_20 score 21 author_title
+  TEXT: Aron, P. (2018). "Les mots croisés de Détective, ou l'Œdipe sans complexe", Criminocorpus: Détective, histoire, imaginaire, médiapoétique d'un hebdomadaire de fait divers (1928-1940), artículo publicado en línea el 18 de diciembre de 2018, consultado el 17 de febrero de 2020. https://journals.opened…
+  META: Les Mots Croisés De Détective, Ou l’Œdipe Sans Complexe | Aron, Paul | 2018-11-23 | Criminocorpus, Revue Hypermédia | v. p. | journal article | 10.4000/criminocorpus.4933
+
+#252 sample_0013/ref_37 score 21 author_title
+  FIELDS: {"author": "Qiu", "year": "2021", "article-title": "Forecasting equity index volatility by measuring the linkage among component stocks", "journal-title": "J. Financ. Econom."}
+  META: Forecasting Equity Index Volatility By Measuring The Linkage Among Component Stocks* | Qiu, Yue; Xie, Tian; Yu, Jun | 2020-06-23 | Journal Of Financial Econometrics | v.20 p.160-186 | journal article | 10.1093/jjfinec/nbaa005
+
+#253 sample_0013/ref_42 score 21 author_title
+  FIELDS: {"author": "wu", "year": "0", "article-title": "Nylon-muscle-actuated robotic finger", "journal-title": "Proc SPIE", "volume": "9431"}
+  META: Nylon-muscle-actuated Robotic Finger | Wu, Lianjun; Jung De Andrade, Monica; Rome, Richard S. | 2015-04-02 | SPIE Proceedings | v. p. | proceedings article | 10.1117/12.2084902
+
+#254 sample_0013/ref_88 score 21 author_title
+  FIELDS: {"author": "M. Nagata", "year": "1962", "volume-title": "Local Rings"}
+  TEXT: M. Nagata,Local Rings, Interscience, New York (1962).
+  META: Corrections To My Paper “On The Structure Of Complete Local Rings” | Nagata, Masayoshi | 1953-02 | Nagoya Mathematical Journal | v.5 p.145-147 | journal article | 10.1017/s0027763000015518
+
+#255 sample_0014/ref_5 score 21 author_title
+  TEXT: •	Pierce, B. M., and V. C. Bleich. 2003. Mountain lion. Pages 744–757 in G. A. Feldhamer, B. C. Thompson, and J. A. Chapman, editors. Wild Mammals of North America. 2nd edition. Johns Hopkins University Press, Baltimore, MD, USA.
+  META: Selection Of Mule Deer By Mountain Lions And Coyotes: Effects Of Hunting Style, Body Size, And Reproductive Status | Pierce, B. M.; Bleich, V. C.; Bowyer, R. T. | 2000-05-18 | Journal Of Mammalogy | v.81 p.462-472 | journal article | 10.1093/jmammal/81.2.462
+
+#256 sample_0014/ref_10 score 21 author_title
+  FIELDS: {"author": "DR Dowty", "year": "1981", "volume-title": "Introduction to Montague Semantics"}
+  TEXT: Dowty D. R., Wall R. E. and Peters S. (1981). Introduction to Montague Semantics. Reidel, Dordrecht.
+  META: Introduction To Montague Semantics | Dowty, David R.; Wall, Robert E.; Peters, Stanley | 1980 | Studies In Linguistics And Philosophy | v. p. | book | 10.1007/978-94-009-9065-4
+
+#257 sample_0014/ref_61 score 21 author_title
+  TEXT: A.Kalauch R.Picard S.Siegmund S.Trostorff andM.Waurick.A Hilbert Space Perspective on Ordinary Differential Equations with Memory Term. Technical report TU Dresden 2011.
+  META: A Hilbert Space Perspective On Ordinary Differential Equations With Memory Term | Kalauch, Anke; Picard, Rainer; Siegmund, Stefan | 2012 |  | v. p. | preprint | no DOI
+
+#258 sample_0014/ref_72 score 21 author_title
+  FIELDS: {"author": "H. Meffert", "year": "2009", "volume-title": "Dienstleistungsmarketing"}
+  TEXT: Meffert, H.& Bruhn, M. (2009).Dienstleistungsmarketing(6. Aufl.). Wiesbaden: Gabler.
+  META: Handbuch Dienstleistungsmarketing: Planung -Umsetzung -Kon- Trolle | Bruhn, M; Meffert, H | 2012 |  | v. p. | book | no DOI
+
+#259 sample_0014/ref_81 score 21 author_title
+  FIELDS: {"author": "Rana", "article-title": "SayPlan: Grounding large language models using 3D scene graphs for scalable robot task planning", "volume-title": "Proc. 7th Annu. Conf. Robot Learn.", "first-page": "1"}
+  META: SayPlan: Grounding Large Language Models Using 3D Scene Graphs For Scalable Robot Task Planning | Rana, Krishan; Haviland, Jesse; Garg, Sourav | 2023 |  | v. p. | preprint | no DOI
+
+#260 sample_0015/ref_13 score 21 author_title
+  FIELDS: {"year": "1980", "volume-title": "Mummies, Disease and Ancient Cultures"}
+  TEXT: Cockburn A. and Cockburn E. (1980) (eds.) Mummies, Disease and Ancient Cultures. Cambridge: Cambridge University Press.
+  META: Mummies, Disease And Ancient Cultures |  | 1998-04-30 |  | v. p. | book | 10.1017/cbo9781139878340
+
+#261 sample_0015/ref_46 score 21 author_title
+  FIELDS: {"author": "Sahai", "year": "1994", "article-title": "Annonaceous acetogenins from the seeds of Annona squamosa adjacent bis- tetrahydrofuranic acetogenins", "journal-title": "Chem Pharm Bull", "volume": "43", "first-page": "2091"}
+  META: Annonaceous Acetogenins From The Seeds Of Annona Squamosa. Adjacent Bis-tetrahydrofuranic Acetogenins. | Sahai, Mahendra; Singh, Sanjewon; Singh, Manorama | 1994 | Chemical & Pharmaceutical Bulletin | v.42 p.1163-1174 | journal article | 10.1248/cpb.42.1163
+
+#262 sample_0016/ref_6 score 21 author_title
+  TEXT: Corballis, M.C. & Beale, I.L. (1983). The ambivalent mind. Chicago: Nelson-Hall.
+  META: The Ambivalent Mind | Bryden, M. P.; Corballis, Michael; Beale, Ivan L. | 1984 | The American Journal Of Psychology | v.97 p.464 | journal article | 10.2307/1422534
+
+#263 sample_0016/ref_99 score 21 author_title
+  FIELDS: {"author": "Wang", "year": "2004", "article-title": "Elevated expression of DNA polymerase kappa in human lung cancer is associated with pp53 inactivation: negative regulation of POLK promoter activity by p53", "journal-title": "Int J Oncol", "volume": "25", "first-page": "161"}
+  META: Elevated Expression Of DNA Polymerase Κ In Human Lung Cancer Is Associated With P53 Inactivation: Negative Regulation Of POLK Promoter Activ… | Wang, Yanqing; Seimiya, Mika; Kawamura, Kiyoko | 2004-07-01 | International Journal Of Oncology | v. p. | journal article | 10.3892/ijo.25.1.161
+
+#264 sample_0017/ref_12 score 21 author_title
+  FIELDS: {"author": "Gregory", "year": "1959", "article-title": "The preparation and properties of gastrin", "journal-title": "J Physiol", "volume": "149", "first-page": "70"}
+  META: The Preparation And Properties Of Gastrin | Gregory, R. A.; Tracy, Hilda J. | 1961-05-01 | The Journal Of Physiology | v.156 p.523-543 | journal article | 10.1113/jphysiol.1961.sp006691
+
+#265 sample_0018/ref_26 score 21 author_title
+  FIELDS: {"author": "FE Round", "year": "1965", "volume-title": "Biology of the Algae"}
+  TEXT: Round, F. E. (1965). In Biology of the Algae. (London).
+  META: The Biology Of The Algae. | Lund, J. W. G.; Round, F. E. | 1975-03 | Journal Of Ecology | v.63 p.374 | journal article | 10.2307/2258872
+
+#266 sample_0019/ref_4 score 21 author_title
+  FIELDS: {"author": "Bigi", "year": "2016", "article-title": "Revisiting B → Dℓν", "journal-title": "Phys. Rev.", "volume": "D94"}
+  META: Revisiting B→Dℓν | Bigi, Dante; Gambino, P. | 2016-11-11 | Physical Review D | v.94 p. | journal article | 10.1103/physrevd.94.094008
+
+#267 sample_0019/ref_52 score 21 author_title
+  FIELDS: {"author": "Martens", "year": "2016", "article-title": "Estimated GFR, albuminuria, and cognitive performance: the Maastricht Study", "journal-title": "Am J Kidney Dis"}
+  META: Estimated GFR, Albuminuria, And Cognitive Performance: The Maastricht Study | Martens, Remy J.H.; Kooman, Jeroen P.; Stehouwer, Coen | 2017-02 | American Journal Of Kidney Diseases | v.69 p.179-191 | journal article | 10.1053/j.ajkd.2016.04.017
+
+#268 sample_0019/ref_70 score 21 author_title
+  FIELDS: {"author": "J-S Liu", "year": "2013", "journal-title": "Chin Mental Health J", "volume": "27", "first-page": "791"}
+  TEXT: Liu J-S, et al. Reliability and validity of the Chinese version of the Basic Psychological needs scale. Chin Mental Health J. 2013;27(10):791–5.
+  META: Reliability And Validity Of The Chinese Version Of The Neuropsychiatric Inventory In Mainland China | Wang, Tao; Xiao, Shifu; Li, Xia | 2011-07-18 | International Journal Of Geriatric Psychiatry | v.27 p.539-544 | journal article | 10.1002/gps.2757
+
+#269 sample_0003/ref_29 score 20 author_title
+  FIELDS: {"author": "W.A. Brock", "year": "1977", "volume-title": "Applications of Control Theory to Economic Analysis"}
+  TEXT: W.A. Brock and J. Sheinkman, The global asymptotic stability of optimal control with applications to dynamic economic theory, in:Applications of Control Theory to Economic Analysis, ed. J.D. Pitchford and S.J. Turnovsky (North-Holland, Amsterdam, 1977).
+  META: Global Asymptotic Stability Of Optimal Control Systems With Applications To The Theory Of Economic Growth**The Research Reported Here Was In… | Brock, William A.; Scheinkman, JosÉ A. | 1976 | The Hamiltonian Approach To Dynamic Economics | v. p.164-190 | book chapter | 10.1016/b978-0-12-163650-0.50012-9
+
+#270 sample_0006/ref_49 score 20 author_title
+  FIELDS: {"author": "Quan Li", "article-title": "Political Relations and Chinese Outbound Direct Investment: Evidence from Firm-and Dyad-Level Tests", "journal-title": "Research Center for Chinese Politics and Business Working Paper No. 19"}
+  META: Political Relations And Chinese Outbound Direct Investment: Evidence From Firm- And Dyadic-Level Tests | Li, Quan; Liang, Guoyong | 2012 | SSRN Electronic Journal | v. p. | journal article | 10.2139/ssrn.2169805
+
+#271 sample_0008/ref_56 score 20 author_title
+  TEXT: Zienkiewicz O. C. (1977). The finite element method 3rd Ed. McGraw‐Hill Book Co. New York N.Y.
+  META: The Coupling Of The Finite Element Method And Boundary Solution Procedures | Zienkiewicz, O. C.; Kelly, D. W.; Bettess, P. | 1977 | International Journal For Numerical Methods In Engineering | v.11 p.355-375 | journal article | 10.1002/nme.1620110210
+
+#272 sample_0009/ref_12 score 20 author_title
+  FIELDS: {"author": "Friston", "year": "2019", "article-title": "A free energy principle for a particular physics", "journal-title": "arXiv preprint"}
+  META: Very Particular: Comment On “How Particular Is The Physics Of The Free Energy Principle?” | Friston, Karl | 2022-07 | Physics Of Life Reviews | v.41 p.58-60 | journal article | 10.1016/j.plrev.2022.05.002
+
+#273 sample_0010/ref_8 score 20 author_title
+  TEXT: Gupton, B. F.; Ahmad, S.; Mangunuru, H. P. R.; Nakul, T. High-Yielding Continuous Flow Synthesis of Antimalarial Drug Hydroxychloroquine. WO2019/165337, 2019.
+  META: High-yielding Continuous-Flow Synthesis Of Antimalarial Drug Hydroxychloroquine | Yu, Eric; Mangunuru, Hari P R; Telang, Nakul S | 2018-03-08 | Beilstein Journal Of Organic Chemistry | v.14 p.583-592 | journal article | 10.3762/bjoc.14.45
+
+#274 sample_0010/ref_95 score 20 author_title
+  FIELDS: {"author": "Milhaupt", "year": "2017", "article-title": "Governance challenges of listed state-owned enterprises around the world: National experiences and a framework for reform", "journal-title": "Cornell International Law Journal", "volume": "50", "first-page": "473"}
+  META: Governance Challenges Of Listed State- Owned Enterprises Around The World: National Experiences And A Framework For Reform | Milhaupt, Curtis J.; Pargendler, Mariana | 2018-04-29 |  | v. p. | web content | 10.31228/osf.io/zrxmn
+
+#275 sample_0013/ref_57 score 20 author_title
+  TEXT: Sambrook J , Fritsch EF , Maniatis T . 1989. Molecular cloning— A Laboratory Manual, 2nd edn. Cold Spring Harbor Laboratory, Cold Spring Harbor, NY.
+  META: Molecular cloning-A Laboratory Manual. New York: Cold Spring Harbor Laboratory. 1982, 545 S., 42 $ | Mamiatis, T.; Fritsch, E. F.; Sambrook, J. | 1985 | Acta Biotechnologica | v.5 p.104 | journal article | 10.1002/abio.370050118
+
+#276 sample_0013/ref_91 score 20 author_title
+  TEXT: Cavedon, L. and Lloyd, J. W., A Completeness Theorem for SLDNF-Resolution. To appear on J. Logic Programming.
+  META: A Completeness Theorem For SLDNF Resolution | Cavedon, L.; Lloyd, J.W. | 1989-11 | The Journal Of Logic Programming | v.7 p.177-191 | journal article | 10.1016/0743-1066(89)90020-4
+
+#277 sample_0018/ref_15 score 20 author_title
+  TEXT: Dhungel P, Wu D, Schonhorst B, Ross KW (2008) ”A measurement study of attacks on BitTorrent leechers”, Proc. IPTPS, Tampa Bay, FL, USA
+  META: A Measurement Study Of Attacks On BitTorrent Seeds | Dhungel, Prithula; Hei, Xiaojun; Wu, Di | 2011-06 | 2011 IEEE International Conference On Communications (ICC) | v. p. | proceedings article | 10.1109/icc.2011.5963011
+
+#278 sample_0019/ref_73 score 20 author_title
+  FIELDS: {"author": "rawat", "year": "2010", "article-title": "Signal Processing Techniques for Spectrum Sensing in Cognitive Radio Networks", "journal-title": "International Journal of Ultra Wideband Communications and Systems", "volume": "x", "first-page": "1"}
+  META: Signal Processing Techniques For Spectrum Sensing In Cognitive Radio Systems: Challenges And Perspectives | Rawat, Danda B.; Yan, Gongjun | 2009-11 | 2009 First Asian Himalayas International Conference On Inter… | v. p. | proceedings article | 10.1109/ahici.2009.5340297
+
+#279 sample_0000/ref_28 score 19 year_author_page
+  FIELDS: {"author": "Jarosewich", "year": "1990", "journal-title": "Metic", "volume": "25", "first-page": "323"}
+  META: Chemical Analyses Of Meteorites: A Compilation Of Stony And Iron Meteorite Analyses | Jarosewich, Eugene | 1990-12 | Meteoritics | v.25 p.323-337 | journal article | 10.1111/j.1945-5100.1990.tb00717.x
+
+#280 sample_0000/ref_43 score 19 year_author_page
+  FIELDS: {"author": "F Yang", "year": "2007", "journal-title": "J. Mater. Sci.", "volume": "18", "first-page": "191"}
+  TEXT: F. Yang and J.C.M. Li, J. Mater. Sci. 18, 191 (2007).
+  META: Measurement Of Gas Holdup Profiles In A Gas Liquid Cocurrent Bubble Column Using Electrical Resistance Tomography | Jin, Haibo; Yang, Suohe; Wang, Mi | 2007-10 | Flow Measurement And Instrumentation | v.18 p.191-196 | journal article | 10.1016/j.flowmeasinst.2007.07.005
+
+#281 sample_0000/ref_69 score 19 year_author_page
+  FIELDS: {"author": "Wu", "year": "2017", "article-title": "Fatigue loading test analysis of fan blades under multi-point excitation", "journal-title": "Equipment Manufacturing Technology", "volume": "12", "first-page": "158"}
+  META: High-Performance Transition Metal Phosphide Alloy Catalyst For Oxygen Evolution Reaction | Liu, Kewei; Zhang, Changlin; Sun, Yuandong | 2017-12-11 | ACS Nano | v.12 p.158-167 | journal article | 10.1021/acsnano.7b04646
+
+#282 sample_0002/ref_53 score 19 year_author_page
+  FIELDS: {"author": "Sun", "year": "2022", "article-title": "Sound recognition method of coal mine gas and coal dust explosion based on CEEMD component sample entropy and SVM classification", "journal-title": "J. Min. Saf. Eng.", "volume": "39", "first-page": "1061"}
+  META: A Positive-Unlabeled Generative Adversarial Network For Super-Resolution Image Reconstruction Using A Charbonnier Loss | Xu, Shuhua; Qi, Mingming; Wang, Xianming | 2022 | Traitement Du Signal | v.39 p.1061-1069 | journal article | 10.18280/ts.390333
+
+#283 sample_0004/ref_5 score 19 year_author_page
+  FIELDS: {"author": "gao", "year": "2018", "article-title": "Research on automatic planning method for distribution network oriented to solve current grid problems", "journal-title": "Power Syst Protection Control", "volume": "46", "first-page": "85"}
+  META: Diversity And Antifungal Activity Of Endophytic Fungi Associated With Camellia Oleifera | Yu, Jinxiu; Wu, Ying; He, Zhen | 2018-04-03 | Mycobiology | v.46 p.85-91 | journal article | 10.1080/12298093.2018.1454008
+
+#284 sample_0004/ref_32 score 19 year_author_page
+  FIELDS: {"author": "Zhang", "year": "2022", "journal-title": "Adv. Funct. Mater.", "volume": "32", "first-page": "23"}
+  META: Polymorphism Of IL-1B Rs16944 (T/C) Associated With Serum Levels Of IL-1β Affects Seizure Susceptibility In Ischemic Stroke Patients. | Ma, Xiaojun; Sun, Liangwei; Li, Xiaoli | 2022 | Advances In Clinical And Experimental Medicine : Official Or… | v.32 p.23-29 | journal article | no DOI
+
+#285 sample_0004/ref_79 score 19 year_author_page
+  FIELDS: {"author": "I. Jäger", "year": "1978", "journal-title": "Z. f. Metallkunde", "volume": "69", "first-page": "761"}
+  TEXT: I. Jäger and J. Matauschek:Z. f. Metallkunde, 1978, vol. 69, pp. 761–65.
+  META: Diffusionsgesteuerte Stoffaufnahme Mit Phasenumwandlung: Modellrechnungen | Jäger, Ingomar; Matauschek, Johann | 1978-12-01 | International Journal Of Materials Research | v.69 p.761-765 | journal article | 10.1515/ijmr-1978-691206
+
+#286 sample_0005/ref_40 score 19 year_author_page
+  FIELDS: {"author": "S-D Kim", "year": "2011", "journal-title": "Mater. Sci. Appl.", "volume": "02", "first-page": "1"}
+  TEXT: S.-D. Kim, Mater. Sci. Appl. 02, 1–5 (2011)
+  META: Imf Policy Advice To Emerging Market Economies During The 2008–2009 Crisis: New Fund Or New Fundamentals? | Ghosh, Atish R.; Crowe, Christopher; Kim, Jun Il | 2011-06 | Journal Of International Commerce, Economics And Policy | v.02 p.1-17 | journal article | 10.1142/s1793993311000191
+
+#287 sample_0006/ref_42 score 19 year_author_page
+  FIELDS: {"author": "Nahmias", "year": "1969", "volume": "132", "first-page": "386"}
+  META: Typing Of Herpesvirus Hominis Strains By A Direct Immunofluorescent Technique | Nahmias, A. J.; Chiang, W. T.; Del Buono, I. | 1969-10-01 | Proceedings Of The Society For Experimental Biology And Medi… | v.132 p.386-390 | journal article | 10.3181/00379727-132-34221
+
+#288 sample_0008/ref_91 score 19 year_author_page
+  FIELDS: {"author": "Forbes", "year": "1979", "journal-title": "Anesth Analg", "volume": "58", "first-page": "387"}
+  META: Depression Of Lung Mucociliary Clearance By Thiopental And Halothane | Forbes, A. R.; Gamsu, G. | 1979-09 | Anesthesia & Analgesia | v.58 p.387-389 | journal article | 10.1213/00000539-197909000-00008
+
+#289 sample_0009/ref_70 score 19 year_author_page
+  FIELDS: {"author": "Zhou", "year": "2008", "article-title": "Effect of saturated state on the results of immersion Marshall test", "journal-title": "J Wuhan Univ Technol (Traffic Sci Eng Ed)", "volume": "32", "first-page": "55"}
+  META: A Comparison Study On The Responses Of Umbilical Arteries And Thoracic Aorts To The Adrenergic Receptor Agonists | Fei, Jia Qian; Zhou, Hong Bin; Shen, Yue Liang | 2008-03 | Cell Biology International | v.32 p.55 | journal article | 10.1016/j.cellbi.2008.01.234
+
+#290 sample_0010/ref_43 score 19 year_author_page
+  FIELDS: {"author": "Rein", "year": "2002", "article-title": "Palladium-catalyzed reaction of olefins with PhI(OAc)2-TBAB system: An efficient and highly selective bisfunctionalization strategy", "journal-title": "Synthesis", "volume": "2002", "first-page": "579"}
+  META: Asymmetric Wittig Type Reactions | Rein, Tobias; Pedersen, Torben M. | 2002 | Synthesis | v.2002 p.579-594 | journal article | 10.1055/s-2002-23535
+
+#291 sample_0011/ref_17 score 19 year_author_page
+  FIELDS: {"author": "Zhao", "year": "2014", "article-title": "An economic dispatch model for microgrid with high renewable energy resource penetration considering forecast errors", "journal-title": "Autom. Electr. Power Syst.", "volume": "14", "first-page": "1"}
+  META: Testing The Potential Of Proposed DNA Barcoding Markers inNezara virudulaandNezara antennataWhen Geographic Variation And Closely Related Sp… | Li, Min; Liu, Qiang; Xi, Li | 2014-05 | Journal Of Insect Science | v.14 p.1-11 | journal article | 10.1673/031.014.79
+
+#292 sample_0011/ref_68 score 19 author_title
+  FIELDS: {"author": "JR Taylor", "year": "1967", "volume-title": "The Rise and Fall of the Well-Made Play", "first-page": "9"}
+  TEXT: John Russell Taylor, The Rise and Fall of the Well-Made Play (Methuen, 1967), p. 9, p. 139 and p. 163.
+  META: The Rise And Fall Of The Autopsy | Van Den Tweel, Jan G.; Taylor, Clive R. | 2013-03-07 | Virchows Archiv | v.462 p.371-380 | journal article | 10.1007/s00428-013-1387-3
+
+#293 sample_0011/ref_86 score 19 year_author_page
+  FIELDS: {"author": "Su", "year": "2015", "article-title": "The long-tail strategy for IT outsourcing", "journal-title": "Sloan Manage. Rev.", "volume": "57", "first-page": "81"}
+  META: The Impact Of Rotating Night Shifts On The Breast Milk Collection Volume Among Employed Breastfeeding Mothers | Huang, Chien-Cheng; Chung, Min-Hsien; Lin, Hung-Jung | 2015-01 | Journal Of Occupational Health | v.57 p.81-86 | journal article | 10.1539/joh.14-0080-oa
+
+#294 sample_0013/ref_33 score 19 year_author_page
+  FIELDS: {"author": "Forns", "year": "2002", "article-title": "Aponte J, et al..", "journal-title": "Identification of chronic hepatitis C patients without hepatic fibrosis by a simple predictive model Hepatology", "volume": "36", "first-page": "986"}
+  META: Identification Of Chronic Hepatitis C Patients Without Hepatic Fibrosis By A Simple Predictive Model | Forns, Xavier; Ampurdanès, Sergi; Llovet, Josep M. | 2002-10 | Hepatology | v.36 p.986-992 | journal article | 10.1053/jhep.2002.36128
+
+#295 sample_0013/ref_87 score 19 year_author_page
+  FIELDS: {"author": "Kourides", "year": "1979", "volume": "76", "first-page": "298"}
+  META: mRNA-directed Biosynthesis Of Α Subunit Of Thyrotropin: Translation In Cell-Free And Whole-Cell Systems | Kourides, Ione A.; Weintraub, Bruce D. | 1979-01 | Proceedings Of The National Academy Of Sciences | v.76 p.298-302 | journal article | 10.1073/pnas.76.1.298
+
+#296 sample_0017/ref_26 score 19 author_title
+  FIELDS: {"author": "McNaughton", "year": "1992", "article-title": "The source of ore components in lode-gold deposits of the Yilgarn Block, Western Australia", "volume": "22", "first-page": "351"}
+  META: The Source Of Ore Fluids And Solutes In Archaean Lode-Gold Deposits Of Western Australia | Ho, S.E.; Groves, D.I.; McNaughton, N.J. | 1992-04 | Journal Of Volcanology And Geothermal Research | v.50 p.173-196 | journal article | 10.1016/0377-0273(92)90044-e
+
+#297 sample_0017/ref_92 score 19 author_title
+  TEXT: [Whittaker Chambers biography]. New Masses. July i93i: 23.
+  META: Can Tidal Disruption Event Models Reliably Measure Black Hole Masses? | Angus, C. R.; Smith, A. J.; Magill, D. | 2026 |  | v. p. | preprint | no DOI
+
+#298 sample_0000/ref_100 score 18 author_title
+  FIELDS: {"author": "Zhang", "year": "1994", "article-title": "Effects of basic fibroblast growth factor in retinal ischemia", "journal-title": "Invest Ophthalmol Vis Sci", "volume": "35", "first-page": "3163"}
+  META: Protective Effects Of Acupuncture And LGNHFD On Expressions Of Vascular Endothelial Growth Factor, Basic Fibroblast Growth Factor, And Clust… | Yang, Le; Yang, Bao-Cun; Zhang, Cai-Xia | 2021 | Journal Of Traditional Chinese Medicine = Chung I Tsa Chih Y… | v.41 p.463-470 | journal article | no DOI
+
+#299 sample_0001/ref_12 score 18 year_author_page
+  FIELDS: {"author": "Hu", "year": "2014", "article-title": "Mammalian fauna and its vertical changes in Mt Qomoloangma National Nature Reserve, China", "journal-title": "Acta Theriologica Sinica", "volume": "34", "first-page": "28"}
+  META: Reinstating The Authority Of The Five Punishments: A New Perspective On Legal Privilege For Bannermen | Hu, Xiangyu | 2013 | Late Imperial China | v.34 p.28-51 | journal article | 10.1353/late.2013.0006
+
+#300 sample_0001/ref_68 score 18 author_title
+  FIELDS: {"author": "JA Ramaley", "year": "2014", "article-title": "The changing role of higher education: Learning to deal with wicked problems", "journal-title": "Journal of Higher Education Outreach and Engagement", "volume": "18", "first-page": "7"}
+  META: The Changing Role That Education Plays | Ramaley, Judith A. | 2013-09-01 | The Journal Of General Education | v.62 p.144-159 | journal article | 10.5325/jgeneeduc.62.2-3.144
+
+#301 sample_0001/ref_76 score 18 author_title
+  TEXT: Tamrazyan A. G. Calculation of eccentrically compressed reinforced concrete elements under dynamic loading in conditions of fire effect. Industrial and civil engineering. 2015;(3):29–35. (In Russ.) URL: https://elibrary.ru/item. asp?id=23217619.
+  META: Calculation Of Eccentrically-Compressed Concrete Elements For Short-Term Dynamic Load | Tamrazyan, Ashot; Moscow State University Of Civil Engineering Mgsu; Avetisyan, … | 2013-12 | Stroitel'stvo: Nauka I Obrazovanie | v. p. | journal article | 10.22227/2305-5502.2013.4.2
+
+#302 sample_0005/ref_34 score 18 year_author_page
+  FIELDS: {"author": "MR Kumar", "year": "2012", "journal-title": "Narayana Med J", "volume": "2", "first-page": "136"}
+  TEXT: Kumar MR, Paul P, Agrawal A (2012) Unilateral facial nerve palsy with lagophthalmos in a case of Hansen’s disease. Narayana Med J 2:136–139
+  META: Variability Among Isolates Of Fusarium Oxysporum F. Sp. Chrysanthemi Pathogenic To Chrysanthemum | Singh, P.K.; Kumar, Vijay | 2011-06-15 | International Journal Of Plant Pathology | v.2 p.136-143 | journal article | 10.3923/ijpp.2011.136.143
+
+#303 sample_0008/ref_11 score 18 year_author_page
+  FIELDS: {"author": "Wang", "year": "2008", "article-title": "The decision-making model of collection and remanufacturing of electronic product manufacturer under the premium and penalty mechanism", "journal-title": "Chin J Manag Sci", "volume": "16", "first-page": "57"}
+  META: QoS Routing Based On Mobile Agent For LEO Satellite IP Networks | Rao, Yuan; Wang, Ru-chuan | 2009-12 | The Journal Of China Universities Of Posts And Telecommunica… | v.16 p.57-63 | journal article | 10.1016/s1005-8885(08)60289-7
+
+#304 sample_0009/ref_13 score 18 year_author_page
+  FIELDS: {"author": "S. T. Wang", "year": "2009", "journal-title": "Journal of Food and Drug Analysis", "volume": "17", "first-page": "133"}
+  TEXT: Wang, S. T., Hwang, D. F., and Chen, R. H., 2009. Effect of deep sea water on the exercise-induced fatigue of rats. Journal of Food and Drug Analysis, 17(2): 133–143.
+  META: Practical Design Issues Of Tuned Mass Dampers For Torsionally Coupled Buildings Under Earthquake Loadings | Ueng, Jin-Min; Lin, Chi-Chang; Wang, Jer-Fu | 2008 | The Structural Design Of Tall And Special Buildings | v.17 p.133-165 | journal article | 10.1002/tal.336
+
+#305 sample_0010/ref_13 score 18 year_author_page
+  FIELDS: {"author": "Li", "year": "2006", "article-title": "Effects of different planting patterns on soil moisture, temperature and yield of spring maize on Weibei plateau", "journal-title": "Agric. Res. Arid Area", "volume": "24", "first-page": "33"}
+  META: Temperature Coeffcient Of Surface Tension And Their Comparison For Molten Tin At Different Oxygen Potentials Of The Measured Conditions | Li, Jing; Yuan, Zhangfu; Pan, Yifang | 2007-01-31 | 日本マイクログラビティ応用学会誌 | v.24 p.33 | journal article | 10.15011/jasma.24.1.33
+
+#306 sample_0010/ref_15 score 18 author_title
+  FIELDS: {"author": "Liu", "year": "1996", "article-title": "The structural characteristics and origin of the Langfang-GU7 and hollow", "journal-title": "Geol. Rev.", "volume": "42", "first-page": "83"}
+  META: Structural Characteristics Of Petri Nets | Liu, Guanjun | 2022 | Petri Nets | v. p.35-68 | book chapter | 10.1007/978-981-19-6309-4_2
+
+#307 sample_0010/ref_18 score 18 author_title
+  FIELDS: {"author": "Ma", "year": "2005", "article-title": "Isolation and characterization of a HCH degradation Sphingomanas sp. stain BHC-A", "journal-title": "Acta Microbiol Sin", "volume": "45", "first-page": "728"}
+  META: Isolation And Characterization Of A New Carbendazim-Degrading Ralstonia Sp. Strain | Zhang, Gui-Shan; Jia, Xiao-Ming; Cheng, Tian-Fan | 2005-04 | World Journal Of Microbiology And Biotechnology | v.21 p.265-269 | journal article | 10.1007/s11274-004-3628-8
+
+#308 sample_0012/ref_60 score 18 year_author_page
+  FIELDS: {"author": "Z Zhao", "year": "2020", "article-title": "Ecosystem evolution of alpine wetland in tibetan plateau and consideration for ecological restoration and conservation", "journal-title": "Sci Technol Rev", "volume": "38", "first-page": "33"}
+  META: Ultraconvergence Of Finite Element Method By Richardson Extrapolation For Elliptic Problems With Inhomogeneous Boundary Conditions | He, Wen-ming; Zhao, Ren; Cao, Yong | 2021-07-08 | Numerical Methods For Partial Differential Equations | v.38 p.33-47 | journal article | 10.1002/num.22822
+
+#309 sample_0014/ref_92 score 18 author_title
+  TEXT: Sigmund O (1999) On the optimality of bone microstructure. In: Bendsøe MP, Pedersen P (eds) IUTAM Symposium on synthesis in bio solid mechanics. Springer, Netherlands, Dordrecht, pp 221–234
+  META: On The Non-Optimality Of Tree Structures For Heat Conduction | Yan, Suna; Wang, Fengwen; Sigmund, Ole | 2018-07 | International Journal Of Heat And Mass Transfer | v.122 p.660-680 | journal article | 10.1016/j.ijheatmasstransfer.2018.01.114
+
+#310 sample_0016/ref_39 score 18 author_title
+  TEXT: Beven, J. L., Hagen, A., & Berg, R. (2022). Hurricane Ida. In National Hurricane Center (Hrsg.), Tropical Cyclone Report des National Hurricane Center. Zugegriffen: 12. Mai 2023.
+  META: Satellite Tools To Monitor And Predict Hurricane Sandy (2012): Current And Emerging Products | Folmer, Michael J.; DeMaria, Mark; Ferraro, Ralph R. | 2015-12 | Atmospheric Research | v.166 p.165-181 | journal article | 10.1016/j.atmosres.2015.06.005
+
+#311 sample_0002/ref_35 score 17 author_title
+  FIELDS: {"author": "G Patterson", "year": "1979", "volume-title": "The analysis of social interactions"}
+  TEXT: Patterson, G. (1979). A performance theory for coercive family interaction. In R. Cairns (Ed.), The analysis of social interactions. Hillsdale, NJ: Erlbaum.
+  META: A Three-Stage Functional Analysis For Children’s Coercive Behaviors: A Tactic For Developing A Performance Theory 1 | Patterson, G. R. | 2020-08-27 | New Developments In Behavioral Research: Theory, Method And … | v. p.59-79 | book chapter | 10.4324/9781003046110-6
+
+#312 sample_0004/ref_63 score 17 author_title
+  TEXT: SILVA, Taynara de Sousa. Atenção integral à saúde mental dos adolescentes em conflito com a lei. 2023. 53fl. - Trabalho de Conclusão de Curso (Bacharelado em Serviço Social). Centro de Ciências Jurídicas e Sociais, Universidade Federal de Campina Grande – Sousa- Paraíba - Brasil, 2023. Disponível em…
+  META: Atenção Integral À Saúde Do Adolescente Pela Atenção Primária À Saúde No Território Brasileiro: Uma Revisão Integrativa | Silva, Reila Freitas; Engstrom, Elyne Montenegro | 2020 | Interface - Comunicação, Saúde, Educação | v.24 p. | journal article | 10.1590/interface.190548
+
+#313 sample_0005/ref_38 score 17 author_title
+  TEXT: Costello J. M. (2016). Message banking voice banking and legacy messages. Boston Children's Hospital.
+  META: The BCH Message Banking Process, Voice Banking, And Double-Dipping | Costello, John; Smith, Martine M. | 2021-10-02 | Augmentative And Alternative Communication | v.37 p.241-250 | journal article | 10.1080/07434618.2021.2021554
+
+#314 sample_0009/ref_35 score 17 author_title
+  FIELDS: {"author": "Hancock, P. A.", "year": "2007", "article-title": "On time and the origin of the theory of evolution.", "volume": "6", "first-page": "192"}
+  TEXT: Hancock, P. A. (2007). On time and the origin of the theory of evolution. Kronoscope, 6, 192–203. https://doi.org/10.1163/156852406779751890.
+  META: On The Design Of Time | Hancock, Peter | 2018-01-22 | Ergonomics In Design: The Quarterly Of Human Factors Applica… | v.26 p.4-9 | journal article | 10.1177/1064804617735018
+
+#315 sample_0013/ref_59 score 17 author_title
+  FIELDS: {"author": "Sillitoe", "year": "1999", "article-title": "VMS and porphyry copper deposits: products of discrete tectono-magmatic settings", "first-page": "7"}
+  META: The Tops And Bottoms Of Porphyry Copper Deposits | Sillitoe, R. H. | 1973-10-01 | Economic Geology | v.68 p.799-815 | journal article | 10.2113/gsecongeo.68.6.799
+

@@ -55,6 +55,7 @@ references. Three files are named `SCI_26-28` instead of `COM-SCI_26-28`.
 | References without a DOI that no matcher can link | `unmatchable.py` | `unmatchable.txt` |
 | Every threshold on the held-out, the 914 and the random sample: best candidate with and without `partial_ratio`, early stop | `run_thresholds.sh`, `thresholds.py` | `thresholds_report.txt` (run of 1 December 2026, GROBID 0.9.1) |
 | Early stop against best candidate on the random sample, the records chosen by only one of them judged by hand | `early_stop.py` | `early_stop_first_sample/` (`judgements.csv`, `side_by_side.txt`, `meta_records.json`, `evaluation.txt`) |
+| The five rules applied as a filter to the output of any run (their integration into the pipeline is under development) | `apply_rules.py` (imports `rules.py`, which stays unchanged) | writes the kept matches and `rules_applied.csv` in the folder given |
 | The rules with a fallback to the next candidate instead of no match, on both random samples | `fallback_runs.sh` (`match_bulk.py --top-candidates 5`), `fallback.py` | `fallback_first_sample/`, `fallback_second_sample/` |
 | Five rules against wrong matches below 24 points, frozen on 1 December 2026; their test on a second random sample (seed 8) | `rules.py`, `second_sample.sh` | `rules_first_sample/` (where they were written), `random_sample_2/`, `rules_second_sample/` |
 
@@ -119,6 +120,9 @@ OUT=<folder> TABLES=<Meta tables> bash run_thresholds.sh
 python early_stop.py side-by-side <folder> results/early_stop_first_sample
 python early_stop.py evaluate <folder> results/early_stop_first_sample      # after judging the new records
 # the same precision at 26 and 24 (97.9%, 95.2%; one record differs); at 18, 74.4% with early stop, 79.2% best candidate
+# the rules as a filter on a run (match_bulk.py --best-candidate --min-candidate-score 14.4 for thresholds below 26);
+# on the two samples at 18 it keeps 287 and 249 matches, 268 and 233 correct, as rules.py evaluate
+python apply_rules.py results/random_sample <run folder> <out folder> --threshold 18 --citing results/random_sample/citing_works.csv
 # the rules with a fallback to the next candidate: the 5 best candidates of each reference on both samples
 OUT=<folder> TABLES=<Meta tables> bash fallback_runs.sh
 python fallback.py side-by-side results/random_sample <folder>/sample_1_top results/rules_first_sample results/fallback_first_sample

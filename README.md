@@ -10,13 +10,12 @@ Repository for a bibliographic reference matching tool designed to match referen
 - [Configuration](#configuration)
 - [Usage](#usage)
 - [Experiments of the paper](#experiments-of-the-paper)
-- [Workflow](#workflow)
 - [Scoring System](#scoring-system)
 - [Output Files](#output-files)
 - [Logging System](#logging-system)
 - [Error Handling](#error-handling)
-- [Advanced Features](#advanced-features)
 - [Troubleshooting](#troubleshooting)
+- [Performance Tips](#performance-tips)
 
 ---
 
@@ -39,80 +38,29 @@ Repository for a bibliographic reference matching tool designed to match referen
 
 ## Architecture Overview
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                    Reference Matching Tool                      │
-└─────────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
-          ┌─────────────────────────────────────────┐
-          │      1. Reference Extraction Phase      │
-          └─────────────────────────────────────────┘
-                      │                │
-                      ▼                ▼
-            ┌──────────────┐     ┌──────────────┐
-            │JSON/TEI Files│  +  │    GROBID    │
-            │              │     │   Fallback   │
-            └──────────────┘     └──────────────┘
-                      │                 │
-                      └────────┬────────┘
-                               ▼
-            ┌─────────────────────────────────────────┐
-            │  2. Reference Normalization Phase       │
-            │  - Clean titles, authors, DOIs          │
-            │  - Normalize text (Unicode, accents)    │
-            │  - Extract numeric fields (year, pages) │
-            └─────────────────────────────────────────┘
-                                │
-                                ▼
-            ┌─────────────────────────────────────────┐
-            │  3. SPARQL Query Construction Phase     │
-            │                                         │
-            │  Query Execution (sequential):          │
-            │  1. year_and_doi                        │
-            │  2. doi_title                           │
-            │  3. author_title                        │
-            │  4. year_author_page                    │
-            │  5. year_volume_page                    │
-            │  6. year_author_volume                  │
-            │                                         │
-            │  Early stop when score >= threshold     │
-            └─────────────────────────────────────────┘
-                                │
-                                ▼
-            ┌─────────────────────────────────────────┐
-            │  4. OpenCitations SPARQL Query Phase    │
-            │  - Async query execution                │
-            │  - Rate limiting                        │
-            │  - Token bucket algorithm               │
-            │  - Error handling                       │
-            │  - Max 3 retries with backoff           │
-            └─────────────────────────────────────────┘
-                                │
-                                ▼
-            ┌─────────────────────────────────────────┐
-            │  5. Candidate Scoring Phase             │
-            │                                         │
-            │  Scoring Components:                    │
-            │  ├─ DOI Exact Match: 15 pts             │
-            │  ├─ Title Similarity: 14-10 pts         │
-            │  ├─ Author Match: 7 pts                 │
-            │  ├─ Year Match: 1 pt                    │
-            │  ├─ Volume Match: 3 pts                 │
-            │  └─ Page Match: 8 pts                   │
-            │                                         │
-            │  Threshold: 26/48 points (54.5%)        │
-            └─────────────────────────────────────────┘
-                                │
-                                ▼
-            ┌─────────────────────────────────────────┐
-            │  6. Result Generation & Export Phase    │
-            │  - CSV matched references               │
-            │  - CSV unmatched references             │
-            │  - HTML processing report               │
-            │  - Statistics text file                 │
-            │  - 5 specialized log files              │
-            └─────────────────────────────────────────┘
+```text
+Crossref JSON / TEI XML
+     │  each reference: first author, titles (article, volume, journal), year, volume,
+     │  first page, DOI, free text; the DOI cleaned and repaired, text in Unicode NFC
+     ▼
+Pass 1   queries to OpenCitations Meta, in this order, each only if the reference has its fields:
+         year_and_doi, doi_title (unless --no-doi), author_title, year_author_page,
+         year_volume_page, year_author_volume
+         every candidate is scored, 0-48 points (see Scoring System)
+           ├─ a candidate reaches the threshold (26): match, the search stops
+           └─ otherwise the best candidate is a match from 0.9 × threshold (23.4 points)
+     │ no match
+     ▼
+Pass 2   (--use-grobid, reference with free text) GROBID parses the free text: its year, first
+         author, volume and DOI fill the empty fields and its title replaces the reference's;
+         the queries run again, with the same acceptance
+     │ no match
+     ▼
+Pass 3   (reference with a year) the queries that do not need the year run again without it;
+         a match from 0.9 × threshold
+     │ no match
+     ▼
+Unmatched, with the best score found (see Output Files)
 ```
 
 ---
@@ -188,24 +136,26 @@ The `.env` is loaded automatically when it sits in the directory you run the too
 
 **Precedence** (strongest to weakest): explicit CLI flag → real environment variable → `.env` file → built-in default.
 
-| `.env` variable | Equivalent CLI flag | Default | Description |
-|---|---|---|---|
-| `SPARQL_ENDPOINT` | `--endpoint` | `https://sparql.opencitations.net/meta` | OpenCitations Meta SPARQL endpoint |
-| `MAX_CONCURRENT_REFERENCES` | `--max-concurrent-references` | `10` | References processed in parallel |
-| `BURST_SIZE` | `--burst-size` | `10` | Max simultaneous SPARQL HTTP requests |
-| `RATE_LIMIT` | `--rate-limit` | `2.5` | Average requests per second |
-| `TIMEOUT` | `--timeout` | `600` | Per-query timeout (seconds) |
-| `MAX_RETRIES` | `--max-retries` | `3` | Retries for failed queries |
-| `THRESHOLD` | `--threshold` | `26` | Minimum matching score (0–48) |
-| `BATCH_SIZE` | `--batch-size` | `3` | Files per batch (`--batch` mode) |
-| `PAUSE_DURATION` | `--pause-duration` | `0` | Pause between batches (seconds) |
-| `VALIDATE_OUTPUT` | `--validate-output` | `false` | Re-process a file once if its output looks empty |
-| `QUERY_CACHE_SIZE` | `--query-cache-size` | `50000` | SPARQL results reused for identical queries (0 = off) |
-| `ERROR_THRESHOLD` | `--error-threshold` | `10` | Max consecutive server errors before stopping |
-| `LOG_LEVEL` | `--log-level` | `INFO` | `DEBUG` / `INFO` / `WARNING` / `ERROR` |
-| `USE_GROBID` | `--use-grobid` | `false` | Enable GROBID fallback |
-| `GROBID_CONFIG_PATH` | `--grobid-config` | (auto-search) | Path to the GROBID config file |
-| `USE_DOI` | `--use-doi` / `--no-doi` | `true` | Use DOI-based queries |
+| `.env` variable | CLI flag |
+|---|---|
+| `SPARQL_ENDPOINT` | `--endpoint` |
+| `MAX_CONCURRENT_REFERENCES` | `--max-concurrent-references` |
+| `BURST_SIZE` | `--burst-size` |
+| `RATE_LIMIT` | `--rate-limit` |
+| `TIMEOUT` | `--timeout` |
+| `MAX_RETRIES` | `--max-retries` |
+| `THRESHOLD` | `--threshold` |
+| `BATCH_SIZE` | `--batch-size` |
+| `PAUSE_DURATION` | `--pause-duration` |
+| `VALIDATE_OUTPUT` | `--validate-output` |
+| `QUERY_CACHE_SIZE` | `--query-cache-size` |
+| `ERROR_THRESHOLD` | `--error-threshold` |
+| `LOG_LEVEL` | `--log-level` |
+| `USE_GROBID` | `--use-grobid` |
+| `GROBID_CONFIG_PATH` | `--grobid-config` |
+| `USE_DOI` | `--use-doi` / `--no-doi` |
+
+Defaults and meaning of each option are in [Command-Line Arguments](#command-line-arguments).
 
 ## Usage
 
@@ -236,7 +186,7 @@ uv run script/ReferenceMatchingTool.py input_directory/ \
     --threshold 26 \
     --use-grobid
 ```
-#### Disable DOI_based query Usage
+#### Disable the DOI-based queries
 ```bash
 uv run script/ReferenceMatchingTool.py crossref_references.json \
     --output matches.csv \
@@ -256,31 +206,30 @@ uv run script/ReferenceMatchingTool.py crossref_references.json \
 |----------|------|-------------|---------|
 | `input` | str | **Required.** Path to input Crossref JSON or TEI XML file, or directory for batch processing | - |
 | `--output, -o` | str | Output CSV file path (single mode) or directory (batch mode). Auto-generated if not specified | Auto-generated |
-| `--threshold, -t` | int | Minimum matching score (0-48) required to consider a reference as matched. Lower = more permissive | 26 |
+| `--threshold, -t` | int | Matching threshold (0-48): a candidate reaching it is a match; if none does, the best candidate is a match from 0.9 × threshold (see `--no-threshold-adjustment`). Lower = more matches, lower precision | 26 |
 | `--use-grobid` | flag | Enable GROBID fallback to extract metadata from unstructured citation text when initial matching fails | False |
 | `--grobid-config` | str | Path to GROBID configuration JSON file. If not specified, searches: current directory (`grobid_config.json`), `~/.grobid/config.json`, script directory, parent directories (up to 3 levels), and `GROBID_CONFIG_PATH` environment variable | None (auto-search) |
 | `--batch, -b` | flag | Enable batch mode to process all JSON/XML files in the input directory concurrently | False |
-| `--use-doi` | flag | Include DOI-based queries (year_and_doi, doi_title) in the matching strategy. Default enabled | True |
-| `--no-doi` | flag | Disable DOI-based queries. Useful when DOI metadata is unreliable or missing | - |
+| `--use-doi` / `--no-doi` | flag | Run or skip the DOI-based queries (year_and_doi, doi_title); skip them when the DOIs are unreliable | `--use-doi` |
 | `--timeout` | int | Maximum time in seconds to wait for each SPARQL query response before timing out | 600 |
-| `--max-retries` | int | Number of retry attempts for failed SPARQL queries (handles transient network errors) | 3 |
+| `--max-retries` | int | Attempts per SPARQL query, the first included (see [Error Handling](#error-handling)) | 3 |
 | `--batch-size` | int | Number of files processed simultaneously per batch. All files share **one** rate limiter, so `--rate-limit` is the real request rate of the whole run regardless of the batch size | 3 |
 | `--pause-duration` | int | Delay in seconds between processing batches. With `--batch-size 1` it is applied after **every** file/work (10 s × 84k works ≈ 10 days of idle time), so it defaults to 0; the rate limiter already protects the server | 0 |
 | `--query-cache-size` | int | Maximum number of SPARQL results kept in memory and reused when the exact same query is issued again — which happens systematically in the GROBID and "without year" passes, and whenever the same work is cited again. Reusing an identical query's result cannot change any score; it only saves requests. The run ends by printing how many queries were sent and how many were served from the cache. `0` disables it | 50000 |
 | `--validate-output` | flag | After each file, check that its output CSV/stats are not near-empty and re-process it once if they are. Off by default because files with 0 references or 0 matches also produce a near-empty CSV and would be processed twice; turn it on if you suspect truncated outputs | False |
-| `--error-threshold` | int | Maximum number of consecutive server errors (5xx) before stopping batch processing | 10 |
-| `--log-level` | str | Verbosity of logging output: DEBUG (detailed), INFO (standard), WARNING, or ERROR (minimal) | INFO |
+| `--error-threshold` | int | Batch mode: after this many files failing with an error the run pauses for 5 minutes, then the count restarts | 10 |
+| `--log-level` | str | Console verbosity: DEBUG, INFO, WARNING or ERROR (the log files always get everything, see [Logging System](#logging-system)) | INFO |
 | `--rate-limit` | float | Maximum SPARQL queries per second for the whole run (one limiter shared by every file) to respect the OpenCitations limit of 180 requests/minute | 2.5 |
 | `--burst-size` | int | Maximum number of concurrent requests allowed in token bucket before rate limiting kicks in | 10 |
 | `--no-threshold-adjustment` | flag | Enforce the raw `--threshold` instead of the adaptive lowering to 90% when a score is close | (adjustment on) |
-| `--no-title-partial-ratio` | flag | Title similarity without `partial_ratio`, which finds the shorter title inside the longer one: a very short Meta title ("Re", "Preface") then no longer scores against any long title that contains it. Changes results: on the paper's random sample it removes the three wrong matches at the default threshold with no correct match lost | False |
+| `--no-title-partial-ratio` | flag | Title similarity without `partial_ratio` (see [Scoring System](#scoring-system)), so that a very short Meta title ("Re", "Preface") does not score against every long title containing it. Changes results: on the paper's first random sample it removes the three wrong matches at the default threshold, with no correct match lost | False |
 | `--grobid-page` | flag | The starting page extracted by GROBID fills an empty Crossref page (changes results: a few more matches on a dump sample) | False |
 | `--skip-initial-surnames` | flag | No author queries when the surname is just an initial ("A.", "C.S."): they cost time and found nothing on a sample of the dump | False |
-| `--endpoint` | str | OpenCitations Meta SPARQL endpoint (e.g. a local QLever) | public endpoint |
-| `--max-concurrent-references` | int | Number of references processed in parallel | from `.env` |
+| `--endpoint` | str | OpenCitations Meta SPARQL endpoint (e.g. a local QLever) | `https://sparql.opencitations.net/meta` |
+| `--max-concurrent-references` | int | Number of references processed in parallel | 10 |
 | `--author-view`, `--author-title-view`, `--volume-view`, `--volume-page-view`, `--author-page-view` | str | Local QLever only: materialized views used by the corresponding queries instead of the full graph patterns; same results, faster | none |
 | `--surname-block-min` | int | `author_title` from a local copy of the surname's block of the author-title view for surnames with at least this many rows (e.g. 100000); same results, much faster on common surnames. Needs `--author-title-view` | 0 (off) |
-| `--env-file` | str | `.env` file with default values for the options above | auto-discovered |
+| `--env-file` | str | `.env` file to load (see [Configuration](#configuration)) | auto-discovered |
 | `--force-restart` | flag | Batch mode: ignore any existing checkpoint in the output directory and reprocess every file from scratch | False |
 | `--dump` | flag | Treat the input as a Crossref **dump** (`{"items":[...]}` JSON file, or a `.tar.gz` of such files) — each work is expanded to the matcher's input format and batch‑processed. Works with no references (no `reference-count` or no `reference` list — nothing to match) are not sent to the matcher: they are listed once in `works_without_references.tsv` (work, DOI, reference-count) and checkpointed as usual | False |
 | `--limit` | int | With `--dump`, process only the first N works (0 = all). Handy for a quick test on a huge dump | 0 |
@@ -310,9 +259,6 @@ uv run script/ReferenceMatchingTool.py 0.json --dump --limit 1 -o out_dir --use-
 # a whole .tar.gz dump (all works)
 uv run script/ReferenceMatchingTool.py crossref-data-2026-06.tar.gz --dump -o out_dir --use-grobid
 ```
-
-`--limit N` caps the number of works (great for smoke‑testing a huge dump before
-committing to a full run).
 
 ### Bulk DOI mode (`--bulk`)
 
@@ -412,7 +358,7 @@ as in the tool's loop (query order, stop at 26, threshold adjustment to 23.4).
 | | Seconds a reference | June 2026 dump |
 |---|---|---|
 | Tool, local QLever (20,000 dump references) | 0.166 | years |
-| Batch matching, GROBID in blocks of 100 (200,000 references) | 0.0118 | ~2 months |
+| Batch matching, GROBID in blocks of 100 (200,000 references) | 0.0118 | ~10 weeks |
 
 **Same results as the tool.** On the paper's dataset (`evaluation.py metrics`)
 the metrics and Tables 4-7 are identical, with and without DOI queries. On
@@ -495,7 +441,7 @@ uv run --with duckdb --with pyarrow python script/batch/match_bulk.py batches re
 | `--temp-max` | 100GB | Maximum space of DuckDB's temporary files |
 | `--threshold` | 26 | Acceptance threshold: a match from 0.9 × threshold points; without `--best-candidate` the early stop is at the first candidate reaching it, so each threshold needs its own run. The default `--min-candidate-score` becomes 0.9 × threshold |
 | `--top-candidates N` | 0 (off) | With `--best-candidate`: also write `<file>_candidates.csv` with the N best candidate works of each pass and their scores (used to measure a fallback to the next candidate when the best one is rejected). The matches do not change |
-| `--no-title-partial-ratio` | off | Title similarity without `partial_ratio`, as in the tool: removes matches to very short Meta titles such as "Re" or "Preface" (changes results) |
+| `--no-title-partial-ratio` | off | As the tool's option: title similarity without `partial_ratio` (changes results) |
 | `--batch-size` / `--chunk` | 20,000 / 2,000 | JSON input only: references per batch; references per chunk of the scores handed to the processes |
 
 Two settings of the run on the dump are always on in `match_bulk.py`, while in the tool they are options
@@ -619,174 +565,30 @@ and how to regenerate each result.
 
 ---
 
-## Workflow
+## Scoring System
 
-### Detailed Processing Workflow
+Each candidate returned by a query is compared with the reference field by field:
 
-```
-┌────────────────────────────────────────────────────────────┐
-│ Step 1: INPUT PROCESSING                                   │
-├────────────────────────────────────────────────────────────┤
-│                                                            │
-│               Crossref JSON       TEI XML File             │
-│                    │                    │                  │
-│                    └────────────────────┘                  │
-│                               ▼                            │
-│                   Parse & Extract References               │
-│                               │                            │
-│             ┌─────────────────┴─────────────────┐          │
-│             ▼                                   ▼          │
-│       Crossref Format                      TEI Format      │
-│       (JSON structure)                     (biblStruct)    │
-└────────────────────────────────────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────────┐
-│ Step 2: REFERENCE NORMALIZATION                            │
-├────────────────────────────────────────────────────────────┤
-│                                                            │
-│  For each reference:                                       │
-│  1. Clean title (remove punctuation, normalize case)       │
-│  2. Normalize DOI (strip prefix, lowercase)                │
-│  3. Extract authors (parse names, handle formats)          │
-│  4. Validate year (check range 1700-current+1)             │
-│  5. Normalize Unicode (remove accents, special chars)      │
-│  6. Extract volume/page numbers                            │
-│                                                            │
-└────────────────────────────────────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────────┐
-│ Step 3: QUERY STRATEGY SELECTION                           │
-├────────────────────────────────────────────────────────────┤
-│                                                            │
-│  Query Execution Order (sequential, early stop):           │
-│                                                            │
-│  1. year_and_doi (if DOI + year available)                 │
-│  2. doi_title (if DOI + title available)                   │
-│  3. author_title (if author + title available)             │
-│  4. year_author_page (if year + author + page available)   │
-│  5. year_volume_page (if year + volume + page available)   │
-│  6. year_author_volume (if year + author + vol available)  │
-│                                                            │
-│  Early stop when: score >= threshold                       │
-│  Grobid fallback: if initial match fails                   │
-│  No-year attempt: if suspiscious year is found             │
-│                                                            │
-└────────────────────────────────────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────────┐
-│ Step 4: SPARQL QUERY EXECUTION                             │
-├────────────────────────────────────────────────────────────┤
-│                                                            │
-│  For selected query:                                       │
-│  1. Construct SPARQL query with filters                    │
-│  2. Apply rate limiting (2.5 req/sec)                      │
-│  3. Execute query against OpenCitations endpoint           │
-│  4. Handle errors:                                         │
-│     - 429 (Rate Limit): Exponential backoff                │
-│     - 5xx (Server Error): Retry with delay                 │
-│     - Timeout: Retry with extended timeout                 │
-│  5. Parse results (extract candidates)                     │
-│                                                            │
-│  Max retries: 3                                            │
-│  Timeout: 600 seconds                                      │
-│                                                            │
-└────────────────────────────────────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────────┐
-│ Step 5: CANDIDATE SCORING                                  │
-├────────────────────────────────────────────────────────────┤
-│                                                            │
-│  For each candidate from SPARQL results:                   │
-│                                                            │
-│  ┌─────────────────────────────────────────┐               │
-│  │ DOI Matching (15 points max)            │               │
-│  │ - Exact match: +15 pts                  │               │
-│  └─────────────────────────────────────────┘               │
-│                                                            │
-│  ┌─────────────────────────────────────────┐               │
-│  │ Title Similarity (14 points max)        │               │
-│  │ - 100% match: +14 pts                   │               │
-│  │ - 95-99%:     +13 pts                   │               │
-│  │ - 90-94%:     +13 pts                   │               │
-│  │ - 85-89%:     +12 pts                   │               │
-│  │ - 80-84%:     +11 pts                   │               │
-│  │ - 75-79%:     +10 pts                   │               │
-│  │ - <75%:       +0 pts                    │               │
-│  └─────────────────────────────────────────┘               │
-│                                                            │
-│  ┌─────────────────────────────────────────┐               │
-│  │ Author Matching (7 points max)          │               │
-│  │ - Surname match: +7 pts (tolerant to    │               │
-│  │   accents, particles, word order and    │               │
-│  │   small typos; queries also look up the │               │
-│  │   capitalised and accent-free forms)    │               │
-│  └─────────────────────────────────────────┘               │
-│                                                            │
-│  ┌─────────────────────────────────────────┐               │
-│  │ Year Matching (1 point max)             │               │
-│  │ - Exact year: +1 pt                     │               │
-│  │ - Adjacent:   +0 pts                    │               │
-│  └─────────────────────────────────────────┘               │
-│                                                            │
-│  ┌─────────────────────────────────────────┐               │
-│  │ Volume Matching (3 points max)          │               │
-│  │ - Exact match: +3 pts                   │               │
-│  └─────────────────────────────────────────┘               │
-│                                                            │
-│  ┌─────────────────────────────────────────┐               │
-│  │ Page Matching (8 points max)            │               │
-│  │ - Start page match: +8 pts              │               │
-│  └─────────────────────────────────────────┘               │
-│                                                            │
-│  TOTAL SCORE: Sum of all components (max 48 points)        │
-│  THRESHOLD: 26 points (54.5% of maximum)                   │
-│  ADJUSTED THRESHOLD: 90% of 26                             │
-│                                                            │
-│  Select early-winning candidate with score >= 90% of 26    │
-│                                                            │
-└────────────────────────────────────────────────────────────┘
-                            │
-                            ▼
-┌────────────────────────────────────────────────────────────┐
-│ Step 6: RESULT COMPILATION & OUTPUT                        │
-├────────────────────────────────────────────────────────────┤
-│                                                            │
-│  Generate outputs:                                         │
-│                                                            │
-│  1. CSV Matched References                                 │
-│     - reference_id, article_title                          │
-│     - matched_title, score                                 │
-│     - matched_doi, meta_id                                 │
-│     - query_type                                           │
-│                                                            │
-│  2. CSV Unmatched References                               │
-│     - All reference metadata                               │
-│     - Best score achieved                                  │
-│     - Score breakdown (original/grobid/no-year)            │
-│     - GROBID attempt status                                │
-│                                                            │
-│  3. Statistics Text File                                   │
-│     - Total references, match rate                         │
-│     - Field availability stats                             │
-│     - Query type distribution                              │
-│     - GROBID fallback statistics                           │
-│                                                            │
-│  4. Log Files (5 specialized logs)                         │
-│     - reference_matching_main.log                          │
-│     - reference_matching_authors.log                       │
-│     - reference_matching_queries.log                       │
-│     - reference_matching_scores.log                        │
-│     - reference_matching_errors.log                        │
-│                                                            │
-└────────────────────────────────────────────────────────────┘
-```
+| Field | Points | When |
+|---|---|---|
+| DOI | 15 | Same DOI |
+| Title | 14, 13, 12, 11 or 10 | Similarity 100, above 90, above 85, above 80, above 75; 0 at 75 or less |
+| First author | 7 | Same surname, tolerant to accents, particles, word order and small typos (the queries also look up the capitalised and accent-free forms) |
+| Year | 1 | Same year; an adjacent year gives 0 |
+| Volume | 3 | Same volume |
+| First page | 8 | Same starting page, leading zeros ignored |
+| **Total** | **48** | 33 without a DOI |
 
----
-### Scoring Logic Examples
+The candidate's title is compared with the reference's article title, volume title and journal title, all
+normalized (accents, case, punctuation), and the best of the three counts. The similarity is the highest of four
+`rapidfuzz` measures: `ratio`, `partial_ratio` (the shorter title found inside the longer one; left out with
+`--no-title-partial-ratio`), `token_sort_ratio` and `token_set_ratio`.
+
+A candidate reaching the threshold (26 points, `--threshold`) is a match. If none does, the best candidate is a
+match from 0.9 × 26 = 23.4 points (`--no-threshold-adjustment` turns this off). Several queries already filter on
+the author, the volume or the DOI, so those points partly reflect which query found the candidate.
+
+### Examples
 
 #### Example 1: Perfect Match (48/48 points)
 
@@ -819,15 +621,15 @@ Score Calculation:
   TOTAL:                    48 points ✓ MATCH
 ```
 
-#### Example 2: Strong Match (31/48 points)
+#### Example 2: Match without a DOI (30/48 points)
 
 ```
 Reference Input:
-  Title: "Machine learning techniques"
-  Authors: ["Doe, A."]
+  Title: "Machine learning methods in data analysis"
+  First author: Doe
   Year: 2019
   Volume: 12
-  Pages: 45-67
+  First page: 45
 
 OpenCitations Candidate:
   Title: "Machine Learning Techniques for Data Analysis"
@@ -837,242 +639,207 @@ OpenCitations Candidate:
   Start Page: 45
 
 Score Calculation:
-  ✗ DOI not available:      +0 points
-  ✓ Title 85% match:        +12 points
-  ✓ Author match (Doe):     +7 points
-  ✓ Year exact:             +1 point
-  ✓ Volume match:           +3 points
-  ✓ Page match (45):        +8 points
+  ✗ No DOI in the reference:  +0 points
+  ✓ Title similarity 84.5:    +11 points
+  ✓ Author match (Doe):       +7 points
+  ✓ Year exact:               +1 point
+  ✓ Volume match:             +3 points
+  ✓ Page match (45):          +8 points
   ─────────────────────────────────
-  TOTAL:                    31 points ✓ MATCH
+  TOTAL:                      30 points ✓ MATCH
 ```
 
-#### Example 3: Weak Match (12/48 points)
+#### Example 3: Another work by the same author (11/48 points)
 
 ```
 Reference Input:
   Title: "Quantum computing review"
+  First author: Doe
   Year: 2021
+  Volume: 12
+  First page: 45
 
-OpenCitations Candidate:
-  Title: "A Comprehensive Review of Quantum Computing"
+OpenCitations Candidate (found by year_author_volume):
+  Title: "Error correction with superconducting qubits"
+  Authors: ["Doe, Alice"]
   Year: 2021
+  Volume: 12
+  Start Page: 301
 
 Score Calculation:
-  ✗ DOI not available:      +0 points
-  ✓ Title 80% match:        +11 points
-  ✗ No author data:         +0 points
-  ✓ Year exact:             +1 point
-  ✗ No volume:              +0 points
-  ✗ No page:                +0 points
+  ✗ No DOI in the reference:  +0 points
+  ✗ Title similarity 46.2:    +0 points
+  ✓ Author match (Doe):       +7 points
+  ✓ Year exact:               +1 point
+  ✓ Volume match:             +3 points
+  ✗ Page (45 vs 301):         +0 points
   ─────────────────────────────────
-  TOTAL:                    12 points ✗ NO MATCH
+  TOTAL:                      11 points ✗ NO MATCH
 ```
 
 ---
 
 ## Output Files
 
-### 1. CSV Results File
+For each input file, with output `results.csv` (in batch mode one per file, in the output folder):
 
-Tabular format for matched references:
+### 1. Matches: `results.csv`
 
 ```csv
 reference_id,article_title,matched_title,score,matched_doi,meta_id,query_type
-ref_1,"Machine Learning in Healthcare","Machine Learning in Healthcare Applications",35,"10.1234/mlh.2020","https://opencitations.net/meta/br/...",author_title
-ref_3,"Neural Networks in Medicine","Neural Networks in Medical Imaging",42,"10.5678/nnm.2021","https://opencitations.net/meta/br/...",doi_title
+ref_26,N/A,Quantum Source Of Entropy For Black Holes,30,10.1103/physrevd.34.373,https://w3id.org/oc/meta/br/061703526483,author_title
 ```
 
-### 2. Unmatched References CSV
+`meta_id` is the matched work on OpenCitations Meta, `query_type` the query that found it.
 
-References that didn't meet the threshold:
+### 2. Unmatched references: `results_unmatched.csv`
 
 ```csv
 reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
 ref_2,2019,12,45,Doe,"Deep Learning Review",,,10.9999/dlr.2019,,12,12,N/A,N/A,No,,No,Yes,0
 ```
 
-### 3. Statistics File
+| Column | Meaning |
+|---|---|
+| `best_score` | The best score of a candidate over the passes (`N/A`: no query found a candidate) |
+| `score_original`, `score_after_grobid`, `score_without_year` | The best score of each pass. Filled for TEI input; for Crossref JSON `score_original` repeats `best_score` and the other two are `N/A` |
+| `grobid_attempted`, `grobid_fields`, `grobid_scored` | For TEI input: whether GROBID was called, the fields it extracted, whether the pass after it found a candidate (for Crossref JSON: `No`, empty, `No`) |
+| `threshold_failed` | `Yes`: a candidate was found but stayed below the threshold; `No`: no candidate |
+| `queries_failed` | Queries lost to timeouts or errors (see [Error Handling](#error-handling)): if above 0, reprocess the reference |
 
-Text file with comprehensive statistics:
+### 3. Statistics: `results_stats.txt`
 
 ```txt
-Total references: 25
-Matches found: 18 (72.0%)
-Errors: 0
+Processing Statistics
+==================================================
+Total references processed: 34
+Total matches found: 22
+Processing errors: 0
+Match percentage: 64.71%
 
-References with author: 22/25
-References with title: 25/25
-References with DOI: 15/25
-References with year: 24/25
-References with volume: 20/25
-References with page: 18/25
+Coverage Breakdown:
+──────────────────────────────────────────────────
+References with DOI: 0
+References with title: 34
+References with author: 33
+References with year: 31
+References with volume: 26
+References with page: 30
+
+Field Match Statistics:
+──────────────────────────────────────────────────
+DOI matches: 0
+Author exact matches: 19 (57.6%)
+Year exact matches: 21
+Year adjacent matches (±1): 1
+Year total match rate: 71.0%
+Title exact matches: 21
+Title fuzzy matches: 1
+Title total match rate: 64.7%
+Volume matches: 20 (76.9%)
+Page matches: 20 (66.7%)
 
 Query Type Distribution:
-  author_title: 8 (44.4%)
-  year_and_doi: 6 (33.3%)
-  year_volume_page: 4 (22.2%)
+──────────────────────────────────────────────────
+  author_title: 19 (86.4%)
+  year_volume_page: 3 (13.6%)
 
-GROBID fallbacks attempted: 3
-GROBID successes: 2
+Timestamp: 2026-10-07T22:38:58.375389
 ```
 
-### 4. HTML Processing Report
+With GROBID on, a last block gives the GROBID attempts, the matches found after GROBID and their share.
 
-HTML report with comprehensive statistics, field contributions, query type distribution, and visualizations (generated as `processing_report.html`).
+### 4. HTML report
+
+In batch and dump mode, `processing_report.html` in the output folder, with the statistics of the whole run,
+field contributions, query type distribution and charts.
 
 ---
 
 ## Logging System
 
-### Multi-File Logging Architecture
+The tool writes five log files in the folder it is run from:
 
-The tool uses 5 specialized log files for different aspects:
+| File | Content |
+|---|---|
+| `reference_matching_main.log` | Everything, from DEBUG up, including the three logs below |
+| `reference_matching_errors.log` | Warnings and errors: lost queries, 429s, server errors, failed files |
+| `reference_matching_queries.log` | The queries run for each reference and their results |
+| `reference_matching_scores.log` | The score of each candidate, field by field, and the early stops |
+| `reference_matching_authors.log` | The comparison of the first author's surname |
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                      LOG FILES STRUCTURE                    │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  1. reference_matching_main.log                             │
-│     ├─ All processing events                                │
-│     ├─ Initialization messages                              │
-│     ├─ Progress updates                                     │
-│     └─ General workflow logs                                │
-│                                                             │
-│  2. reference_matching_authors.log                          │
-│     ├─ Author extraction details                            │
-│     ├─ Name parsing and normalization                       │
-│     ├─ Author matching results                              │
-│     └─ Filter: Messages containing "AUTHOR" or "👤"         │ 
-│                                                             │
-│  3. reference_matching_queries.log                          │
-│     ├─ SPARQL query construction                            │
-│     ├─ Query execution details                              │
-│     ├─ API response summaries                               │
-│     └─ Filter: Messages containing "SPARQL", "QUERY",       │ 
-│        "🔍", or "🔨"                                       │
-│                                                             │
-│  4. reference_matching_scores.log                           │
-│     ├─ Score calculation details                            │
-│     ├─ Field-by-field scoring                               │
-│     ├─ Match/no-match decisions                             │
-│     └─ Filter: Messages containing "SCORE", "MATCH", "🎯"   │
-│                                                             │
-│  5. reference_matching_errors.log                           │
-│     ├─ All WARNING and ERROR messages                       │
-│     ├─ Exception tracebacks                                 │
-│     ├─ API failures                                         │
-│     └─ Validation errors                                    │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-```
+The queries, scores and authors logs are fed by their own loggers (`refmatch.queries`, `refmatch.scores`,
+`refmatch.authors`). The console shows the messages from `--log-level` up. Each file rotates at 10 MB and keeps
+5 backups, in UTF-8.
 
-### Log Rotation
-
-- Each log file has a maximum size of 10 MB
-- Keeps 5 backup files (rotating)
-- UTF-8 encoding for international characters
-- Automatic timestamp and line number tracking
-
-### Sample Log Entries
+Sample lines of `reference_matching_main.log`:
 
 ```
-2025-11-07 14:23:15 - INFO - [match_reference:1234] - Starting match for reference #1
-2025-11-07 14:23:15 - DEBUG - [normalize_doi:567] - 🔨 Normalized DOI: 10.1234/example
-2025-11-07 14:23:16 - INFO - [execute_sparql_query:890] - 🔍 QUERY: author_title
-2025-11-07 14:23:17 - DEBUG - [calculate_score:1112] - 🎯 SCORE: DOI=15, Title=13, Author=7
-2025-11-07 14:23:17 - INFO - [match_reference:1245] - ✓ MATCH found with score 35/48
+2026-10-07 22:38:12 - DEBUG - [refmatch.queries:run_sparql_matching_loop:2320] - Query 1/4: author_title
+2026-10-07 22:38:12 - DEBUG - [refmatch.queries:_execute_query:1391] - ✅ Query (author_title) returned 3 results
+2026-10-07 22:38:12 - DEBUG - [refmatch.scores:calculate_matching_score:2075] - 📊 SCORE BREAKDOWN: Author exact match: +7; Year exact: +1; Title exact (100): +14; Volume match: +3; Page match: +8 → TOTAL 33
+2026-10-07 22:38:12 - DEBUG - [refmatch.scores:run_sparql_matching_loop:2348] - 🎉 EARLY STOP: score 33 ≥ 26 (author_title, DOI=10.1016/j.example.2019.01.002)
 ```
 
 ---
 
 ## Error Handling
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    ERROR HANDLING MATRIX                    │
-├──────────────────┬──────────────────────────────────────────┤
-│ Error Type       │ Recovery Strategy                        │
-├──────────────────┼──────────────────────────────────────────┤
-│ Rate Limit (429) │ • Exponential backoff: min(60, 2^n * 5s) │
-│                  │ • Reset token bucket to 0                │
-│                  │ • Max 3 retries                          │
-│                  │ • Log retry attempts and wait time       │
-├──────────────────┼──────────────────────────────────────────┤
-│ Server Error     │ • Retry with exponential backoff + jitter│
-│ (500, 502, 503,  │ • Wait: 2^attempt + random(0, 1) seconds │
-│ 504)             │ • Max 3 retries                          │
-│                  │ • Log server status and response         │
-├──────────────────┼──────────────────────────────────────────┤
-│ Timeout          │ • Retry with fixed 2s delay              │
-│                  │ • Same timeout value on each retry       │
-│                  │ • Max 3 retries                          │
-│                  │ • Log timeout occurrence                 │
-├──────────────────┼──────────────────────────────────────────┤
-│ Network Error    │ • Exponential backoff: 2^attempt seconds │
-│ (ClientError)    │ • Max 3 retries                          │
-│                  │ • Log network error details              │
-│                  │ • Raise QueryExecutionError if persistent│
-├──────────────────┼──────────────────────────────────────────┤
-│ GROBID Failure   │ • Log extraction failure/error           │
-│                  │ • Continue without GROBID enrichment     │
-│                  │ • Mark as unmatched if all attempts fail │
-├──────────────────┼──────────────────────────────────────────┤
-│ JSON Parse Error │ • Try multiple encodings (utf-8, latin-1)│
-│ (Input file)     │ • Log encoding and parse errors          │
-│                  │ • Raise error if all encodings fail      │
-│                  │ • No retry for malformed input files     │
-├──────────────────┼──────────────────────────────────────────┤
-│ JSON Parse Error │ • Caught by generic Exception handler    │
-│ (SPARQL response)│ • Exponential backoff: 2^attempt seconds │
-│                  │ • Max 3 retries                          │
-│                  │ • Log error type and message             │
-└──────────────────┴──────────────────────────────────────────┘
-```
+Each SPARQL query gets `--max-retries` attempts (3, the first included):
+
+| Error | What the tool does |
+|---|---|
+| 429, rate limit | Pauses every request of the run for min(60, 2^n × 5) seconds and empties the token bucket, then retries |
+| 429 with "timed out" (QLever's time limit) | No retry: the same query would time out again |
+| 500, 502, 503, 504 | Retries after 2^n seconds plus up to 1 second of jitter |
+| Timeout (`--timeout`) | Retries after 2 seconds, with the same timeout |
+| Network error, unreadable response, other HTTP status | Retries after 2^n seconds |
+
+A query that still fails is lost: the other queries of the reference go on, and the unmatched CSV counts it in
+`queries_failed`, so that the reference can be reprocessed. GROBID errors are logged, and the reference goes on
+without GROBID's fields. An input file is read as UTF-8, UTF-8 with BOM, cp1252 or Latin-1, in this order; if none
+works, the file fails. In batch mode, after `--error-threshold` failed files (10) the run pauses for 5 minutes.
+
 ---
 
 ## Troubleshooting
 
-### Common Issues and Solutions
-
-#### Issue 1: Low Match Rate
+#### Issue 1: Few matches
 
 ```
-Symptom: Match rate < 30%
+Symptom: low match rate
 Possible causes:
-  ✗ Incomplete reference metadata
-  ✗ Non-standard citation formats
-  ✗ References not in OpenCitations
-  ✗ PDF extraction errors
+  ✗ The cited work is not on OpenCitations Meta (most books and book chapters)
+  ✗ Too few fields for any query: the queries need first author and title, or the year
+    with two of first author, volume and first page, or the DOI with the year or the title
+  ✗ The reference is only free text and GROBID is off
+  ✗ Queries lost to timeouts or errors
 
 Solutions:
-  ✓ Check reference quality in input
-  ✓ Verify DOIs are correct
-  ✓ Enable GROBID fallback
-  ✓ Review author extraction logs
-  ✓ Try different query strategies
+  ✓ Enable GROBID (--use-grobid)
+  ✓ Read the unmatched CSV: threshold_failed says whether a candidate was found below the
+    threshold; queries_failed > 0 means lost queries (reprocess those references)
+  ✓ A lower threshold gives more matches at lower precision (see Performance Tips)
 ```
+
+On the references without a DOI of the Crossref dump, about 7% are matched at the default threshold.
 
 #### Issue 2: Rate Limiting Errors
 
 ```
-Symptom: Frequent 429 errors
+Symptom: frequent 429 warnings in reference_matching_errors.log
 Possible causes:
-  ✗ Too many concurrent requests
-  ✗ Insufficient pause between batches
+  ✗ More requests than the endpoint allows (180 a minute on the public endpoint)
 
 Solutions:
-  ✓ Reduce requests_per_second
-  ✓ Increase pause_duration
-  ✓ Reduce batch_size
-  ✓ Check rate limiting logs
+  ✓ Lower --rate-limit (default 2.5 a second) and --burst-size (default 10)
+  ✓ Note: one limiter is shared by the whole run, so --batch-size does not change the request rate
 ```
 
 #### Issue 3: GROBID Connection Failed
 
 ```
-Symptom: "Cannot connect to GROBID server"
+Symptom: "Failed to initialize Grobid" in the log; the run goes on without GROBID
 Possible causes:
   ✗ GROBID server not running
   ✗ Wrong server URL in config
@@ -1084,35 +851,30 @@ Solutions:
   ✓ Test connection: curl http://localhost:8080/api/isalive
 ```
 
-#### Issue 4: Encoding Errors
+#### Issue 4: Input File Not Read
 
 ```
-Symptom: UnicodeDecodeError or garbled text
+Symptom: "Failed to read file with all encodings" in the log
 Possible causes:
-  ✗ Non-UTF-8 input files
-  ✗ Special characters in titles
+  ✗ The file is not valid JSON, or not in UTF-8, cp1252 or Latin-1
 
 Solutions:
-  ✓ Save input CSV as UTF-8
-  ✓ Enable text normalization
-  ✓ Check log files for details
-  ✓ Use unidecode for accents
+  ✓ Check that the file is a valid Crossref JSON (or TEI XML) file and save it as UTF-8
 ```
 
 ## Performance Tips
 
 ### Optimizing Match Rates
 
-1. **Complete Metadata**: Input data with complete metadata have a higher chance to match
-2. **Standardized Formats**: Input data that follows standard citation formats have a higher chance to match
-3. **Enable GROBID**: Better extraction for difficult documents
-4. **Adjust Threshold**: Lower threshold (e.g., 22) for more matches (precision/recall tradeoff)
+1. **Complete metadata**: the more fields a reference has, the more queries can run and the more points the right candidate gets
+2. **Enable GROBID**: a reference given only as free text can be queried only after GROBID has extracted its fields
+3. **Adjust the threshold**: a lower threshold gives more matches at lower precision. On two random samples of references without a DOI from the Crossref dump (Tables 8 and 9 of the paper), 6.9% are matched at 26 with 97.8% precision, 11.0% at 24 with 95.0%, 15.0% at 22 with 85.0%. Below 24 many of the added matches are wrong (book reviews, chapters of the cited book, other works by the same author), unless the filtering rules of [`experiments/`](experiments/README.md) are applied (93.5% at 22). These numbers come from the batch matcher choosing the best candidate; the tool's early stop gave the same precision at 26 and 24
 
 ### Optimizing Speed
 
-1. **Batch Processing**: Default batch_size is 3, can be increased for higher throughput
-2. **Concurrent Queries**: Increase max_concurrent_queries (carefully, could actually slow down the process due to multiple errors)
-3. **Checkpoint Frequently**: Save progress every 25-50 references
-4. **Skip Slow Queries**: Set shorter timeouts for faster queries (precision/recall tradeoff)
+1. **Local endpoint**: a local QLever holding Meta (`--endpoint`) has no public rate limit, so `--rate-limit` can be raised; its materialized views (`--author-view` and the others) and `--surname-block-min` give the same results faster
+2. **Parallelism**: `--batch-size` (files at a time, default 3) and `--max-concurrent-references` (default 10); on the public endpoint more parallelism mostly brings more 429 errors, since the request rate stays `--rate-limit`
+3. **Timeout**: a shorter `--timeout` ends slow queries sooner, but a query that times out is lost, with its candidates
+4. **A whole dump**: use the [batch matching](#batch-matching-of-a-whole-dump-scriptbatch) of `script/batch/` (~14× faster, same matches)
 
 ---

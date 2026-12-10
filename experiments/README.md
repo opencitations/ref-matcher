@@ -2,15 +2,16 @@
 
 This folder holds the scripts and data behind the evaluation in the paper *A pipeline for matching
 bibliographic references with incomplete metadata: experiments with Crossref and OpenCitations*. It also
-holds the checks added in the second review round. Every table and number can be regenerated from the files
-in `results/`. The runs that produced those files need OpenCitations Meta and GROBID; the scripts that turn
+holds the checks added in the second review round, and table and section numbers below refer to the revised
+version of the paper. Every table and number can be regenerated from the files in `results/`. The runs that produced those files need OpenCitations Meta and GROBID; the scripts that turn
 them into tables do not.
 
 ## Conditions of the runs
 
 | | |
 |---|---|
-| Tool | this repository, commit `6934a87` (7-8 October 2026); `--no-title-partial-ratio` (default off) was added later |
+| Tool | this repository, commit `6934a87` (7-8 October 2026), for Sections 4.1-4.4; `--no-title-partial-ratio` (default off) was added later |
+| Batch matcher | `../script/batch/match_bulk.py`, for the random samples at every threshold (Sections 4.5-4.6, November-December 2026): the tool's queries and score as joins on tables exported on 13-14 October 2026 from the same QLever instance. Like the run on the dump, it always lets the starting page extracted by GROBID fill an empty one and runs no author query when the surname is a bare initial; on 2,000 references of the dump this adds one match |
 | OpenCitations Meta | dump version 9.3.0 (30 September 2026, https://doi.org/10.5281/zenodo.23063958), loaded in a local QLever 0.6.0 instance instead of the public endpoint (no request rate limit) |
 | GROBID | 0.9.1 (`grobid/grobid:0.9.1-full`), `data/grobid/config.json` |
 | Crossref dataset | `data/crossref_dataset`: 100 publications of the Gold Standard, 4,480 references (see below) |
@@ -45,19 +46,24 @@ references. Three files are named `SCI_26-28` instead of `COM-SCI_26-28`.
 |---|---|---|
 | Table 3, Gold Standard | `script/ReferenceMatchingTool.py`, then `script/evaluation.py metrics` | `table3_gold_standard/`; the ground truth is `data/results/doi_results/` |
 | Table 4, Crossref dataset | as above, with and without `--no-doi` | `table4_with_doi_queries/`, `table4_without_doi_queries/`; the same ground truth |
-| Precision per reference of Table 4 (99.80% and 98.90%) | `script/evaluation.py per_ref_metrics` | the same two folders |
-| Table 5, failures; Table 6, type of cited work; Table 7, held-out; Table 8, projection; breakdown of the rejected candidates | `paper_runs.py`, then `tables.py` | `dataset_results.jsonl`, `heldout_results.jsonl`, `heldout_tool26_results.jsonl`, `heldout_tool24_results.jsonl` → `tables.txt` |
-| Wrong matches of the held-out in three groups | `heldout_errors.py` | `heldout_errors.csv` |
-| Random sample of 2,000 references from the dump | `random_sample.py` | `random_sample/` (sample, matches of the tool, citing works) |
-| Manual check of its 140 matches | `manual_check.py` | `manual_check/` (`judgements.csv`, `side_by_side.txt`, `meta_records.json`) |
-| Manual check of the 219 matches it adds from threshold 26 down to 18 | `manual_check.py` | `manual_check/below_26/` (same files) |
-| Matches already in the OpenCitations Index | `index_check.py` | `index_check_input.csv`, `index_check_140.csv` |
-| References without a DOI that no matcher can link | `unmatchable.py` | `unmatchable.txt` |
-| Every threshold on the held-out, the 914 and the random sample: best candidate with and without `partial_ratio`, early stop | `run_thresholds.sh`, `thresholds.py` | `thresholds_report.txt` (run of 1 December 2026, GROBID 0.9.1) |
-| Early stop against best candidate on the random sample, the records chosen by only one of them judged by hand | `early_stop.py` | `early_stop_first_sample/` (`judgements.csv`, `side_by_side.txt`, `meta_records.json`, `evaluation.txt`) |
-| The five rules applied as a filter to the output of any run (their integration into the pipeline is under development) | `apply_rules.py` (imports `rules.py`, which stays unchanged) | writes the kept matches and `rules_applied.csv` in the folder given |
-| The rules with a fallback to the next candidate instead of no match, on both random samples | `fallback_runs.sh` (`match_bulk.py --top-candidates 5`), `fallback.py` | `fallback_first_sample/`, `fallback_second_sample/` |
-| Five rules against wrong matches below 24 points, frozen on 1 December 2026; their test on a second random sample (seed 8) | `rules.py`, `second_sample.sh` | `rules_first_sample/` (where they were written), `random_sample_2/`, `rules_second_sample/` |
+| Section 4.2, precision per reference (99.80% and 98.90%) | `script/evaluation.py per_ref_metrics` | the same two folders |
+| Table 5, failures; Table 6, type of cited work; the breakdown of the 255 rejected candidates (Section 4.3) | `paper_runs.py`, then `tables.py` | `dataset_results.jsonl` → `tables.txt` |
+| Section 4.3, the 165 references queried only thanks to GROBID | `failures_grobid.py` | `dataset_results.jsonl` |
+| Table 7, held-out | `paper_runs.py`, then `tables.py` | `heldout_results.jsonl` → `tables.txt` |
+| Table 7b, wrong matches of the held-out by type, best candidate and early stop | `heldout_errors.py` | `heldout_errors.csv`, `heldout_tool26_results.jsonl`, `heldout_tool24_results.jsonl` |
+| Section 3.1, the two random samples of 2,000 references (seeds 7 and 8) | `random_sample.py`, `second_sample.sh` | `random_sample/`, `random_sample_2/` (samples, citing works) |
+| Section 4.5, rate and manual check of the 140 matches of the first sample (7.0%; 97.9%, strict 95.7%) | `manual_check.py` | `manual_check/` (`judgements.csv`, `side_by_side.txt`, `meta_records.json`) |
+| Section 4.5, rate of the run on the whole dump (6.58% on 563 million references) | `thresholds.py dump-rate` | the output of the run on the dump (not in the repository) |
+| Section 4.5, the scenario from the 914 references of our sample (96 to 173 million) | `tables.py` | `tables.txt` (block "TABLE 8 - 914 references", the Table 8 of the submitted version) |
+| Section 4.5, links already in the OpenCitations Index (34 of 137, 24.8%) | `index_check.py` | `index_check_input.csv`, `index_check_140.csv` |
+| Section 4.5, early stop against best candidate on the first sample | `early_stop.py` | `early_stop_first_sample/` |
+| Section 4.5, every threshold with and without `partial_ratio` and with early stop | `run_thresholds.sh`, `thresholds.py` | `thresholds_report.txt` (run of 1 December 2026, GROBID 0.9.1) |
+| Section 4.5, references without a DOI that no matcher can link (6.15%) | `unmatchable.py` | `unmatchable.txt` |
+| Table 8, the two random samples at every threshold, and Table 9, the effect of the rules | `tables_8_9.py` | `rules_first_sample/`, `rules_second_sample/` (every match judged by hand), `index_check_140.csv` → `tables_8_9.txt` |
+| Section 4.6, the five rules, frozen on 1 December 2026 (commit 43911f6) and tested on the second sample | `rules.py`, `second_sample.sh` | `rules_first_sample/` (where they were written), `rules_second_sample/` |
+| Section 4.6, the rules applied as a filter to the output of any run (their integration into the pipeline is under development) | `apply_rules.py` (imports `rules.py`, which stays unchanged) | writes the kept matches and `rules_applied.csv` in the folder given |
+| Section 4.6, the fallback to the next candidate (not adopted) | `fallback_runs.sh` (`match_bulk.py --top-candidates 5`), `fallback.py` | `fallback_first_sample/`, `fallback_second_sample/` |
+| Manual check of the 219 matches the first sample adds from threshold 26 down to 18 | `manual_check.py` | `manual_check/below_26/` (same files) |
 
 ## How to regenerate
 
@@ -77,8 +83,11 @@ python script/evaluation.py per_ref_metrics - --crossref_dir data/crossref_datas
     --matches_dir experiments/results/table4_without_doi_queries --output_dir <out>    # 27 of 2,452: 98.90%
 
 # from this folder
-python tables.py                          # Tables 5-8 and the breakdown -> results/tables.txt
-python heldout_errors.py                  # wrong matches of the held-out, precision under three criteria
+python tables.py                          # Tables 5-7, the breakdown of Section 4.3 and the scenario from
+                                          # the 914 references (Section 4.5) -> results/tables.txt
+python tables_8_9.py                      # Tables 8 and 9 -> results/tables_8_9.txt
+python failures_grobid.py                 # Section 4.3: 165 references queried only thanks to GROBID
+python heldout_errors.py                  # Table 7b: wrong matches of the held-out, precision under three criteria
 python manual_check.py summary            # the 140 matches: 137 correct, 97.9% [93.9-99.3]; with the 219 below 26,
                                           # best candidate: 138/141 at 26, 95.2% at 24, 85.4% at 22, 80.7% at 20, 79.2% at 18
 python index_check.py summary             # 34 of the 137 correct matches already in the Index (24.8%)
@@ -92,7 +101,7 @@ incomplete run (84 of the 112 files), not the run of Table 3.
 The commands below need the services or the dump:
 
 ```bash
-# the runs behind Tables 5-8 (OpenCitations Meta at ENDPOINT, GROBID 0.9.1)
+# the runs behind Tables 5-7 (OpenCitations Meta at ENDPOINT, GROBID 0.9.1)
 ENDPOINT=<Meta SPARQL endpoint> python paper_runs.py dataset
 ENDPOINT=<Meta SPARQL endpoint> python paper_runs.py heldout
 ENDPOINT=<Meta SPARQL endpoint> THRESHOLD=26 python paper_runs.py heldout_tool
@@ -172,13 +181,21 @@ python rules.py evaluate results/random_sample_2 results/rules_second_sample    
   sample, at every threshold from 26 to 16, for the best candidate with and without `partial_ratio` and for the
   early stop (one run per threshold). Both choices accept the same references. On the held-out the early stop
   loses 0.7 points of precision at 26, 1.0 at 24 and 9.7 at 18 (98.2% to 88.5%); part of its wrong records below
-  22 are other records of the same work.
+  22 are other records of the same work. The early-stop rows of Table 7b come instead from the tool itself
+  (`heldout_tool<t>_results.jsonl`): 97.7% at 24, one wrong match fewer than the batch matcher.
 - `early_stop_first_sample/judgements.csv`: the same scale as `manual_check/` for the 37 records that only one of the
   two choices takes on the random sample (32 references). With the 360 judgements of `rules_first_sample/`, every
   record chosen at thresholds 26-18 is judged.
 - `fallback_first_sample/`, `fallback_second_sample/`: `judgements.csv` has the same scale for the 14 records (10
   and 4) that the fallback or a different GROBID answer chose and the judgements of `rules_*_sample/` did not
   cover; `side_by_side.txt` shows, for each, the candidates rejected before it and the rules they fired.
+- `random_sample_2/`: the second sample, 2,000 references drawn in the same way with seed 8, no reference in
+  common with the first; `citing_works.csv` as above.
+- `rules_first_sample/`, `rules_second_sample/`: `judgements.csv` has the judgement of every match of the two
+  samples from 16.2 points up with the best candidate (360 and 315), on the scale of `manual_check/`; the second
+  was judged before the rules were applied. `meta_records.json` and `citing_years.json` cache the Meta records and
+  the years of the citing works that the rules read.
+- `tables_8_9.txt`: Tables 8 and 9 as printed by `tables_8_9.py`.
 - `index_check_140.csv`: for each match, whether the Index already has the citation. The values are
   `present`, `citing_work_without_it` and `citing_work_absent`. The Index queried was that of 28 July 2026,
   which has the Crossref data of February 2026.

@@ -1,0 +1,17 @@
+4,000 references (two random samples), projection on 779,472,572; share of new links 75.2% (103 of 137 correct matches not in the Index)
+
+TABLE 8 - best candidate, without the rules
+threshold  accepted  correct  rate                 precision            correct links  new links
+       26       277      271  6.9% [6.2-7.8]       97.8% [95.4-99.0]            52.8M        40M
+       24       440      418  11.0% [10.1-12.0]    95.0% [92.5-96.7]            81.5M        61M
+       22       599      509  15.0% [13.9-16.1]    85.0% [81.9-87.6]            99.2M        75M
+       20       663      527  16.6% [15.5-17.8]    79.5% [76.2-82.4]           102.7M        77M
+       18       675      527  16.9% [15.7-18.1]    78.1% [74.8-81.0]           102.7M        77M
+
+TABLE 9 - effect of the rules (without -> with)
+threshold  precision without     precision with        correct links      incorrect links    new links
+       26  97.8% [95.4-99.0]     97.8% [95.4-99.0]       52.8M -> 52.8M     1.2M -> 1.2M    40M -> 40M
+       24  95.0% [92.5-96.7]     96.2% [94.0-97.7]       81.5M -> 79.5M     4.3M -> 3.1M    61M -> 60M
+       22  85.0% [81.9-87.6]     93.5% [91.0-95.3]       99.2M -> 95.1M    17.5M -> 6.6M    75M -> 71M
+       20  79.5% [76.2-82.4]     93.5% [91.1-95.3]      102.7M -> 97.6M    26.5M -> 6.8M    77M -> 73M
+       18  78.1% [74.8-81.0]     93.5% [91.1-95.3]      102.7M -> 97.6M    28.8M -> 6.8M    77M -> 73M

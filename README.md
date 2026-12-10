@@ -273,6 +273,14 @@ uv run script/ReferenceMatchingTool.py crossref_references.json \
 | `--rate-limit` | float | Maximum SPARQL queries per second for the whole run (one limiter shared by every file) to respect the OpenCitations limit of 180 requests/minute | 2.5 |
 | `--burst-size` | int | Maximum number of concurrent requests allowed in token bucket before rate limiting kicks in | 10 |
 | `--no-threshold-adjustment` | flag | Enforce the raw `--threshold` instead of the adaptive lowering to 90% when a score is close | (adjustment on) |
+| `--no-title-partial-ratio` | flag | Title similarity without `partial_ratio`, which finds the shorter title inside the longer one: a very short Meta title ("Re", "Preface") then no longer scores against any long title that contains it. Changes results: on the paper's random sample it removes the three wrong matches at the default threshold with no correct match lost | False |
+| `--grobid-page` | flag | The starting page extracted by GROBID fills an empty Crossref page (changes results: a few more matches on a dump sample) | False |
+| `--skip-initial-surnames` | flag | No author queries when the surname is just an initial ("A.", "C.S."): they cost time and found nothing on a sample of the dump | False |
+| `--endpoint` | str | OpenCitations Meta SPARQL endpoint (e.g. a local QLever) | public endpoint |
+| `--max-concurrent-references` | int | Number of references processed in parallel | from `.env` |
+| `--author-view`, `--author-title-view`, `--volume-view`, `--volume-page-view`, `--author-page-view` | str | Local QLever only: materialized views used by the corresponding queries instead of the full graph patterns; same results, faster | none |
+| `--surname-block-min` | int | `author_title` from a local copy of the surname's block of the author-title view for surnames with at least this many rows (e.g. 100000); same results, much faster on common surnames. Needs `--author-title-view` | 0 (off) |
+| `--env-file` | str | `.env` file with default values for the options above | auto-discovered |
 | `--force-restart` | flag | Batch mode: ignore any existing checkpoint in the output directory and reprocess every file from scratch | False |
 | `--dump` | flag | Treat the input as a Crossref **dump** (`{"items":[...]}` JSON file, or a `.tar.gz` of such files) — each work is expanded to the matcher's input format and batch‑processed. Works with no references (no `reference-count` or no `reference` list — nothing to match) are not sent to the matcher: they are listed once in `works_without_references.tsv` (work, DOI, reference-count) and checkpointed as usual | False |
 | `--limit` | int | With `--dump`, process only the first N works (0 = all). Handy for a quick test on a huge dump | 0 |
@@ -484,6 +492,15 @@ uv run --with duckdb --with pyarrow python script/batch/match_bulk.py batches re
 | `--memory` | 20GB | DuckDB's memory limit. If a pass runs out of memory it is split in half and redone (same outcome: references are independent) |
 | `--threads` / `--processes` | 8 / 8 | DuckDB threads / processes computing the scores |
 | `--temp` | system temp | DuckDB's temporary files. **Two DuckDB jobs running at the same time need two folders** (a shared one corrupts the files) |
+| `--temp-max` | 100GB | Maximum space of DuckDB's temporary files |
+| `--threshold` | 26 | Acceptance threshold: a match from 0.9 × threshold points; without `--best-candidate` the early stop is at the first candidate reaching it, so each threshold needs its own run. The default `--min-candidate-score` becomes 0.9 × threshold |
+| `--top-candidates N` | 0 (off) | With `--best-candidate`: also write `<file>_candidates.csv` with the N best candidate works of each pass and their scores (used to measure a fallback to the next candidate when the best one is rejected). The matches do not change |
+| `--no-title-partial-ratio` | off | Title similarity without `partial_ratio`, as in the tool: removes matches to very short Meta titles such as "Re" or "Preface" (changes results) |
+| `--batch-size` / `--chunk` | 20,000 / 2,000 | JSON input only: references per batch; references per chunk of the scores handed to the processes |
+
+Two settings of the run on the dump are always on in `match_bulk.py`, while in the tool they are options
+(`--grobid-page`, `--skip-initial-surnames`): the starting page extracted by GROBID fills an empty one, and no
+author query is run when the surname is a bare initial. On 2,000 references of the dump they add one match.
 
 On the June 2026 dump, a batch of ~200,000 distinct references (~310,000
 occurrences) takes ~2,400 s with 16 threads and 16 processes.
@@ -590,11 +607,15 @@ to 4,724,025 and from 173,381 `to check` to 178,062.
 ## Experiments of the paper
 
 The folder [`experiments/`](experiments/README.md) holds the scripts and data behind the evaluation of the
-paper: the runs behind Tables 5-8 and the scripts that compute the tables, the random sample of 2,000
-references from the dump with the manual check of its matches, the check against the OpenCitations Index, the
-references that no matcher can link, and the runs at every threshold with and without `partial_ratio`. Its
-README says which script produces which table, under which conditions (commit of the tool, Meta 9.3.0 on a
-local QLever, GROBID 0.9.1), and how to regenerate each result.
+paper (revised version): the runs and scripts behind every table (Tables 3-9), the held-out experiment with its
+wrong matches divided by type, the two random samples of 2,000 references from the dump with the manual check
+of every match down to threshold 18, the check against the OpenCitations Index, the references that no matcher
+can link, the comparison of early stop and best candidate, the runs at every threshold with and without
+`partial_ratio`, and the five filtering rules against wrong matches below 24 points: `rules.py` (frozen before
+the second sample was drawn, and tested on it) and `apply_rules.py`, which applies them as a filter to the
+output of any run while their integration into the pipeline is under development. Its README says which script
+produces which table, under which conditions (commit of the tool, Meta 9.3.0 on a local QLever, GROBID 0.9.1),
+and how to regenerate each result.
 
 ---
 
@@ -867,8 +888,8 @@ ref_3,"Neural Networks in Medicine","Neural Networks in Medical Imaging",42,"10.
 References that didn't meet the threshold:
 
 ```csv
-reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,threshold_failed
-ref_2,2019,12,45,Doe,"Deep Learning Review",,,10.9999/dlr.2019,,12,12,N/A,N/A,No,Yes
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_2,2019,12,45,Doe,"Deep Learning Review",,,10.9999/dlr.2019,,12,12,N/A,N/A,No,,No,Yes,0
 ```
 
 ### 3. Statistics File

@@ -795,8 +795,11 @@ Each SPARQL query gets `--max-retries` attempts (3, the first included):
 | Timeout (`--timeout`) | Retries after 2 seconds, with the same timeout |
 | Network error, unreadable response, other HTTP status | Retries after 2^n seconds |
 
-A query that still fails is lost: the other queries of the reference go on, and the unmatched CSV counts it in
-`queries_failed`, so that the reference can be reprocessed. GROBID errors are logged, and the reference goes on
+A query that still fails with a timeout, a network error or an unreadable response is lost: the other queries of
+the reference go on, and the unmatched CSV counts it in `queries_failed`, so that the reference can be reprocessed.
+A query that still gets a 429 (rate limit) or a 5xx (server error) after all its attempts stops the whole reference:
+the error goes to `reference_matching_errors.log`, but the unmatched CSV shows the reference with no candidate and
+`queries_failed` at 0, so the CSV does not reveal it. GROBID errors are logged, and the reference goes on
 without GROBID's fields. An input file is read as UTF-8, UTF-8 with BOM, cp1252 or Latin-1, in this order; if none
 works, the file fails. In batch mode, after `--error-threshold` failed files (10) the run pauses for 5 minutes.
 

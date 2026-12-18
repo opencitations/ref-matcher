@@ -1,0 +1,7 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b6,2011,31,41,Chen,Improvement of sequential cluster analysis method for extracting turning point of time series (in Chinese with English abstract),,,,,,0,,,No,,No,Yes,0
+b11,2006,,,Geisser,,Modes of Parametric Statistical Inference,,,,,0,,,No,,No,Yes,0
+b14,2013,,,,,"Climate Change 2013: The Physical Science Basis, Contribution of Working Group I to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change",,,,,0,,,No,,No,Yes,0
+b20,1999,,,Kendall,,Kendall’s Advanced Theory of Statistics: Volume 2A-Classical Inference and the Linear Model (Kendall’s Library of Statistics),,,,,0,,,No,,No,Yes,0
+b30,2016,,,McCuen,,Modeling Hydrologic Change: Statistical Methods,,,,,0,,,No,,No,Yes,0
+b36,2006,,,Raghunath,,"Hydrology: principles, analysis and design",,,,,0,,,No,,No,Yes,0

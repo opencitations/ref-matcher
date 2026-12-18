@@ -1,0 +1,95 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,2014,5,927,T,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,1994,294,17,Corradini,Determination of lipolytic action in cheese,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_4,,,,,,,,,"Sampieri, R. H. (2019). Metodología de la investigación: las rutas cuantitativa, cualitativa y mixta. Interamericana. Obtenido de Gogle Books: http://187.191.86.244/rceis/registro/Metodolog%C3%ADa%20de%20la%20Investigaci% C3%B3n%20SAMPIERI.pdf",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,,,,,,,,,"O'Reilly (2008). “2008 Trucking Perspectives, “Inbound Logistics, 28(9), pp. 45-65.",11,11,N/A,N/A,No,,No,Yes,0
+ref_6,2017,,,Paukert,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,,33,18342,Kovalev,Optimal and practical algorithms for smooth and strongly convex decentralized optimization,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,2007,,356,Stein,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,1986,,,Imry,,,,,"Imry, Y.: In: Directions in condensed matter physics. Grinstein, G., Mazenko, G. (eds.). Singapore: World Scientific 1986",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,,,,Jinling,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_11,1937,3,171,Tüxen,,,,,"Tüxen, R. & Ellenberg, H., 1937 — Der systematische und der ökologische Gruppenwert. Mitt. flor-soziolog. Arbeitsgem. Niedersachen, Hannover, 3: 171–84.",12,12,N/A,N/A,No,,No,Yes,0
+ref_12,2001,14,65,Pecotic,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,,,,,,,,,"H. Zhu, P. Koniusz, Simple Spectral Graph Convolution, in: Proceedings of the 9th International Conference on Learning Representations, Virtual Event, Austria, 2021.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,1983,,,M.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,,,,,,,,,"Doosje,   E. Limits of mixture dilution in gas engines PhD. thesis Eindhoven University of Technology 2010",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,2021,42,150,tang,Study on detection method of weak series DC fault arc in PV power generation systems,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,1968,2,,Dorson,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,1985,,,Peckham,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,,,,,,,,,"L.D. Faddeev, N. Yu. Reshetikhin and L.A. Takhtajan, Quantization of Lie groups and Lie algebras, preprint LOMI E-14-87",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,,,,,,,,,KirichenkoMF KrakYV PolishchukAA. Kibernetika i Sistemnyj Analiz.2004;40(3):116‐129.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,1974,50,83,Becker,Silurian and Devonian Rocks in Indiana Southwest of the Cincinnati Arch,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_22,,,,,,,,,"Ellie Fogarty, ""Reference Column: Reference Questions: Who, What, Where, When, How, and Why?"" New Jersey Libraries 28 (Summer 1995): 19-21",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,,,,,,,,,"Dutfield G (2004) Intellectual property, biogenetic resources and traditional knowledge, intellectual property, biogenetic resources and traditional knowledge. Earthscan",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,,,,,,,,,"F.L. Litvin, Y. Zhang, J. Chen: Users Manual for Tooth Contact Analysis of Face-Milled Spiral Bevel Gears with Given Machine-Tool Settings. NASA CR-189093, 1991",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,2007,2,769,bulacu,Text-independent writer identification and verification on offline arabic handwriting,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_26,,,,,,,,,"Fox, K., Roney, K., & Hargrove, T. (2020). Examining teachers’ social emotional status: Effects of Covid-19 and technostress (Proceeding). Association for the Advancement of Computing in Education (AACE). https://www.learntechlib.org/primary/p/218189/",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,1999,14,1069,H,Frequent expression of inducible nitric oxide synthase in esophageal squamous cell carcinomas,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_28,2023,14,,Gao,"Daylily intercropping: effects on soil nutrients, enzyme activities, and microbial community structure",,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_29,,,,,,,,,"Fox, Daniel M. 1987. Physicians versus Lawyers: A Conflict of Culture. In AIDS and the Law: A Guide for the Public, ed. Harlon L. Dalton, Scott Burris, and the Yale AIDS Law Project. New Haven, CT: Yale University Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,2016,,,,"The interface theory of perception,",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,1967,31,1265,Saijo,,,,,"R. Saijo, Agric. Biol. Chem.31, 1265 (1967).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,1969,81,302,N.R.,Evidence that the spleen retains the youngest and hemostatically most effective platelets,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,2018,,,Dugan,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,2009,,,Burkard,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,,,,,,,,,Articles en ligne,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,2024,33,189,Fang,A Never-Ending U.S. China Solar Trade War? The Uyghur Forced Labor Prevention Act and International Trade Law,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_38,,,,,,,,,"Hayward, B. W., Grenfell, H. R., Sabaa, A. T., Neil, H. L., and Buzas, M. A.: Recent New Zealand deep-water benthic foraminifera: Taxonomy, ecologic distribution, biogeography, and use in paleoenvironmental assessment, GNS Science Monograph 26, NZ Geological Survey Paleontological Bulletin, 77, 371 pp., ISBN 978-0-478-19777-8, 2010.",11,11,N/A,N/A,No,,No,Yes,0
+ref_39,,,,,,,,,"Sirr Henry Charles, M. A. China and the Chinese: Their religion, character, customs and manufactures; the evils arising from the opium trade; with a glance at our religious, moral, political and commercial intercourse with the country. 2 vols. London: W. S. Orr, 1849.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_40,1960,,,,Excavations at Morgantina (Serra Orlando) 1959: Preliminary Report IV,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,,,,,,,,,"Bulut, T. (2007). Cumhuriyet’in bir gençlik projesi olarak Kızılay kampları (1936–1950) [Red Crescent camps as a youth project of the Republic (1936–1950)]. Çağdaş Türkiye Tarihi Araştırmaları Dergisi, 6(14), 103–135.",10,10,N/A,N/A,No,,No,Yes,0
+ref_42,,,,,,,,,"Хисамов Р.С. «Особенности геологического строения и разработки многопластовых нефтяных месторождений. - Казань: Изд-во «Мониторинг», 1996. -288с.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,2020,00,1,Tolche,"Groundwater potential mapping using geospatial techniques: a case study of Dhungeta-Ramis sub-basin, Ethiopia",,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_44,1992,7,1525,Kim,,,,,"Kim CM, Vogel J, Jay G, et al. The HIV tat gene transforms human keratinocytes. Oncogene 1992;7:1525–1529.",21,21,N/A,N/A,No,,No,Yes,0
+ref_45,1994,,,L.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,,,,,,,,,"Genet, N., Boerma, W., Kroneman, M., Hutchinson, A. & Saltman, R. B. (2012).Home care across Europe: Current structure and future challenges. World Health Organization. Regional Office for Europe. https://apps.who.int/iris/handle/10665/327948",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,1975,,,Ira,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_48,2015,23,251,Azami-Aghdash,,,,,"Azami-Aghdash S, Ebadifard Azar F, Rezapour A, Azami A, Rasi V, Klvany K. Patient safety culture in hospitals of Iran: a systematic review and meta-analysis. Med J Islam Repub Iran. 2015;23(29):251.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,1985,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,,,,,,,,,"Descloux, J., Stability of the Solutions of the Bidimensional Magnetic Shaping Problem in Absence of Surface Tension, Eur. J. Mech. B: Fluids, 10:513-526, 1991.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,,,,,,,,,"Farr D., (2008). Sustainable Urbanism. Urban Design with nature, New Jersey.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,2015,10,15,Plamen,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,1950,1,216,Th.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,2002,,,B.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,,,,,,,,,"Comper, ed. “The Lamentation of the Dying Creature,”. 138 (See note 15.)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,,,,Bredenoord,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,1999,,,Novokhatski,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,1862,,,March,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,,,,,,,,,"Olasky Marvin, Renewing American Compassion: How Compassion for the Needy can Turn Ordinary Citizens into Heroes, Washington, D.C.: Regnery Publishing, 1997.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,2006,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,1964,12,103,Harrigan,Pyridoxine-responsive anemia. Analysis of 62 cases,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,,,,,,,,,"11) K. Tasaka <I>et al.</I>, <I>JNDC Nuclear Data Library of Fission Products&mdash;Second Version&mdash;</I>, JAERI 1320, Japan Atomic Energy Research Institute (1990).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,2007,20,1,W,European position paper on rhinosinusitis and nasal polyps,,,,,8,8,N/A,N/A,No,,No,Yes,0
+ref_65,2016,,3844,defferrard,Convolutional neural networks on graphs with fast localized spectral filtering,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_66,,,,,,,,,"EEA: EMEP/EEA air pollutant emission inventory guidebook 2019 – Technical guidance to prepare national emission inventories, European Environment Agency, Publications Office, https://doi.org/10.2800/293657, 2019. a",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,,,,,,,,,“Chinese Google Engineer Faces Murder Trial for Allegedly Beating Wife to Death.” Global Times 21 Jan. 2024 www.globaltimes.cn/page/202401/1305786.shtml. Accessed 5 Dec. 2024.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,1997,,52,H.,,,,,"Gladwin, H., and W. G. Peacock. 1997. “Warning and evacuation: A night for hard houses.” In Hurricane Andrew: Ethnicity, gender and the sociology of disasters, 52–74. New York: Routledge.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,,,,,,,,,U.S. Department of Commerce Bureau of Economic Analysis Regional Economic Information System. Available at:http://www.bea.gov/bea/regional/reis/. Accessed February 18 2008.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,2013,,,Agency),,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,,16,135,강혜숙,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,1993,,357,Hopkin,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,2023,024,,Wen,The best practice for microbiome analysis using R,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_76,,,,,,,,,"Rakestraw PC: Pathology of the salivary glands and esophagus. In 8th Geneva Congress of Equine Medicine and Surgery, Geneva, Switzerland, 2003:38.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,1972,,,Feynman,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_79,1987,,,Laumen,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,2000,,,M.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,,,,,,,,,"Babych A.O. (1996). Kormovi i likarski roslyny v XX-XXI stolittiakh [Feed and medicinal plants in XX-XXI centuries]. Kyiv, Ahrarna nauka, 822 p. [in Ukrainian].",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,2003,,,F.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,1954,3,463,Zondek,,,,,"Zondek, B.: Cervical mucus arborization. Its use in the determination of corpus luteumfunction. Obstet. and Gynec. 3, 463 (1954).",11,11,N/A,N/A,No,,No,Yes,0
+ref_84,2001,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,2015,,,,"Introductory parts of this article are based on the dissertation: Grønlund, Louise",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,1957,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,,,,,,,,,"Joca, M.C., Leite, I.O., Pinheiro, D.A., Soares, A.K.A., Bezerra, F.A.F., Moraes, M.O., Moraes, M.E.A., 2002. Toxicologia clínica da solução nasal – Sinustrat (Luffa operculata). 34º Cong. Bras. de Farmacol. e Terap. Exper. – SBFTE, 09.027. https://sbfte.org.br/congressos-anteriores/congresso-2002/.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,,,,,,,,,"Setiawan, A., & Sukma, R. P. (2023). KEPUASAN MELALUI KEPUTUSAN PEMBELIAN DI LTG BY. 10(2), 1–18.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,,,,,,,,,"Mirtsching, Alexander: Ausbau des Dnepr und des Don. In: Deutsche Gesellschaft für Osteuropakunde (Hg.): Osteuropa. Stuttgart 1964, S. 277–278.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_91,,,,,,,,,"Poggio B., (2004) Mi racconti una storia? Il metodo narrativo nelle scienze sociali, Carocci, Roma",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,1980,,,V.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_93,2004,,,C.J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,1989,123,45,Fellows,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_95,2005,18,39,Odell,Motivating the masses,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_96,,,,,,,,,"A. Antreasyan and W.T. Tsang, Appl. Phys. Letters, to be published.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_97,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,1992,,,Gordon,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,2002,22,3,Wyne,,,,,Wyne AH (2002) Dental management of mentally retarded patients. Pakistan Oral Dent J 22:3–8,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,2022,1,14,Qiao,,,,,"Qiao B, Zhao GT, Shen SH (2022) Can digital inclusive finance promote green innovation of enterprises. South Financ 1:14–27",16,16,N/A,N/A,No,,No,Yes,0

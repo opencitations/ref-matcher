@@ -1,0 +1,96 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,2011,,gkr1029,Cherry,Saccharomyces Genome Database: the genomics resource of budding yeast,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_2,,,,,,,,,"Bond, D. F. (ed.) 1965 The Spectator, 5 vols., Oxford.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,2006,40,261,Braucher,Contracting Out of Article 2 Using a “License” Label: A Strategy That Should Not Work for Software Products,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,,,,,,,,,"StataCorp. Stata Statistical Software: Release 17. College Station, TX: StataCorp LLC; 2021. Available From: https://www.stata.com/. Accessed April 9, 2022.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,,,,,,,,,"Wettstein, R. Die naturwissenschaftlichen Forschungsinstitute in Österreich. In Brauer et al. (1930).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,,,,,,,,,США намеренно провоцируют кризис на европейском континенте. URL: https://inosmi.ru/20240503/krizis-268767979.html.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,1941,23,75,Götz,,,,,"Br. Götz, Wein und Rebe23, 75 (1941).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,1968,,,Clausewitcz,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,,,,,,,,,"BrunoA. R. “Electrospray Thrusters in Chemical-Electric Multimode Propulsion for Small Satellites,” Ph.D. Dissertation, Dept. of Aeronautics and Astronautics, Massachusetts Inst. of Technology, Cambridge, MA, 2025, https://hdl.handle.net/1721.1/158790.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,,,,,,,,,"Honcoop, Martin (1998). Dynamic Excursions on Weak Islands. Ph.D. dissertation, University of Leiden, Leiden.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,2018,59,79,Yamasaki,Three new species of Echinoderidae (Kinorhyncha: cyclorhagida) from two seamounts and the adjacent deep-sea floor in the Northeast Atlantic Ocean,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_13,2001,17,16,Campbell,"Aspects of roost selection by microchiropteran bats in Bundjalung National Park, north-eastern NSW.",,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_14,1992,,371,James,,,,,"R. L. James and J. A. C. Weideman,Pseudospectral methods for the Benjamin-Ono equation, in Advances in Computer Methods for Partial Differential Equations VII, R. Vichnevetsky, D. Knight, and G. Richter (eds.), IMACS, Brunswick N.J., 1992, pp. 371–377.",16,16,N/A,N/A,No,,No,Yes,0
+ref_15,1996,2,55,S.,Impact of measures of afforestation with engineering preparation to strengthening rainfall infiltration and reducing sediment (in Chinese),,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,2024,2405,,Shaikovski,Prism: A multi-modal generative foundation model for slide-level histopathology,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_17,,,,,,,,,"HARDING, Sandra. Whose Science/Whose Knowledge?.Milton Keynes: Open University Press, 1991.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,2000,,248,Ruiter,The production of gesture and speech,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,,,,,,,,,"Aftab, T., and Naeem, M. (2022). Emerging Plant Growth Regulators in Agriculture, Academic Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,2019,,,Rafique,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,1940,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,2001,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,2009,,,O’Dwyer,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,2003,,,hartley,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,,,,(2009),,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,,,,,,,,,"Academic Research Using NI LabVIEW, 
+                  
+                    http://zone.ni.com/devzone/cda/tut/p/id/7429",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,1998,,,,The wisdom of repugnance: Why we should ban the cloning of humans.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,,,,,,,,,"Wang, C., Liu, Z.: Graph representation learning by ensemble aggregating subgraphs via mutual information maximization. arXiv preprint arXiv:2103.13125 (2021)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,,,,,,,,,"V. Barrile, G. Bilotta, D. Lamari, and G. M. Meduri, “Comparison between techniques for generating 3D models of cultural heritage,” Recent Adv. Mech. Mechatronics Civil, Chem. Ind. Eng. Math. Comput. Sci. Eng. Ser., vol. 49, pp. 140–145, 2015.",7,7,N/A,N/A,No,,No,Yes,0
+ref_31,1987,,,A.Schön,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,2013,,,Oncology,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,,,,,,,,,The Carnegie Mellon University History. http://www.cmu.edu/about/history . Retrieved 25 Nov 2015,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,1962,,,A.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,2006,11,10,Mark,Computer-assisted photographic documentation of rock art,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_36,,,,,,,,,"M.J. Frisch, M. Head-Gordon, H.B. Schlegel, K. Raghavachari, J.B. Foresman, J.S. Binkley, C. Gonzalez, D.J. DeFrees, D.J. Fox, R.A. Whiteside, R. Seeger, C.F. Melius, J. Baker, R. Martin, L.R. Kahn, J.J.P. Stewart, E.M. Fluder, S. Topiol and J.A. Pople, GAUSSIAN 90 (development version, revision D), Gaussian Inc., Pittsburgh, PA 15213",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,,,,,,,,,"Lewis Sarah. 2020. “Where Are the Photos of People Dying of COVID?” The New York Times, May 1. https://www.nytimes.com/2020/05/01/opinion/coronavirus-photography.html.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_38,2012,30,314,Butler,Identification and management of childhood hearing loss,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_39,1989,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_40,1996,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,,,,,,,,,"Cetin, M. (2001). Feature-Enhanced Synthetic Aperture Radar Imaging. [Ph.D. Thesis, Boston University].",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,,,,,,,,,"Jinggu County Government (2021, June 03). Government Information for Public, Available online: http://jinggu.gov.cn/xxgk/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1800.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,1983,,,Clark-Walker,,,,,"Clark-Walker GD (1983) In: Cavalier-Smith T (ed) DNA and evolution: natural selection and genome size. J Wiley and Sons, Sussex (in press)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,1992,83,618,Th,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,2017,9,e962,Patel,,,,,Patel J et al (2017) Clinical and radiological outcome of arthrocentesis followed by autologous blood injection for treatment of chronic recurrent temporomandibular joint dislocation. J Clin Exp Dent 9(8):e962–e969,17,17,N/A,N/A,No,,No,Yes,0
+ref_46,2013,,95,M.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,1984,,,TM,,,,,"Harrison TM, Watson EB (1984) The behavior of apatite during crustal anatexis. equilibrium and",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_48,2013,,,G,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,1979,,227,,,,,,"Pratt WB, Rudden RW (eds): The Anticancer Drugs. Oxford University Press, New York 227, 1979.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,,,,,,,,,"Ebd., 129f.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,,,,,,,,,Xu W. Mauch K. Martel S.: ‘An assessment of distributed generation islanding detection methods and issues for Canada’.CANMET Energy Technology Centre Varennes July2004,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,2024,21,,Yadalam,Advanced machine learning for estimating vascular occlusion percentage in patients with ischemic heart disease and periodontitis,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_53,1955,72,1,Erkamo,,,,,"Erkamo, V.: (2) Acta Soc. Faun, et Fl. fenn. 72, 1–6 (1955).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,1971,,,Metcalfe,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,,,,,,,,,"Мэсси Г., Бархоп Е. Электронные и ионные столкновения. М.: МИР, 1958, 605 с.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,2005,,,,Deoxyribonucleic acid microarray analyses of gene expression pattern in the arcuate nucleus/ventromedial nucleus of hypothalamus during lactation.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,1993,,50,Chester,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,2009,,448,Bonn,Ecosystem services: a news rationale for conservation of upland environments,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,2010,13,336,Matsamura,Relationship between species richness and spatial and temporal distance from seed source in semi‐natural grassland,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,2019,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,2015,,,Commerce,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,,,,,,,,,"Ellis DL (2003) Conductivity of GRCop-42 alloy enhanced. NASA Glenn research center, research & technology 20050192166:16. https://ntrs.nasa.gov/citations/20050192166",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,2004,10,143,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,1982,72,705,Day,Three dimensional finite difference simulation of fault dynamics: Rectangular faults with fixed rupture velocity,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_65,2021,1,20,Brindred,Estimation of sensor bias fault in adaptive control of power system,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_66,,,,,,,,,"Alberts B., Johnson A., Lewis J., Morgan D., Raff M., Roberts K., & Walter, P. (2015). Molecular biology of the cell (6th ed.). Garland Science and Taylor & Francis.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,1971,,,Zeldovich,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,1958,,105,Enneccerus-Lehmann,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,,,,,,,,,"Lehmann, Christian. 1982. ‘Universal and typological aspects of agreement’, in Hansjakob Seiler & Franz J. Stachowiak (eds), Apprehension: Das sprachliche Erfassen von Gegenständen. Teil II: Die Techniken und ihr Zusammenhang in Einzelsprachen [Apprehension: The linguistic representation of objects. Part II: The techniques and their relation in individual languages]. Tübingen: Narr, 201–67.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,1929,39,1101,Engelmann,Ein fall von osteopathia hyperostotica (scleroticans) multiplex infantilis,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,,14,363,남기민,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,1995,,,commission,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,,,,,,,,,"Association of PeriOperative Registered Nurses 2008 Recommended practices for preoperative patient skin antisepsis, perioperative standards and recommended practices Available from: www.aorn.org",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_76,2023,77138,,Pf,"Reporting Requirements for All Filers and Large Private Fund Advisers, 88 Fed",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,2000,2,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,2005,,179,Horn,,,,,"Horn, L. 2005. Airport ’86 Revisited: Toward a Unified Indefinite Any. In Reference and Quantification: The Partee Effect, ed. G. Carlson, and F.J. Pelletier, 179–205. Stanford: CSLI.",16,16,N/A,N/A,No,,No,Yes,0
+ref_79,2010,,,dickson,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,,,,,,,,,"Socas-Navarro, H. 2001, in Advanced Solar Polarimetry – Theory, Observation, and Instrumentation, ed. Sigwarth, ASPCS, 236, 487",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,1991,,,M.Sanders,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,,,,,,,,,"Clapham S, Holloway A. Palliative care outcomes collaboration clinical manual 2016. Australian Health Services Research Institute (AHSRI), University of Wollongong, NSW. [accessed 2019 Nov]. https://ahsri.uow.edu.au/content/groups/public/@web/@chsd/@pcoc/documents/doc/uow129133.pdf.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,1932,16,1077,D.,Xanthoma of breast,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,2018,,,,"Attachment disruptions, reparative processes, and psychopathology: Theoretical and clinical implications.",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,1984,,39,Y.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,1944,317,246,Fassbender,,,,,"Fassbender, W.: Biochem. Z.,317, 246 (1944).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,1924,128,369,König,,,,,"König, E. und Hans Rauch: Zur Histologie und Ätiologie der Köhlerschen Metatarsalerkrankung. Arch. f. klin. Chirurg. Bd. 128. S. 369. 1924.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_90,2006,,,E.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,1989,,,mendel,A Compendium of new theoretical results associated with using higher order statistics in signal processing and system theory,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_93,1977,,,T.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,2016,13,1137,Uys,,,,,"Uys, M., & Holtzhausen, M. (2016). Factors that have an impact on the future of trade unions in South Africa. Journal of Contemporary Management DHET, 13, 1137–1184.",11,11,N/A,N/A,No,,No,Yes,0
+ref_95,2008,,,Protect,,,,,"Global Centre for the Responsibility to Protect (2008) ‘The Georgia-Russia Crisis and the Responsibility to Protect: Background Note’, New York: August 19. http://globalr2p.org /media/pdf/GeorgiaRussia.pdf (accessed July 1, 2010).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_96,2020,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_97,1936,,,Kolman,,,,,"A. Kolman, Predmet i metod sovremennoj matematiky, Moskva 1936.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,,,,,,,,,"M.J. Daigle, A qualitative event-based approach to fault diagnosis of hybrid systems. PhD thesis, Vanderbilt University, 2008",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,,,,Kohler,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,,,,,,,,,"———— . “La construction de la Tente (Exod 36–40) dans le Monacensis de la plus ancience version latine: l’autel d’or et Hébraux 9,4.” Pages 62–76 in L’enfance de la Bible hébraϯque. L’histoire du texte de l’Ancien Testament à la lumière des recherches récentes. Edited. by A. Schenker. Le Monde de la Bible 54. Geneva: Labor & Fides, 2005.",N/A,N/A,N/A,N/A,No,,No,No,0

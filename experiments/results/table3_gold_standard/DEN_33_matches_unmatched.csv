@@ -1,0 +1,9 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b1,2009,24,118,Brodala,Flapless surgery and its effect on dental implant outcomes,,,,,,0,,,No,,No,Yes,0
+b4,2009,24,186,Chen,Clinical and esthetic outcomes of implants placed in postextraction sites,,,,,15,15,,15,No,,No,Yes,0
+b13,2014,11,489,Herekar,The influence of thread geometry on biomechanical load transfer to bone: A finite element analysis comparing two implant thread designs,,,,,,0,,,No,,No,Yes,0
+b15,2013,32,124,Jones,"Accurate implant placement. Digital scanning and use of tooth‐guided, tooth‐supported surgical guides",,,,,,0,,,No,,No,Yes,0
+b18,2013,44,149,Malo,Clinical outcomes in the presence and absence of keratinized mucosa in mandibular guided implant surgeries: A pilot study with a proposal for the modification of the technique,,,,,15,15,,7,No,,No,Yes,0
+b21,2014,17,101,Reich,"Options in virtual 3d, optical‐impression‐based planning of dental implants",,,,,16,16,,,No,,No,Yes,0
+b24,2014,34,s59,Testori,Evaluation of accuracy and precision of a new guided surgery system: A multicenter clinical study,,,,,,0,,,No,,No,Yes,0
+b26,2008,19,66,Van de Velde,A model study on flapless implant placement by clinicians with a different experience level in implant surgery,,,,,21,21,,21,No,,No,Yes,0

@@ -1,0 +1,24 @@
+#1 sample_0000/ref_43 score 18 year_author_page (rank 2 of 5; fallback 18, fallback 20)
+  FIELDS: {"author": "F Yang", "year": "2007", "journal-title": "J. Mater. Sci.", "volume": "18", "first-page": "191"}
+  TEXT: F. Yang and J.C.M. Li, J. Mater. Sci. 18, 191 (2007).
+  META: Deformation Behavior Of Tin And Some Tin Alloys | Yang, Fuqian; Li, J. C. M. | 2006-10-13 | Journal Of Materials Science: Materials In Electronics | v.18 p.191-210 | journal article | 10.1007/s10854-006-9016-4
+  rejected: 19 Measurement Of Gas Holdup Profiles In A Gas Liquid Cocurrent Bubble Column Using Electrica | journal article | rules V [wrong]
+
+#2 sample_0005/ref_40 score 19 year_author_page (rank 2 of 5; fallback 18, fallback 20)
+  FIELDS: {"author": "S-D Kim", "year": "2011", "journal-title": "Mater. Sci. Appl.", "volume": "02", "first-page": "1"}
+  TEXT: S.-D. Kim, Mater. Sci. Appl. 02, 1–5 (2011)
+  META: Crystallinity, Microstructure And Mechanical Strength Of Yttria-Stabilized Tetragonal Zirconia Ceramics For Optical Ferrule | Kim, Sung-Dai; Hwang, Kyu-Seog | 2011 | Materials Sciences And Applications | v.02 p.1-5 | journal article | 10.4236/msa.2011.21001
+  rejected: 19 Imf Policy Advice To Emerging Market Economies During The 2008–2009 Crisis: New Fund Or Ne | journal article | rules V [wrong]
+
+#3 sample_0007/ref_21 score 21 author_title (rank 2 of 5; fallback 18, fallback 20, fallback 22)
+  FIELDS: {"author": "Herbert Spencer", "year": "1870", "volume-title": "The Principles of Psychology"}
+  TEXT: Spencer, Herbert. 1870. The Principles of Psychology, vol. 1. London: Williams.
+  META: The Principles Of Psychology, Vol II-2. | Spencer, Herbert | 1897 |  | v. p. | book | 10.1037/12411-000
+  rejected: 22 The Principles Of Psychology, Vol 1 (2Nd Ed.). | book | rules B [correct]
+
+#4 sample_0014/ref_72 score 21 author_title (rank 2 of 5; fallback 18, fallback 20, fallback 22)
+  FIELDS: {"author": "H. Meffert", "year": "2009", "volume-title": "Dienstleistungsmarketing"}
+  TEXT: Meffert, H.& Bruhn, M. (2009).Dienstleistungsmarketing(6. Aufl.). Wiesbaden: Gabler.
+  META: Dienstleistungsmarketing: Grundlagen -Konzepte -Methoden | Meffert, H; Bruhn, M | 2008 |  | v. p. |  | no DOI
+  rejected: 21 Handbuch Dienstleistungsmarketing: Planung -Umsetzung -Kon- Trolle | book | rules BC [wrong]
+

@@ -1,0 +1,4 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,,,,,,,,,,,0,,,No,,No,Yes,0
+b6,1996,43,191,Kirschner,Using mathematics to understand HIV immune dynamics,,,,,11,11,,,No,,No,Yes,0
+b30,2016,13,,Alqudah,Stability of a modified mathematical model of AIDS epidemic can stem cells offer a new hope of cure for HIV1?,,,,,,0,,,No,,No,Yes,0

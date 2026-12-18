@@ -1,0 +1,7 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b8,2013,,8:e84054,Chung,Neuroanatomical heterogeneity of essential tremor according to propranolol response,,,,,22,22,,21,No,,No,Yes,0
+b12,2000,54,S14,Deuschl,The pathophysiology of essential tremor,,,,,21,21,,21,No,,No,Yes,0
+b34,1973,18,69,Llinas,The olivo-cerebellar system: functional properties as revealed by harmaline-induced tremor,,,,,,0,,,No,,No,Yes,0
+b45,2009,26,1098,Nguyen,Micro-drive array for chronic in vivo recording: tetrode assembly,,,,,22,22,,21,No,,No,Yes,0
+b47,1998,,,Paxinos,,The Rat Brain in Stereotaxic Coordinates,,,,,0,,,No,,No,Yes,0
+b54,2001,,,Sherman,,Exploring the Thalamus and Its Role in Cortical Function,,,,,0,,,No,,No,Yes,0

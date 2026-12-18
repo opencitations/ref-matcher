@@ -1,0 +1,25 @@
+Output of unmatchable.py on the batches of the June 2026 Crossref dump (the batches written by script/batch/prepare_dump.py), 30 November 2026.
+The first line (totals) was not saved; the percentages give about 779.4 million occurrences, i.e. the whole dump
+(779,472,572 references without a DOI).
+
+group               distinct       %     occurrences       %
+empty                     13   0.00%      10,287,560   1.32%
+year only             24,149   0.01%      28,590,138   3.67%
+unmatchable        3,546,649   0.76%      47,939,042   6.15%
+
+The 15 most repeated references (occurrences | year | author | title | volume title | journal | text):
+    8,656,434 |  |  |  |  |  |
+    2,032,631 | 0 |  |  |  |  |
+    1,631,012 |  |  |  |  |  |
+      705,116 | 2013 |  |  |  |  |
+      668,994 | 2011 |  |  |  |  |
+      663,885 | 2010 |  |  |  |  |
+      659,044 | 2012 |  |  |  |  |
+      654,032 | 2017 |  |  |  |  |
+      653,909 | 2009 |  |  |  |  |
+      653,267 | 2015 |  |  |  |  |
+      645,791 | 2014 |  |  |  |  |
+      644,915 | 2007 |  |  |  |  |
+      644,506 | 2016 |  |  |  |  |
+      633,889 | 2006 |  |  |  |  |
+      632,828 | 2018 |  |  |  |  |

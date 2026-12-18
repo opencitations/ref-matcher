@@ -1,0 +1,38 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2016,313,219,Li,,,J. Hazard. Mater.,,,22,22,,21,No,,No,Yes,0
+b1,2019,242,312,Bafaqeer,,,Appl. Catal.,,,16,16,,,No,,No,Yes,0
+b2,2018,462,760,Wang,,,Appl. Surf. Sci.,,,22,22,,21,No,,No,Yes,0
+b4,2018,8,11863,Zhao,,,ACS Catal.,,,23,23,,17,No,,No,Yes,0
+b5,1972,238,37,Fujishima,,,Nature,,,22,22,,21,No,,No,Yes,0
+b6,2019,48,3486,Lei,,,Dalton Trans.,,,19,19,,,No,,No,Yes,0
+b7,2013,5,759,Foo,,,Nanoscale,,,21,21,,21,No,,No,Yes,0
+b8,2017,19,19279,Uddin,,,Phys. Chem. Chem. Phys.,,,19,19,,,No,,No,Yes,0
+b9,2019,44,13022,Patil,,,Int. J. Hydrogen Energy,,,19,19,,,No,,No,Yes,0
+b11,2018,6,11606,Yuan,,,J. Mater. Chem. A,,,21,21,,21,No,,No,Yes,0
+b12,2019,236,171,Wei,,,Mater. Lett.,,,21,21,,21,No,,No,Yes,0
+b13,2017,46,15769,Song,,,Dalton Trans.,,,19,19,,,No,,No,Yes,0
+b14,2019,9,8557,Abhilash,,,RSC Adv.,,,12,12,,,No,,No,Yes,0
+b16,2015,44,14532,Sun,,,Dalton Trans.,,,19,19,,,No,,No,Yes,0
+b17,2018,28,15,Wei,,,J. CO2 Util.,,,,0,,,No,,No,Yes,0
+b20,2018,633,546,Xu,,,Sci. Total Environ.,,,21,21,,21,No,,No,Yes,0
+b21,2018,13,33,Wang,,,Nanoscale Res. Lett.,,,20,20,,,No,,No,Yes,0
+b22,2015,3,2741,Bai,,,J. Mater. Chem. A,,,19,19,,,No,,No,Yes,0
+b23,2015,3,7375,Zhao,,,J. Mater. Chem. A,,,19,19,,,No,,No,Yes,0
+b24,2018,47,15382,Wang,,,Dalton Trans.,,,22,22,,21,No,,No,Yes,0
+b25,2017,8,5261,Zhang,,,Chem. Sci.,,,21,21,,21,No,,No,Yes,0
+b26,2013,42,6593,Li,,,Chem. Soc. Rev.,,,19,19,,,No,,No,Yes,0
+b27,2015,17,13929,Fina,,,Phys. Chem. Chem. Phys.,,,19,19,,,No,,No,Yes,0
+b28,2016,18,19457,Cao,,,Phys. Chem. Chem. Phys.,,,19,19,,,No,,No,Yes,0
+b29,2016,8,20667,Luo,,,ACS Appl. Mater. Interfaces,,,21,21,,,No,,No,Yes,0
+b30,2019,11,25844,Yao,,,ACS Appl. Mater. Interfaces,,,19,19,,,No,,No,Yes,0
+b31,2018,531,119,Sun,,,J. Colloid Interface Sci.,,,21,21,,21,No,,No,Yes,0
+b33,2018,53,774,Wang,,,J. Mater. Sci.,,,21,21,,21,No,,No,Yes,0
+b34,2015,3,13884,Luo,,,J. Mater. Chem. A,,,19,19,,,No,,No,Yes,0
+b36,2013,4,2500,Li,,,Nat. Commun.,,,23,23,,,No,,No,Yes,0
+b37,2017,5,20631,Li,,,J. Mater. Chem. A,,,21,21,,21,No,,No,Yes,0
+b38,2017,202,430,Fu,,,"Appl. Catal., B",,,16,16,,,No,,No,Yes,0
+b41,2016,7,12165,Lau,,,Nat. Commun.,,,20,20,,,No,,No,Yes,0
+b42,2018,20,11405,An,,,Phys. Chem. Chem. Phys.,,,19,19,,,No,,No,Yes,0
+b43,2019,12,2029,Xing,,,ChemSusChem,,,21,21,,21,No,,No,Yes,0
+b45,2014,50,15255,Shiraishi,,,Chem. Commun.,,,19,19,,,No,,No,Yes,0
+b46,2012,100,223903,Berr,,,Appl. Phys. Lett.,,,19,19,,,No,,No,Yes,0

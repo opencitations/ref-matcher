@@ -1,0 +1,6 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b18,1989,31,,Hobbsg,Dispersed growth of Streptomyces in liquid culture,,,,,,0,,,No,,No,Yes,0
+b20,2000,,,Kieser,,Practical Streptomyces genetics. John Innes Foundation,,,,,0,,,No,,No,Yes,0
+b25,2008,275,146,Kim,Characterization of heterogeneous LSU rRNA profiles in Streptomyces coelicolor under different growth stages and conditions,,,,,22,22,,21,No,,No,Yes,0
+b29,2007,17,1708,Kim,Heterogeneous rRNA molecules encoded by Streptomyces coelicolor M145 genome are all expressed and assembled into ribosomes,,,,,16,16,,,No,,No,Yes,0
+b38,1996,161,91,Ueda,The aerial mycelium-defective phenotype of Streptomyces griseus resulting from A-factor deficiency is suppressed by a Ser/Thr kinase of S. coeli- color A3(2),,,,,16,16,,,No,,No,Yes,0

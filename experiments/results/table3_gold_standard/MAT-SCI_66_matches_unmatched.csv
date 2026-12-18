@@ -1,0 +1,8 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b2,2015,,79,Cesàrio,Lignocellulosic hydrolysates for the production of polyhydroxyalkanoates,,,,,,0,,,No,,No,Yes,0
+b5,2008,,115,Clements,The lignocellulosic biorefinery—a strategy for returning to a sustainable source of fuels and industrial organic chemicals,,,,,16,16,,,No,,No,Yes,0
+b8,,,,,,Bioplastics market data,,,,,0,,,No,,No,Yes,0
+b18,2017,,,Lehninger,,Lehninger principles of biochemistry,,,,,0,,,No,,No,Yes,0
+b19,2015,,,Mao,FPInnovations’ TMP-bio for lignocel- lulosic biomass: current state and scaling up,,,,,,0,,,No,,No,Yes,0
+b23,1999,,,Sjöström,,"Analytical methods in wood chemistry, pulping, and papermaking",,,,,0,,,No,,No,Yes,0
+b24,2013,,,Wafa Al Dajani,,Fermentation of TMP-bio process sugar hydrolysate to produce lactic acid,,,,,0,,,No,,No,Yes,0

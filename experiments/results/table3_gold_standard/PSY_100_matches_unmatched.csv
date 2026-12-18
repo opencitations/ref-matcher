@@ -1,0 +1,8 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2013,,,,,Diagnostic and statistical manual of mental disorders (DSM-5®),,,,,0,,,No,,No,Yes,0
+b9,2016,10,346,Billeci,The Broad Autism (Endo)Phenotype: Neurostructural and Neurofunctional Correlates in Parents of Individuals with Autism Spectrum Disorders,,,,,22,22,,21,No,,No,Yes,0
+b14,2011,2011,545901,Gerdts,The Broader Autism Phenotype and Its Implications on the Etiology and Treatment of Autism Spectrum Disorders,,,,,22,22,,21,No,,No,Yes,0
+b15,2005,2,8,Goldenfeld,"Empathizing and systemizing in males, females, and autism",,,,,21,21,,21,No,,No,Yes,0
+b25,2012,,,Lord,,Autism diagnostic observation schedule,,,,,0,,,No,,No,Yes,0
+b33,1991,,,Wechsler,,WISC-III: Wechsler intelligence scale for children: Manual,,,,,0,,,No,,No,Yes,0
+b34,2002,,,Wechsler,,The Wechsler preschool and primary scale of intelligence,,,,,0,,,No,,No,Yes,0

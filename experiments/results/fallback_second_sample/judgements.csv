@@ -1,0 +1,5 @@
+n,file,reference_id,meta_id,score,query_type,matched_doi,where,judgement,note
+1,sample_0000,ref_43,https://w3id.org/oc/meta/br/06230661515,18.0,year_author_page,10.1007/s10854-006-9016-4,fallback 18 fallback 20,correct,"right article (J Mater Sci: Mater Electron, online 2006, volume 18 of 2007)"
+2,sample_0005,ref_40,https://w3id.org/oc/meta/br/061901278930,19.0,year_author_page,10.4236/msa.2011.21001,fallback 18 fallback 20,correct,right article
+3,sample_0007,ref_21,https://w3id.org/oc/meta/br/061203018790,21.0,author_title,10.1037/12411-000,fallback 18 fallback 20 fallback 22,wrong,"volume II of the work, the reference cites volume 1"
+4,sample_0014,ref_72,https://w3id.org/oc/meta/br/06019675680,21.0,author_title,,fallback 18 fallback 20 fallback 22,related_record,"6th edition of 2009, matched to a record of 2008 without DOI (probably the same edition)"

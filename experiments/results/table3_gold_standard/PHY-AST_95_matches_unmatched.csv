@@ -1,0 +1,4 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2016,,,Nolte,,Ultrashort Pulse Laser Technology,,,,,0,,,No,,No,Yes,0
+b5,2016,ATu4A.5,,Negel,Second Generation Thin-Disk Multipass Amplifier Delivering Picosecond Pulses with 2 kW of Average Output Power,,,,,22,22,,21,No,,No,Yes,0
+b25,2016,9726,972615,Schad,Recent development of disk lasers at TRUMPF,,,,,22,22,,21,No,,No,Yes,0

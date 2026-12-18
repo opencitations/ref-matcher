@@ -1,0 +1,48 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b1,2012,,,Baccini,,"Metabolism of the Anthroposhpere: Analysis, evaluation, design",,,,,0,,,No,,No,Yes,0
+b2,2015,,,,,Assessment of separate collection schemes in the 28 capitals of the EU,,,,,0,,,No,,No,Yes,0
+b4,2004,,,Boyer,,Théorie de la régulation: 1. Les fondamentaux,,,,,0,,,No,,No,Yes,0
+b6,2013,,,Buclet,,Municipal waste management in Europe: A comparative study in building regimes,,,,,0,,,No,,No,Yes,0
+b9,2017,,,,,"Afvalproductie en wijze van verwerking, 1985–2014",,,,,0,,,No,,No,Yes,0
+b10,2018,,,,,Wasted: Approaches to circular city making,,,,,0,,,No,,No,Yes,0
+b15,2019,,,,,Klimaatakkord - Draft,,,,,0,,,No,,No,Yes,0
+b16,2017,,,,,Study on the review of the list of critical raw materials critical raw materials factsheets,,,,,0,,,No,,No,Yes,0
+b17,2018,,,,,Report on critical raw materials and the circular economy,,,,,0,,,No,,No,Yes,0
+b18,2013,,,,,"Towards the circular economy, economic and business rationale for accelerated transition",,,,,0,,,No,,No,Yes,0
+b19,2015,,,,,Why the circular economy matters. Delivering the Circular Economy: A Toolkit for Policymakers,,,,,0,,,No,,No,Yes,0
+b20,2017,,,,,Full circle: cities and circular economy,,,,,0,,,No,,No,Yes,0
+b21,2003,,25,Frow,"Invidious distinction: Waste, difference, and classy stuff",,,,,,0,,,No,,No,Yes,0
+b23,,,,Ganzevles,,Evaluatie Green Deals circulaire economie,,,,,0,,,No,,No,Yes,0
+b28,2014,,,Girardet,,Creating regenerative cities,,,,,0,,,No,,No,Yes,0
+b29,2001,,,Graham,,Splintering urbanism,,,,,0,,,No,,No,Yes,0
+b32,2018,,,Harvey,,"Marx, capital, and the madness of economic Reason",,,,,0,,,No,,No,Yes,0
+b33,2008,,,Hesse,,The city as a terminal: The urban context of logistics and freight transport,,,,,0,,,No,,No,Yes,0
+b38,1996,,,Jackson,,"Material concerns: Pollution, profit and the quality of life",,,,,0,,,No,,No,Yes,0
+b39,1969,,,Jacobs,,The economy of cities,,,,,0,,,No,,No,Yes,0
+b43,2014,,,van Koophandel,,Logistieke Monitor Regionale Benchmark 1e kwartaal 2014,,,,,0,,,No,,No,Yes,0
+b45,2016,,,Lacy,,Waste to wealth: The circular economy advantage,,,,,0,,,No,,No,Yes,0
+b46,2016,,,,,"Global garbage: Urban imaginaries of waste, excess, and abandonment",,,,,0,,,No,,No,Yes,0
+b47,1996,,,Lyle,,Regenerative design for sustainable development,,,,,0,,,No,,No,Yes,0
+b51,2010,,,McDonough,,Cradle to cradle: Remaking the way We make Things,,,,,0,,,No,,No,Yes,0
+b52,2011,,,,,"Meer waarde uit afval, note to the Parliament",,,,,0,,,No,,No,Yes,0
+b53,2014,,,,,Landlijk Afvalbeheerplan 2,,,,,0,,,No,,No,Yes,0
+b54,2016,,,,,Netherlands Circulair in 2050,,,,,0,,,No,,No,Yes,0
+b55,2017,,,,,Landlijk Afvalbeheerplan 3,,,,,0,,,No,,No,Yes,0
+b56,2014,,,Morozov,Making it: Pick up a spot welder and join the revolution,,,,,,0,,,No,,No,Yes,0
+b57,2014,,,,,Towards the Amsterdam Circular Economy,,,,,0,,,No,,No,Yes,0
+b58,2014,,,,,De circulaire metropool Amsterdam 2014-2018,,,,,0,,,No,,No,Yes,0
+b59,2015,,,,,Amsterdamse Ambachtseconomie 2010-2014,,,,,0,,,No,,No,Yes,0
+b60,2016,,,,,Circular Amsterdam,,,,,0,,,No,,No,Yes,0
+b61,2017,,,,,Roadmap Circulaire Gronduitgifte,,,,,0,,,No,,No,Yes,0
+b63,2000,,,,,Competition in local services: Solid waste management,,,,,0,,,No,,No,Yes,0
+b64,1999,,,Pauli,,Upcycling,,,,,0,,,No,,No,Yes,0
+b66,2015,,,,,"Visie 2030: Port of Amsterdam, Port of Partnerships",,,,,0,,,No,,No,Yes,0
+b68,2017,,,Ranta,"Exploring institutional drivers and barriers of the circular economy: A cross-regional comparison of China, the US, and Europe",,,,,,0,,,No,,No,Yes,0
+b69,2017,,,Raworth,,Doughnut economics: Seven ways to think like a 21st-century economist,,,,,0,,,No,,No,Yes,0
+b70,2017,,,Reike,The circular economy: New or Refurbished as CE 3.0?,,,,,,0,,,No,,No,Yes,0
+b73,2018,,,,,Evaluation of From Waste to Resources (VANG) programme 2014–2016,,,,,0,,,No,,No,Yes,0
+b75,2018,,,Savini,,A database of circular economy policies and projects: Europe (A) and initial exploration worldwide (B,,,,,0,,,No,,No,Yes,0
+b76,2009,,,Schmidt,,"25-year forecasts of the cumulated physical stocks, waste generation, and environmental impacts for each scenario for EU-27 and for the case study countries",,,,,0,,,No,,No,Yes,0
+b78,2017,,,,,Transition agenda circular Economa,,,,,0,,,No,,No,Yes,0
+b82,2013,,227,Van Wee,Transport and the environment,,,,,21,21,,21,No,,No,Yes,0
+b86,2019,,,Williams,Circular cities,,,,,,0,,,No,,No,Yes,0

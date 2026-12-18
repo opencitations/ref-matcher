@@ -1,0 +1,7 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b1,2017,32,521,Chen,Summaryof cardiovascular disease report in China—2016,,,,,,0,,,No,,No,Yes,0
+b20,2015,35,417,Wang,Impacts on neutrophil to lymphocyte ratio in patients of chronic stable angina pectoris treated with acupuncture at Neiguan (PC 6) [in Chinese],,,,,7,7,,7,No,,No,Yes,0
+b25,2007,35,195,,Guideline for diagnosis and treatment of patients with chronic stable angina [in Chinese],,,,,,0,,,No,,No,Yes,0
+b27,2013,40,1209,He,LiangF.Applicationof data-mining to analyze characteristics of meridians and acupoints selected for acumoxibustion treatment of chest blockage in ancient literatures of different periods of ancient days,,,,,16,16,,,No,,No,Yes,0
+b28,2013,40,2195,He,LiangF.Analysisof characteristics of meridians and acupoints selected for modern acu-moxibustion treatment of angina pectoris based on data mining,,,,,16,16,,,No,,No,Yes,0
+b31,2008,,CD004473,Duan,Chinese herbal medicine suxiao jiuxin wan for angina pectoris,,,,,22,22,,21,No,,No,Yes,0

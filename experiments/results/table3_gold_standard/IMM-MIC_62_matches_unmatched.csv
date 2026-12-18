@@ -1,0 +1,2 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b24,2013,2,e00333,Ivanovic,Influenza virus membrane fusion by cooperative fold-back of stochastically induced hemagglutinin intermediates,,,,,21,21,,20,No,,No,Yes,0

@@ -1,0 +1,101 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,2006,,,Williams,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_2,2008,,,Ma,Abnormal regional brain function in Parkinson's disease: truth or fiction?,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,,,,,,,,,"Rioardan J, Auerbach KG. Breastfeeding and human lactation. 2nd ed. Sudbury: Jones and Bartlett, 1999.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,,,,,,,,,"Allen J.R.L., Pye K., 1992, Saltmarshes: morphodynamics, conservation and engineering significance, Cambridge Univ. Pr., Cambridge, 184 p.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,1991,14,207,Janssen,,,,,"Janssen J,Bakker J, Gommers FJG (1991) Mendelian proof for a gene-for-gene relationship between virulence of Globodera rostochiensis and the H 1 resistance gene in Solanum tuberosum ssp. andigena CPC 1673. Rev Nématol 14:207–211",15,15,N/A,N/A,No,,No,Yes,0
+ref_6,1975,,285,Dacie,,,,,". Practical Haematology, 5th ed. Edinburgh: Churchill, Livingston, 1975; 285–287.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,1974,,,Amirkhanov,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,,,,,,,,,"19.	Altınbaş Y, İster ED. Sağlık yüksekokulu öğrencilerinin tamamlayıcı ve alternatif tedaviler hakkındaki görüş, bilgi ve uygulamaları. SAUHSD 2019;2(1):47-60.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,1998,,,Ripperger,,,,,"Ripperger, T. (1998). Ökonomik des Vertrauens: Analyse eines Organisationsprinzips. Tübingen: Mohr Siebeck.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_11,1990,34,27,Najjar,,,,,"Najjar, M., Abu Dayya, A., Suleiman, E., Weisgerber, G., & Hauptmann, A. (1990). Tell Wadi Feinan: The first Pottery Neolithic tell in the south of Jordan. Annual of the Department of Antiquities of Jordan, 34, 27–56.",15,15,N/A,N/A,No,,No,Yes,0
+ref_12,,,,,,,,,"ESA, 2018. Essential Facts About the Computer and Video Game Industry.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,1941,15,94,Lorenz,Kants Lehre vom Apriorischen im Lichte gegenwärtiger Biologie,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_14,1967,37,437,SK,Observations on possible competitive displacement between populations of Aedes aegypti Linnaeus and Aedes albopictus Skuse in Calcutta.,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_15,1991,110,192,Doherty,Pentoxifylline suppression of tumor necrosis factor gene transcription.,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_16,1987,,,Shibata,,,,,Shibata K. Proc conf “Lasers in automobile industry” The Welding Inst. Cambridge UK Dec 1987.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,1972,3,1,Rotstein,Trade and politics: an institutional approach,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,1996,,,Lindsay,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,,,,,,,,,"D. Pingxing, H. Kelin, K. Yazhen, Z. Shouxian, Numerical simulation of total sediment under waves and currents in the Changjiang Estuary, Acta Oceanologica Sinica. 5(2003) 113-124.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,,,111,Cui,Cluster as a service: A container based cluster sharing approach with multi-user support,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_21,1973,,,Klass,,,,,"D. L. Klass and S. Ghosh, “Fuel Gas from Organic Wastes,” Chemtech, November 1973.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,1996,,,Dmitrieva,,,,,"Philologiques IV. Transferts culturels triangulaires France-Allemagne-Russie. Sous la dir. de KatiaDmitrieva et de MichelEspagne. Paris, Éditions de la Maison des sciences de l'homme, 1996. 15×22, 435 p., index.",10,10,N/A,N/A,No,,No,Yes,0
+ref_23,1995,,,Marschner,,,,,"Marschner H 1995 Mineral Nutrition of Higher Plants. 2nd Ed. Academic Press, London, UK. 889 pp.",21,21,N/A,N/A,No,,No,Yes,0
+ref_24,,,,,,,,,"Faleiros, T.D.P., Lopes, A.D.A.: On the equivalence between algorithms for non-negative matrix factorization and latent Dirichlet allocation. In: Proceedings of the 24th European Symposium on Artificial Neural Networks, pp. 171–176 (2016)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,1963,,129,Laties,,,,,": Control of respiration quality and magnitude during development. In : Control mechanisms in respiration and fermentation, S. 129–156, Ronald Press, New York 1963.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,,,,,,,,,"Demopoulos, A. (2020, June 9). CrossFit gym owners in mutiny over CEO Greg Glassman’s George Floyd tweet: As CrossFit affiliate gyms remove the brand name from their businesses to stand against CEO Greg Glassman’s tweet about George Floyd, many wonder how the brand will survive. Daily Beast (New York). https://www.thedailybeast.com/crossfit-gym-owners-in-mutiny-over-ceo-greg-glassmans-george-floyd-tweet",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,,,,,,,,,"Saldana, J. (2016). The Coding Manual for Qualitative Researchers, Sage. [3rd ed.].",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,1989,,,D.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,1919,37,572,Osborne,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,,,,,,,,,Ref. 134 pp.544–550.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,,,,,,,,,FAO (Food and Agriculture Organization) (2017) The future of food and agriculture—trends and challenges. Rome 2017,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,,,,,,,,,522 differential scattering optical properties of encapsulated light absorbing carbon,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,,,,,,,,,"McPherson, A.Crystallization of BiologicalMacromolecules;Cold Spring Harbor LaboratoryPress:Cold Spring Harbor, NY,1999; p586.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,2010,61,430,Kaczka,,,,,"Kaczka K, Mikosiński S, Fendler W, Jałocha-Kaczka A, Pomorski L. Can procalcitonin be useful for medullary thyroid cancer? Endokrynol Pol. 2010;61:430–6.",12,12,N/A,N/A,No,,No,Yes,0
+ref_35,2015,19,583,R.,Making the case against ‘Price Gouging’ laws: A challenge and an opportunity,,,,"Lee, D. R. 2015. “Making the case against ‘Price Gouging’ laws: A challenge and an opportunity.” Independent Rev. 19 (4): 583–598.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,1950,,,SIMON,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,2004,,,Knecht,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_38,2002,,,Payne,The concept of cat primary visual cortex,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_39,,,,,,,,,"Schmidt, Jan Peter, “Gestión de políticas públicas: Elementos de un modelo postburocrático y postgerencialista”. En Jorge Renato dos Reis y Rogério Gesta Leal (eds.), Derechos sociales y políticas públicas: desafíos contemporáneos, vol. 7. Santa Cruz do Sul: Edunisc, 2007.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,1998,67,5,Gurp,,,,,"van Gurp M, Palmen J (1998) Time-Tempearture Superposition for Polymeric Blends. Rheology Bulletin 67:5–8",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,1980,,43,Pierce,Pentachlorophenol and degradation products in lake sediment,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_43,2023,3,,Abbad,"Chemical composition, insecticidal and Allelopathic properties of essential oils obtained from wild and cultivated moroccan satureja calamintha (L.)",,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_45,,,,,,,,,"General Authority for Statistics Kingdom of Saudi Arabia. Population estimates. Population by age groups, and gender mid year 2020. https://www.stats.gov.sa/en/43. Accessed 10 Mar 2022.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,1985,,253,Wallace,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,2025,4,189,Ullmann,Considering realistic soil behaviour in numerical simulations of the road,,,,,10,10,N/A,N/A,No,,No,Yes,0
+ref_48,2021,,1,Hanyao,Edge-assisted online on-device object detection for real-time video analytics,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_49,1974,46,217,Renner,Genetic aspects concerning fatty acid composition of milk fat. 2. Fatty acid pattern of milk from progeny groups,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_50,,,,,,,,,"Octavio de Toledo y Huerta, Álvaro (2017): «Juan de Mena como traductor: aspectos lingüísticos del Omero romançado», en Sarah Dessì Schmid y Heidi Aschenberg, eds., Romanische Sprachgeschichte und Übersetzung, Heidelberg: Winter Verlag, pp. 53-113.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,,,,,,,,,"Su, Y., Tu, M., Peng, Y., Zhang, R., & Xu, X. (2023, February 13). Nostalgia and vitality merge in small village in SW China’s Guizhou. People’s Daily. http://en.people.cn/n3/2023/0213/c90000-10206737.html",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,1998,,347,J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,2003,4,CD001888,Carless,Cell salvage for minimizing perioperative allogeneic blood transfusion,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,,,,,,,,,"Kohler, C. and Pintens, W. , ‘Ehe und Familien im europäischen Recht – Entwicklung und Tendenzen’, FamRZ (2007), p. 1481.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,1986,,,Dragesco,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,1965,,,Fung,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,2012,86,509,Lima,Consistencia interna y validez de un cuestionario para medir la autopercepción del estado de salud familiar,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_58,,,,,,,,,Jana D. and D. G. Tepke. 2010. “Corrosion of aluminum metal in concrete—A case study.” In Proc. 32nd Int. Conf. on Cement Microscopy ICMA 2010 33–65. Skokie IL: International Cement Microscopy Association.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,2017,21,1036,Dell’Atti,A randomized single-center study to compare the efficacy and tolerability of tadalafil once daily plus lidocaine anesthetic spray on premature ejaculation,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_60,,,,,,,,,"Erbse, Hartmut, Scholia graeca in Homeri Iliadem, vol. 1, Berlin, 1969.",21,21,N/A,N/A,No,,No,Yes,0
+ref_61,,,,,,,,,"Guitart, E. (2010). Los diez principios de la psicología histórico-cultural. Fundamentos en Humanidades, 22, 47-62.",11,11,N/A,N/A,No,,No,Yes,0
+ref_62,2005,83,548,J,The public health implications of asthma,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_63,,,,,,,,,Development of in vitro susceptibility testing criteria and quality control parameters; approved guideline. 2001,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,,,,,,,,,"Scharpf, wie Fn 720, 21. Scharpf führt auch die Parallelen in Entscheidungsfindung und Ineffizienz (man denke nur an die EU-Agrarsubventionen) auf die weitgehenden Blockademöglichkeiten der Mitgliedstaaten zurück.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,1935,,,Keynes,,,,,"Keynes, J.M. (1935). The General Theory of Employment, Interest and Money. New York: Harcourt Brace and Company.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_66,1987,,56,Kusiak,,,,,"Kusiak, A.: An Expert System for Group Technology. In: Industrial Engineering. 19 (1987), No. 10, S. 56–61.",10,10,N/A,N/A,No,,No,Yes,0
+ref_67,,,,,,,,,"Stryer, L., 1988. Biochemistry, 3rd ed. W.H. Freeman and Company, New York, NY, pp. 794–795.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,,,,,,,,,"Les méthodes qualitatives en psychologie Clot, Y. (2001). Méthodologie en clinique de l’activité. L’exemple du sosie. In M. Santiago Delefosse &amp; G. Rouan (dir.). (pp. 125-147). Paris : Dunod.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,1918,,,Rojas,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,1881,,,Chiappelli,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,1992,19,317,Genon-Catalot,,,,,"Genon-Catalot, V., Laredo, C. and Picard, D. (1992). Non-parametric estimation of the diffusion coefficient by wavelets methods, Scand. J. Statist., 19, 317–335.",7,7,N/A,N/A,No,,No,Yes,0
+ref_72,1994,,1499,S,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,,,,,,,,,Gattsuk L.E. Complementary models of escape and their synthesis // Botanical journal. 1995. Vol. 80. No. 6. P. 1–4 (in Russ.),N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,1990,,,Acker,,,,,"( 1990). A review of the ecological validity of neuropsychological tests. In & (Eds.), The neuropsychology of everyday life: Assessment and basic competencies. Boston: Kluwer.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,1995,,,Carroll,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_76,1910,,,N.,"In The geology of Glenelg, Lochalsh and the south-east part of Skye (Sheet 71)",,,,"PEACH B. N., HORNE J. 1910. In The geology of Glenelg, Lochalsh and the south-east part of Skye (Sheet 71). Mem. Geol. Surv. Scotland.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,1986,42,209,Seilicovich,Ethanol and hypothalamic GABAergic system,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,,,,,,,,,"Nyland, A. J. (2006). Mot normalt — nye gjenstander i gamle tradisjoner — et neolittisk samfunn i endring. In R. Barndon, S. M. Innselset, K. K. Kristoffersen, & T. K. Lødøen (Eds.), Samfunn, symboler og identitet — Festskrift til Gro Mandt på 70-årsdagen (pp. 117–128). Bergen: Department of Archaeology, University of Bergen.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_79,1969,,,Cardoso,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,2018,,,Yuwono,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,,,,,,,,,"Alper, E. Teoman, S. Köstepen, E. (Yapımcı) ve Alper, E. (Yönetmen). (2012). Tepenin Ardında [Film]. Türkiye: Bulut Film.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,1993,,,Milroy,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,2007,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,2014,,,,Normative Reasons Contextualism,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,2002,5,22,S,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,,,,,,,,,"İstanbul Sanayi Odası. (2025). Türkiye’nin 500 büyük sanayi kuruluşu. https://www.iso500.
+org.tr/500-buyuk-sanayi-kurulusu?yil=2024",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,,,1054,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,,,,,,,,,Manitoba Laws. (2015). The Education Administration Act. Retrieved from https://web2.gov.mb.ca/laws/statutes/ccsm/e010e.php,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_91,,,,,,,,,European Union (2018). The Europass Decision,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,1982,27,827,Chesskii,,,,,"Yu. V. Chesskii, ?Resonance frequencies of cylindrical piezoelectric ceramic transducers with a transition layer,? Akust. Zh.,27, No. 6, 827?834 (1982).",12,12,N/A,N/A,No,,No,Yes,0
+ref_93,,,,,,,,,"World Health Rankings. (2017). WHO 2013. 
+http://www.worldlifeexpectancy.com/cause-of-death/liver-cancer/by-country/
+
+. Accessed 12 July 2017.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,,,,,,,,,"Buluç, A., Meyerhenke, H., Safro, I., Sanders, P., Schulz, C.: Recent advances in graph partitioning (2013). 
+                    arXiv:1311.3144",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_95,,,,,,,,,"Hunt, J.C.R.: Life and Work of L.F. Richardson. In: Collected works of L.F. Richardson. Cambridge University Press, UK (1993)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_97,,,,,,,,,"Jung, Carl Gustav. Modern Man In Search Of A Soul. New York: Harcourt, 1933.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,,,,,,,,,"Каримова Л. К., Серебряков П. В., Шайхлисламо-ва Э. Р., Яцына И. В. Профессиональные риски нарушения здоровья работников, занятых добычей и переработкой полиметаллических руд. Уфа-Москва: Изд-во «Принт-2», 2016. 337 с.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,1981,9,93,L,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,1980,20,1,Ralska-Jasiewiczowa,Late Glacial and Holocene vegetation of the Bieszczady Mts. (Polish Eastern Carpathians),,,,,18,18,N/A,N/A,No,,No,Yes,0

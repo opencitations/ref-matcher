@@ -1,0 +1,36 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2018,,,Jäger-Waldau,,PV status report 2018,,,,,0,,,No,,No,Yes,0
+b1,2018,,,,,Directive (EU) 2018/2001 of the European Parliament and of the Council on the promotion of the use of energy from renewable sources,,,,,0,,,No,,No,Yes,0
+b2,2018,,,,New energy Outlook 2018,,,,,,0,,,No,,No,Yes,0
+b3,2014,,,,,Guidelines on State aid for environmental protection and energy 2014-2020,,,,,0,,,No,,No,Yes,0
+b5,2016,,,,,Technology perspectives 2016: towards sustainable urban energy systems,,,,,0,,,No,,No,Yes,0
+b9,2017,,,Bódis,,"Technical potential of rooftop photovoltaics in EU member states, regions and cities",,,,,0,,,No,,No,Yes,0
+b12,2012,,388,Latif,GIS-based estimation of rooftop solar photovoltaic potential using LiDAR,,,,,,0,,,No,,No,Yes,0
+b13,2019,,,Calcabrini,A simplified skyline-based method for estimating the annual solar energy potential in urban environments,,,,,,0,,,No,,No,Yes,0
+b17,2014,,1,Jamal,"Potential rooftop distribution mapping using geographic information systems (GIS) for solar PV installation: a case study for Dhaka, Bangladesh",,,,,22,22,,21,No,,No,Yes,0
+b20,,,,Gagnon,,"Rooftop solar photovoltaic technical potential in the United States: a detailed assessment, technical report January",,,,,0,,,No,,No,Yes,0
+b22,,,1,Pelland,An evaluation of the potential of building integrated photovoltaics in Canada,,,,,,0,,,No,,No,Yes,0
+b26,2015,,,Vartiainen,,"PV LCOE in Europe 2014-30, technical report",,,,,0,,,No,,No,Yes,0
+b29,2014,,,Huld,,Cost maps for unsubsidised photovoltaic electricity JRC scientific and policy reports,,,,,0,,,No,,No,Yes,0
+b30,2016,,,Brown,,"Estimating renewable energy economic potential in the United States. Methodology and initial results, Technical Report",,,,,0,,,No,,No,Yes,0
+b32,2017,,,Ferri,,The european settlement map 2017 release. Methodology and output of the european settlement map,,,,,0,,,No,,No,Yes,0
+b33,2018,,,,,Public Mapping Services of Netherlands (PDOK),,,,,0,,,No,,No,Yes,0
+b34,2019,,,,,Database on energy efficiency indicators,,,,,0,,,No,,No,Yes,0
+b36,2018,,,Huld,,EC JRC photovoltaic geographical information system.(PVGIS),,,,,0,,,No,,No,Yes,0
+b37,2016,,,ECMWF,,ERA5 dataset. Technical report,,,,,0,,,No,,No,Yes,0
+b38,2015,,,Müller,,"Surface solar radiation data set-heliosat (SARAH)-Edition 1. Satellite application facility on climate monitoring, technical report, EUMETSAT satellite application facility on climate monitoring (CM SAF)",,,,,0,,,No,,No,Yes,0
+b42,2018,,,Temperton,"Agora energiewende (2018): reducing the cost of financing renewables in Europe, report of a multi-stakeholder dialogue on the proposed EU renewable energy cost reduction facility",,,,,,0,,,No,,No,Yes,0
+b44,1995,,,Short,,A manual for the economic evaluation of energy efficiency and renewable energy technologies,,,,,0,,,No,,No,Yes,0
+b45,2016,,,Resch,,"Policy dialogue on the assessment and convergence of RES policy in EU member states, technical report",,,,,0,,,No,,No,Yes,0
+b48,2017,,,,,Electricity prices by type of user,,,,,0,,,No,,No,Yes,0
+b49,2016,,,,,"Energy available for final consumption, Electrical energy.nrg_105a.",,,,,0,,,No,,No,Yes,0
+b50,2018,,,,,Covenant of Mayors for climate and energy,,,,,0,,,No,,No,Yes,0
+b53,,,1,Alam,Distributed energy storage for mitigation of voltage-rise impact caused by rooftop solar PV,,,,,21,21,,,No,,No,Yes,0
+b57,2017,,,Pesaresi,,"Operating procedure for the production of the global human settlement layer from landsat data of the epochs 1975 1990, 2000, and 2014",,,,,0,,,No,,No,Yes,0
+b58,2018,,,,,european settlement map,,,,,0,,,No,,No,Yes,0
+b59,2018,,,,,European Urban Atlas,,,,,0,,,No,,No,Yes,0
+b60,2000,40,,Bossard,CORINE land cover technical guide -addendum 2000,,,,,,0,,,No,,No,Yes,0
+b61,2018,,,,,CORINE Land Cover,,,,,0,,,No,,No,Yes,0
+b62,2018,,,,,"The satellite application facility on climate monitoring , surface solar radiation data set heliosat",,,,,0,,,No,,No,Yes,0
+b64,2017,,,Vartiainen,,"The true competitiveness of Solar PV, A European case study",,,,,0,,,No,,No,Yes,0
+b65,2015,,,,Study on tariff design for distribution systems,,,,,,0,,,No,,No,Yes,0

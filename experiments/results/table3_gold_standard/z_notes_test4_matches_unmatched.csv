@@ -1,0 +1,11 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b4,2018,,,Button,,Philosophy and model theory,,,,,0,,,No,,No,Yes,0
+b5,1895,,,Cantor,,Contributions to the founding of the theory of transfinite numbers,,,,,0,,,No,,No,Yes,0
+b8,1967,,,Frege,,Kleine Schriften,,,,,0,,,No,,No,Yes,0
+b9,1899,,249,Frege,On Mr. H. Schubert's numbers,,,,,,0,,,No,,No,Yes,0
+b10,1984,,,Hallett,,Cantorian set theory and limitation of size,,,,,0,,,No,,No,Yes,0
+b11,2004,,249,Hellman,Russell's absolutism vs. (?) structuralism,,,,,,0,,,No,,No,Yes,0
+b17,1970,,,Quine,,Philosophy of logic,,,,,0,,,No,,No,Yes,0
+b18,2003,,,Saunders,Physics and Leibniz's principles,,,,,,0,,,No,,No,Yes,0
+b20,1997,,,Shapiro,,Philosophy of mathematics: Structure and ontology,,,,,0,,,No,,No,Yes,0
+b21,2006,,34,Shapiro,Structure and identity,,,,,16,16,,,No,,No,Yes,0

@@ -1,0 +1,101 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_2,,,,,,,,,"Visbal M R, Rizzeta D P 2008 AIAA Paper 2008-1074",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,1994,,,Bridges,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,1994,4,753,Ghiggeri,Selective enhancement of collagen expression by cyclosporin with renal cells in vitro,,,,,20,20,N/A,N/A,No,,No,Yes,0
+ref_5,,,,,,,,,"Puma, M. M., Karweit, N., Price, C., Ricciuti, A., Thompson, W. & Vaden-Kiernan, M. (1997). Prospects: Final report on student outcomes. Washington, DC: U.S. Department of Education.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,,,,,,,,,"Das, V. and Poole, D. (2004) Anthropology in the Margins of the state. Santa Fe: School of American Research Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,,,,,,,,,"——‘Anwendung des AGB-Rechts im Export’, in Heinrichs  et al (eds), Zehn Jahre AGB-Gesetz, Köln: RWS Kommunikationsforum (1987), 175–99 (von Westphalen: Anwendung des AGBRechts)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,,,,,,,,,"LINZ, Juan. Presidencialismo ou parlamentarismo: faz alguma diferença? In: LAMOUNIER, Bolívar (Org.). A opção parlamentarista. São Paulo: Idesp/Sumaré, 1991. p. 61-120.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,1994,84,1028–1050,Hutchings,Kinematic earthquake models and synthesised ground motion using empirical Green's functions,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,1946,,138,J.R.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_11,,,,,,,,,Richards JC (2003). Curriculum development in language teaching. Cambridge: Cambridge University Press.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,,,,,,,,,"Vitagliano, L.: Secondary calculus and the covariant phase space (2010). https://arxiv.org/abs/0809.4164v5",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,,,,,,,,,"Grandvalet, Y., Bengio, Y.: Semi-supervised learning by entropy minimization. In: Conférence francophone sur l'apprentissage automatique (2004)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,,,,,,,,,"Suco Campos, Idalberto, 1987, La música en el complejo cultural del Wala Gallo en Nicaragua. Casa de las Américas, La Habana, Cuba.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,,,,,,,,,"Arushanyan, O.B. and Zaletkin, S.F., Chislennoe reshenie obyknovennykh differentsial’nykh uravnenii na Fortrane (Numerical Solution of Ordinary Differential Equations with Fortran), Moscow: Mos. Gos. Univ., 1990.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,,,,,,,,,"N. Cautaerts, P. Harrison, din14970/tvipsconverter: tvipsconverter v0.1.3, 2020, doi:10.5281/zenodo.4288857",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,2017,,,Mirsayar,On fracture analysis of dental restorative materials under combined tensile-shear loading,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,,,,,,,,,"Weng J, Lee BS (2011) Event detection in Twitter. In: The fifth international AAAI conference on weblogs and social media (ICWSM), Barcelona",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,2021,52,85,fei,Study on sustainable development of rural tourism in Yunnan under the background of rural revitalization [J],,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_20,2024,12,412,Kavian,A comparison between enoxaparin and aspirin in preventing deep vein thrombosis after spine surgery: a randomized clinical trial,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_21,1976,,,Fénelon,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,1986,163,518,Kassan,Value of routine pathology in herniorrhaphy performed upon adults.,,,,"Kassan, M. A., E.Munoz, A.Laughlin, I. B.Margolis, and L.Wise. Value of routine pathology in herniorrhaphy performed upon adults.Surg Gynecol Obstet1986. 163:518–522.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,1906 1910,,,Balzer,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,1947,332,218,v,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,,,,,,,,,"Fraser, A. and Walker, J. 2020, ‘Election polls back Labor’s jobs push’, Australian, 19 October, p. 2.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,1981,,,Hoffmann,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,2002,,187,Hogendijk,,,,,"——— 2002a. Anthyphairetic ratio theory in medieval Islamic mathematics. In: Dold-Samplonius, Y., Dauben, J., Folkerts, M., van Dalen, B. (eds.), From China to Paris: 2000 Years Transmission of Mathematical Ideas. Steiner, Stuttgart, pp. 187–202.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,2015,30,38,Coulter,Vintage 2015 - observations from the AWRI helpdesk,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_29,,,,,,,,,"Carmo, L., Gomes, A., Pereira, F., & Mendes, A. (2006, September). Learning styles and problem solving strategies [Conference presentation]. 3rd E-Learning Conference, Coimbra, Portugal.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,1997,,227,T,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,2020,,6028,Liang,Do we really need to access the source data? source hypothesis transfer for unsupervised domain adaptation,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_32,,,,,,,,,"DIN, e.V. (2008). DIN 4220:2008-11. Bodenkundliche Standortbeurteilung—Kennzeichnung, Klassifizierung und Ableitung von Bodenkennwerten (Normative und Nominale Skalierungen), Beuth.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,,,,,,,,,"Hauwe, S., Paap, R., Van Dijk, D.: An alternative bayesian approach to structural breaks in time series models. Tinbergen Institute Discussion Paper (2011)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,,,,,,,,,Chilson T. R. Chan F. D. Lonser R. R. Wu T. M. Aitken D. R. Seroma formation after modified radical mastectomy. Am Surg 1992 58: 750–754.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,2005,61,14,Stewart,Designers and Engineers Seek Materials to Reduce Weight for Improved Mileage,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_36,1979,,,J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,2021,36,62,,"Sexual assault, sexual orientation, and reporting among college students",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_38,1555,,,Musculus,,,,,"Musculus, W. 1555. The temporisour: (that is to saye: The obseruer of tyme, or he that changeth with the tyme.) Compyled in Latyn by the excellent clarke Wolfgangus Musculus, [and] translated into Frenche by Mayster Valleran Pulleyn. And oute of Frenche into Inglishe by R.P. Wesel: Hugh Singleton.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_39,1975,11,153,Reed,Dystrophic epidermolysis bullosa with epidermal neoplasms with emphasis on a dermal collagen defect,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_40,,,,,,,,,OCHA (n.d.).History of OCHA.United Nations Office for the Coordination of Humanitarian Affairs. https://www.unocha.org/about-ocha/history-ocha,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,,,,,,,,,"WaltersD
+            JohnstoneR
+            BluffE
+            Jørgen LimborgH
+            GensbyU
+          Improving compliance with occupational safety and health regulations: an overarching review2021",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,1992,,571,K.L.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,,,,,,,,,"Ramos-Solano, A., y Cebrián-Robles, D. (2023). Juego de rol sobre la contaminación de un río. En A. J. Franco-Mariscal, J. M. Hierrezuelo-Osorio, M. J. Cano-Iglesias y Á. Blanco-López (Coords.), El juego de rol como estrategia para desarrollar habilidades de pensamiento crítico (pp. 113–124). Ediciones Pirámide.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,1957,1957,81,M.,Los jiráfidos fósiles de Esme (Anatolia). Nota preliminar,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_45,2017,pp,1,li,Primary Frequency Control Scheme for Fixed-Speed Dish-Stirling Solar-Thermal Power Plant,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_46,2018,,30,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,1976,,,Dawkins,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_48,,,,,,,,,"PC12 cells were cultured in a 24 well plate at a density of 2×103 cells/cm3 in DMEM + 10% HS, 5% FBS, 100 IU/mL penicillin and 100 μg/mL streptomycin at 37 °C under a humidified atmosphere of 95% air and 5% CO2 for 24 h, and the culture medium was changed to DMEM + 2% HS, 1% FBS, 100 IU/mL penicillin, 100 μg/mL streptomycin. Then samples in DMSO at 30 μM final concentration was added. After incubation with samples for 4 days, the cultures were fixed with 4% paraformaldehyde/PBS, and stained with methylene blue. And the cell morphology was observed under a phase-contrast microscope.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,1966,50,,A.Z.,Zh. Eksp. Teor. Fiz.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,2017,,,Gnilka,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,2020,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,1978,144,275,Forsberg,,,,,Forsberg JO (1978) Transient blood flow reduction induced by intraarterial injection of degradable starch microspheres. Experiments on rats. Acta Chir Scand 144:275–281,11,11,N/A,N/A,No,,No,Yes,0
+ref_54,1975,1975,122,Argoud,Le Temple de Zeus à Salamine,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_55,1977,,241,Drey,,,,,"C. N. C. Drey , in Chemistry and Biochemistry of Amino Acids, Peptides and Proteins, ed. B. Weinstein, Dekker, New York, 1977, vol. 4, p. 241.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,,,,,,,,,"Catalyst, The Bottom Line: Corporate performance and women’s representation on boards, 2007.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,2015,,,Myllena,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,2021,11,,Zhang,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,1932,,,Bury,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,2005,,,Matthew,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,,,,,,,,,"Chiang, Minhua (1998) Aspects of the phonology of TungChi Hakka language [in Chinese]. Unpublished MA thesis, National Taiwan University.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,,,,,,,,,"Deulofeu José . 1992. Variation syntaxique: recherche d’invariants et étude des attitudes des locuteurs devant la norme. In Langages 108: Hétérogénéité et variation: Labov, un bilan, sous la dir. Gadet de Françoise , 66–78.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,2023,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,,,,,,,,,"Васильев И.В. Фасолевая зерновка. Сухуми, Абхазия: Карантинный пункт Наркозема АССР, 1934. 12 с.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,,,,,,,,,European Commission. (2011).Our life insurance our natural capital: An EU biodiversity strategy to 2020. Retrieved fromhttp://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52011DC0244%from=EN,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,2010,120,972,Zimmerli,"Composite materials: composition, properties and clinical applications. A literature review",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,,,,,,,,,"Akaike, H. 1973. Information theory and an extension of the maximum likelihood principle. In: Petrov B.N. & Csaki F. (eds.) Akademiai Kiado. Proceedings of the Second International Symposium on Information Theory, Budapest, Hungary.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,,,,,,,,,"European Environment Agency [European Environment Agency] (1997a) Air Pollution in Europ. 1997, Copenhagen: European Environment Agency",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,1994,,,,Some specific features in the development of the dual in Slovene as compared to other Slavic languages.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,1981,,,Brodal,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,1997,,,R.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,1985,C7,173,Permogorov,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,1969,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_76,1986,77,1309,Nigro,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,2020,33,,J,A nationwide survey of psychological distress among Chinese people in the COVID-19 epidemic: implications and policy recommendations,,,,"Qiu, J., Shen, B., Zhao, M., Wang, Z., Xie, B., & Xu, Y. (2020). A nationwide survey of psychological distress among Chinese people in the COVID-19 epidemic: implications and policy recommendations. General psychiatry, 33(2).",3,3,N/A,N/A,No,,No,Yes,0
+ref_79,,,,,,,,,New York: The Social Register Association.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,,,,,,,,,"Pfohl B, Blum N, Zimmerman M (1997) Structured Interview for DSM-IV personality (SID-P). Washington, DC: American Psychiatric Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,2005,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,2012,53,1972,Zalevsky,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,2012,,,Valdés,,,,,"Valdés, E. (2012). Bioethical principle: Origins, foundations and problems. Saarbrücken: VDM Verlag Dr. Müller.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,,,,,,,,,"Petunina N.A., Trukhina L.V. Thyroid disorders. Мoscow: GEОТАRМеdia; 2011 (In Russ.).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,1939,208,277,Courtois,,,,,"Courtois, G.: C.R. Séances Acad. Sci. 208 (1939) 277.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,2015,,,H.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,1998,69,39,Markowska,,,,,"Markowska J, Markowska A (1998) Spontaneous tumor regression. Ginekol Pol 69:39–44",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,1994,,,Choset,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,2005,114,6,Imbert,,,,,"Imbert J, Worswick M, Winkler S, Golovashchenko S, Dmitriev V (2005) Analysis of the increased formability of aluminum alloy sheet formed using electromagnetic forming. SAE Tech Pap 114:6–18",22,22,N/A,N/A,No,,No,Yes,0
+ref_90,1992,12,437,McDonald,,,,,"McDonald, J. D., Morton, R., and Stewart, C. (1992). Clinical concerns with American Indian patients. Innovations Clin. Practice 12: 437–454.",16,16,N/A,N/A,No,,No,Yes,0
+ref_91,,,,,,,,,"Zacher, Mark W., and Richard A. Matthew, “Liberal International Theory: Common Threads Divergent Strands,” in Kegley, Charles W. (ed.), Controversies in International Relations Theory (NY: St. Martin's Press, 1995), 107–50",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,1956,2,636,I.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_93,1969,57,1287,Khapre,The differential modification of the blood-pressure responses to some of the sympathomimetic agents by bivalent metallicions on dog blood pressure,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,2013,33,297,Molas-Ferrer,,,,,"Molas-Ferrer G, Soy-Muner D, Anglada-Martinez H et al (2013) Interstitial pneumonitis as an adverse reaction to mTOR. Nefrologia 33(3):297–300",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_95,1977,18,641,U.N.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_96,2011,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_97,2017,,,Steger,,,,,"Steger MB (2017) Globalization: a very short introduction, vol 86. Oxford University Press",22,22,N/A,N/A,No,,No,Yes,0
+ref_98,,,,,,,,,"Lammers, C. and Hickson, D. (1979), Organizations Alike and Unlike: International and Interinstitutional Studies in the Sociology of Organizations, Routledge & Kegan Paul, London.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,,,,,,,,,"ZINC examples of using catalog items.http://zinc15.docking.org/catitems/examples(accessed Oct 12, 2015) .",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,2006,45,191,Opravilova,The variation of testacean assemblages (Rhizopoda) along the complete base-richness gradient in fens: A case study from the Western Carpathians,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

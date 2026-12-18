@@ -1,0 +1,6 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_11,2015,18,779,Hemptinne,Therapeutic deep brain stimulation reduces cortical phase-amplitude coupling in Parkinson’s disease.,,,10.1038/nn.3997,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,2000,54,S14,Deuschl,The pathophysiology of essential tremor.,,,10.1212/WNL.54.4.14A,,21,21,N/A,N/A,No,,No,Yes,0
+ref_35,1973,18,69,Llinas,The olivo-cerebellar system: functional properties as revealed by harmaline-induced tremor.,,,10.1007/BF00236557,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_48,1998,,,Paxinos,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,2001,,,Sherman,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

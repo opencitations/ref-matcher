@@ -1,0 +1,99 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,2012,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_2,1950,,,Khalil,,,,,"Khalil, K. H. (1950). Nonlinear systems (2nd ed.). New Jersey: Prentice Hall, Michigan State University.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,,,,,,,,,"van der Kolk BA, Boyd H, Krystal J, et al: Post-traumatic stress disorder as a biologically based disorder: implications of the animal model of inescapable shock, in Post-traumatic Stress Disorder. Edited by van der Kolk BA. Washington, DC, American Psychiatric Press, 1984, pp 124–134",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,2017,,30,Vaswani,Attention is all you need,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_5,,,,,,,,,"Ministerio de Salud de Colombia. (1993). Resolución 008430 por la cual se establecen las normas científicas, técnicas y administrativas para la investigación en salud [Resolution 008430 by which the scientific, technical, and administrative standards for health research are established]. Santa Fe de Bogotá.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,,,,,,,,,Walls J. III and Smith M. R.  (1998). “Life-cycle cost analysis in pavement design—Interim technical bulletin.” Rep. No. FHWA-SA-98-079 Federal Highway Administration Washington DC.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,1998,1,,Hayenga,Structural change in the biotech seed and chemical industrial complex,,,,,7,7,N/A,N/A,No,,No,Yes,0
+ref_8,2008,,,Marchioni,An overview of CBM activity in China. Unconventional Gas Technology Forum,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,,,,,,,,,"Engelund ET, Klamer M, Venås TM (2010) Acquisition of sorption isotherms for modified woods by the use of dynamic vapour sorption instrumentation: principles and practice. In: 41st annual meeting of the international research group on wood protection, Biarritz, France, 9–13 May 2010. IRG Secretariat",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,1954,57,186,Kistner,,,,,"Kistner, A.: Conditions determining the oxidation of carbon monoxide and of hydrogen byHydrogenomonas carboxydomonas. Proc. roy. Soc. Cp. (Amst.)57, 186–195 (1954)",12,12,N/A,N/A,No,,No,Yes,0
+ref_11,2000,,,neal,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,2013,,,Benoit,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,,,,,,,,,MISSING-VALUE,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,2001,,,Barrett,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,1981,2,48,McGinnis,,,,,"McGinnis MA, Corsi TM, Roberts MJ (1981) A Multiple Criteria Analysis of Modal Choice. J Bus Logist 2(2):48–68",10,10,N/A,N/A,No,,No,Yes,0
+ref_17,1997,,,L.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,,,,,,,,,"Rost M., Serre J.P., and Tignol J.P., The trace form of a central simple algebra of degree four, paper in preparation.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,1992,18,1,Winston,The evaluation of high art and popular art by naive and experienced viewers,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_20,,,,,,,,,"郝继升, 任浩然, 井文红. 基于自适应遗传算法优化的BP神经网络股票价格预测[J]. 河南科学, 2017, 35(2): 190-195.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,2001,,,Schultheiss,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,2022,59,,Wu,"Multi-objective optimization of energy, visual, and thermal performance for building envelopes in China's hot summer and cold winter climate zone",,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_23,1979,3,4,R.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,,,193,J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,1957,,,Guggenheim,,,,,"Guggenheim, E.A.: Thermodynamics. Chapter 8, North Holland Publishing Co., Amsterdam (1957)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,,,,,,,,,"Janaway, C. (1991): “Nietzsche, the Self, and Schopenhauer”, in K. Ansell-Pearson (ed.), Nietzsche and Modern German Thought, London, Routledge, pp. 119-142.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,2016,,,Kandarpa,,,,,"Kandarpa K, Machan L, Durham J. Handbook of interventional radiologic procedures. Philadelphia: Lippincott Williams & Wilkins; 2016.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,,,,,,,,,"Bratton, J.
+                and 
+                  Gold, J.
+                (2003), 
+                  Human Resource Management: Theory and Practice
+               , Palgrave MacMillan, New York, NY.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,2016,,,Oord,Wavenet: A generative model for raw audio,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,2001,14,313,B,Gonadosomatic index and seasonal variations of plasma sex steroids in skipjack tuna (Katsuwonus pelamis) and yellowfin tuna (Thunnus albacares),,,,"Stéquert B, Nuñez JN, Cuisset B, Le Menn F. 2001. Gonadosomatic index and seasonal variations of plasma sex steroids in skipjack tuna (Katsuwonus pelamis) and yellowfin tuna (Thunnus albacares). Aquatic Living Resources 14: 313–318.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,2009,,,BG,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,,,,,,,,,"Ptashnikov, V.S., Volodina, L.D., and Daibov, I.Ya., Multiple-Wheel Profile Grinding of Drilling Bit Rolling Cutters, Abrazivy, 1982, no. 12, pp. 1–5.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,,,,,,,,,"Pinheiro J, Bates D, DebRoy S, Sarkar D, R Core Team. (2014) nlme: Linear and Nonlinear Mixed Effects Models. R package version 3.1-118",21,21,N/A,N/A,No,,No,Yes,0
+ref_37,,,,,,,,,"Lin, Angel. 2005. Gendered, bilingual communication practices: Mobile text messaging among Hong Kong college students. Fibreculture Journal 6. http://six.fibreculturejournal.org/fcj-031-genderedbilingual-communication-practices-mobile-text-messaging-among-hong-kong-college-students/ (Accessed 19 December 2024).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_38,2017,20,61,Okhotnikova,Influence of carbonate rock on the processes of transformation of oil components,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_39,1998,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_40,,,,,,,,,"Gregersen, Edgar A.  1979. ‘Sexual linguistics’, in J. Orasanu, M. K. Slater, and L. L. Adler (eds.), Language, sex, and gender: does ‘la différence’ make a difference? New York: New York Academy of Sciences, 3–19.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,,,,,,,,,"Kaya, H. (1997). Üniversite öğrencilerinde eleştirel akıl yürütme gücü. Doctoral Dissertation, İstanbul Üniversitesi Sağlık Bilimleri Enstitüsü, İstanbul.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,1976,,,G.J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,1996,12,21,E.,‘The Japanese Business system: key features and prospects for changes’.,,,,,3,3,N/A,N/A,No,,No,Yes,0
+ref_44,1919,19,197,E.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,2019,58,275,Imaduddin,Performance Prediction of a Novel Modular Magnetorheological Damper for Seismic Building,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_47,2022,vol. 36,12217,Yang,DRAG: dynamic region-aware GCN for privacy-leaking image detection,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_48,2012,,,hartson,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,2000,,,,,,,,"Fiorato, V., Boylston, A., & Knüsel, C. (Eds.). (2000). Blood red roses: The archaeology of a mass grave from the Battle of Towton AD 1461. Oxford, England: Oxbow.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,2005,,,simon,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,2007,18,1155,Y.‐C.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,1973,113,643,Kieninger,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,2016,,,,The effectiveness of cognitive bias modification interventions for substance addictions: A meta-analysis.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,2007,171,1,Pillis,Seeking Bang-Bang Solutions of Mixed Immuno-Chemotherapy of Tumors,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,1997,,,Nations),,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,,,,,,,,,"Travleyev, A.P., Belova, N.A. & Zverkovsky V.N. (2005). Theoretical and practical aspects of forest reclamation on the territory of Western Donbass in Dnipropetrovsk region (in Ukrainian). Gruntoznavstvo, 16(1–2), 19–29.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_57,1997,38,1802,Kachik,Identification of lutein and zeaxanthin oxidation products in human and monkey retinas,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_58,1943,,16,Kokoschka,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,,,,,,,,,"Bogdanova E.S. Russkij yazyk: sochinenie po prochitannomu tekstu na urokah v starshih klassah i EGE: 9–11 klassy: monografiya [The Russian language: essay on the text read at senior school and USE: grades 9-11: monograph]. Moscow, AST Publ., 2017, 320 p. (In Russ.)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,,,,,,,,,"- Al-Hilali, Abdul Razzaq , History of Education in Iraq in the Ottoman Era 1638-1917, Al-Ahlia Publication Company, (Baghdad, 1959).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,1992,,65,Schirmer,,,,,"Vgl. Schirmer, Frank, Arbeitsverhalten von Managern: Bestandsaufnahme, Kritik und Weiterentwicklung der Aktivitätsforschung, Diss. Wiesbaden 1992, S. 65.",16,16,N/A,N/A,No,,No,Yes,0
+ref_62,1948,,507,Shrock,Sequence in Layered Rocks,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,2018,,,,Neural representation of visual concepts in people born blind.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,1890,,1,T.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_66,,,,,,,,,"Control Theory, The School-Book, Ed. by O. V. Simagin (SibAGS, Novosibirsk, 2014) [in Russian].",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,1976,,,Ehinger,,,,,"Ehinger, B., 1976, Biogenic monoamines as transmitters in the retina, in: Transmitters of the Visual Process (S. L. Bonting, ed.), Pergamon Press, Oxford.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,1993,,,N.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,2000,6,,Schabas,Groups Protected by the Genocide Convention: Conflicting Interpretations from the International Criminal Tribunal for Rwanda.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,,,,,,,,,"106 Religious Offence and Human Rights: The Implications of Defamation of Religions Langer, Lorenz",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,2012,,,Emerson,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,1993,,263,J.J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,,,,,,,,,"Ministerio de Igualdad (2020) Boletín Estadístico Mensual, Madrid",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,1997,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,,,,,,,,,"Zheng Zhong (2001) Empirical research on company valuation theory and fundamental analysis. PhD dissertation, Xiamen University (in Chinese)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_76,2015,55,362,Crilly,Randomised controlled trial of a hypothyroid educational booklet to improve thyroxine adherence,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,2025,,,Tao,Occurrence and removal of pharmaceuticals in hospital wastewater and the contribution to wastewater treatment plants,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,2004,,,R,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,1989,,393,Karato,Seismic anisotropy: mechanisms and tectonic implications,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,2001,19,100,Manthei,Source parameters of acoustic emission events in salt rock,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,2007,103,275,Webster,,,,,"Webster TJ, Ahn ES (2007) Adv Biochem Eng Biotechnol 103:275–308",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,1976,,21,MITI,"Report of Basic Geological Survey of Gold Mine Area: Hokusatsu Area, 1975 fiscal year",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,2012,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_85,2007,,,Willis,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,2019,,,Diedrich,Model-based diagnosis of hybrid systems using satisfiability modulo theory,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,,,,,,,,,"E. V. Vinogradova, ?Structural bases of the strength and extensibility of human skin according to light, transmission, and scanning electron microscopy,? in: Biomechanics [in Russian], Riga (1975), pp. 169?174.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,1971,37,515,S.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,1980,16,723,J.N.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_90,1992,,290,N.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_91,,,,,,,,,"Jindrichovska, I. & Ugurlu, E. & Kubickova, D. (2013), ‘Changes in capital structure of Czech SMEs: A dynamic panel data approach’, Ekonomika a Management, 3: 1-19.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,2004,9,174,Dassen,,,,,Dassen Th (2004) Dekubitusprävalenz. Zeitschr Wundheil 9:174–175,21,21,N/A,N/A,No,,No,Yes,0
+ref_93,1982,47,150,Kapeisky,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,2018,5,281,K.,"Influence of Co-curricular activities on the development of holistic learners in public secondary schools in Kiambu County, Kenya",,,,"Kirimi, J. K., Njoroge, B., & Kamau, R. (2018). Influence of Co-curricular activities on the development of holistic learners in public secondary schools in Kiambu County, Kenya. International Journal of Innovative Research and Advanced Studies, 5(2), 281–299.",12,12,N/A,N/A,No,,No,Yes,0
+ref_95,1997,37,101,Kutschker,"International evolution, international episodes, and international epochs – Implication for managing internationalization",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_96,2007,,57,Doneux,Probing the Electrochemical Interface by In Situ Infrared Spectroscopy,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_97,,,,,,,,,"World Vision, 2018.Resilience and livelihoods, sustainable communities …. Available from: https://www.wvi.org/uganda/resilience-and-livelihoods.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,1991,,417,A.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,,,,,,,,,"Fülle, Henning (2016): Freies Theater: Die Modernisierung der deutschen Theaterlandschaft (1960‑2010). Berlin: Theater der Zeit.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,1997,9,411,Wakabayashi,In vivo anti-metastatic action of ginseng proto-panaxadiol saponins is based on their intestinal metabolites after oral administration,,,,,15,15,N/A,N/A,No,,No,Yes,0

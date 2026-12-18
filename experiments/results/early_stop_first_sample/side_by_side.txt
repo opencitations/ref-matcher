@@ -1,0 +1,242 @@
+== sample_0000/ref_60, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "G Robertson", "year": "2015", "volume-title": "Soil microbiology, ecology, and biochemistry"}
+  TEXT: Robertson G, Groffman P (2015) Nitrogen transformation. In: Paul EA (ed) Soil microbiology, ecology, and biochemistry, 4th edn. Academic Press, Burlington, Massachusetts, USA
+  early stop 20: 21 author_title 06103175357 10.1016/j.jhydrol.2014.09.037 [TO JUDGE]
+     Nitrous Oxide As An Indicator Of Nitrogen Transformation In A Septic System Plume | Li, L.; Spoelstra, J.; Robertson, W.D. | 2014-11 | Journal Of Hydrology | v.519 p.1882-1894 | journal article
+  best candidate 20: 22 author_title 061702555063 10.1016/b978-0-12-415955-6.00014-1 [correct]
+     Nitrogen Transformations | Robertson, G. Philip; Groffman, P.M. | 2015 | Soil Microbiology, Ecology And Biochemistry | v. p.421-446 | book chapter
+
+== sample_0001/ref_2, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Averill-Bates", "year": "2023", "article-title": "The antioxidant glutathione", "volume": "121", "first-page": "109"}
+  early stop 20: 21 author_title 06230129834 10.1016/j.cbi.2019.06.030 [TO JUDGE]
+     Heat Shock Induces The Cellular Antioxidant Defenses Peroxiredoxin, Glutathione And Glucose 6-Phosphate Dehydrogenase Through Nrf2 | Tchouagué, Marceline; Grondin, Melanie; Glory, Audrey | 2019-09 | Chemico-Biological Interactions | v.310 p.108717 | journal article
+  best candidate 20: 30 author_title 0633069655 10.1016/bs.vh.2022.09.002 [correct]
+     The Antioxidant Glutathione | Averill-Bates, Diana A. | 2023 | Vitamins And Hormones | v. p.109-141 | book chapter
+
+== sample_0001/ref_22, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Schultz", "year": "1961", "article-title": "Investment in human capital", "journal-title": "Am. Econ. Rev.", "first-page": "1"}
+  early stop 20: 20 author_title 06019150042 N/A [TO JUDGE]
+     Family Investments In Human Capital. Earnings Of Women | Mincer, J; Polachek, S | 1974 |  | v. p.76-110 | book
+  best candidate 20: 30 author_title 06019201515 N/A [correct_record_without_doi]
+     Investment In Human Capital | Schultz, T | 1961 | American Economic Review | v.51 p.1-17 | journal article
+
+== sample_0003/ref_49, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Seliskar", "year": "1971", "article-title": "Electronic spectra of 2-aminonaphthalene-6-sulfonate and related molecules. I. General properties and excited-state reactions", "journal-title": "Am. Chem. Soc.", "volume": "93", "first-page": "5404"}
+  early stop 20: 21 author_title 061501541664 10.1021/ja00750a017 [TO JUDGE]
+     Electronic Spectra Of 2-Aminonaphthalene-6-Sulfonate And Related Molecules. II. Effects Of Solvent Medium On The Absorption And Fluorescence Spectra | Seliskar, Carl J.; Brand, Ludwig | 1971-10 | Journal Of The American Chemical Society | v.93 p.5414-5420 | journal article
+  best candidate 20: 25 author_title 061901543754 10.1021/ja00750a016 [correct]
+     Electronic Spectra Of 2-Aminonaphthalene-6-Sulfonate And Related Molecules. I. General Properties And Excited-State Reactions | Seliskar, Carl J.; Brand, Ludwig | 1971-10 | Journal Of The American Chemical Society | v.93 p.5405-5414 | journal article
+
+== sample_0003/ref_95, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Houze", "year": "2004", "article-title": "Mesoscale convective systems Rev", "journal-title": "Geophys", "volume": "42", "first-page": "43"}
+  early stop 20: 20 author_title 061101208479 10.1256/qj.04.141 [TO JUDGE]
+     Momentum Transport Processes In The Stratiform Regions Of Mesoscale Convective Systems Over The Western Pacific Warm Pool | Mechem, David B.; Chen, Shuyi S.; Houze, Robert A. | 2006-04-01 | Quarterly Journal Of The Royal Meteorological Society | v.132 p.709-736 | journal article
+  best candidate 20: 25 author_title 0690785130 10.1029/2004rg000150 [correct]
+     Mesoscale Convective Systems | Houze, Robert A. | 2004-12 | Reviews Of Geophysics | v.42 p. | journal article
+
+== sample_0004/ref_45, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Stein", "year": "1979", "article-title": "Arteriovenous malformations of the brain and spinal cord"}
+  early stop 20: 20 author_title 06150285646 10.1097/00006123-199804000-00057 [TO JUDGE]
+     The Posterior Approach To A Series Of Glomus (Type II) Intramedullary Spinal Cord Arteriovenous Malformations | Connolly, E. Sander; Zubay, Geoffrey P.; McCormick, Paul C. | 1998-04-01 | Neurosurgery | v.42 p.774-784 | journal article
+  best candidate 20: 21 author_title 06302422284 10.1001/archneur.1980.00500510027003 [wrong]
+     Arteriovenous Malformations Of The Brain | Stein, Bennett M. | 1980-02-01 | Archives Of Neurology | v.37 p.69 | journal article
+  early stop 18: 18 author_title 06010842359 10.3390/ijms26083791 [TO JUDGE]
+     The Role Of Hippo Signaling In Brain Arteriovenous Malformations: Molecular Insights Into Post-Embolization Remodeling | Neyazi, Belal; Swiatek, Vanessa Magdalena; Karimpour, Mohammad Ali | 2025-04-17 | International Journal Of Molecular Sciences | v.26 p.3791 | journal article
+
+== sample_0004/ref_78, thresholds where the two modes differ: [18]
+  FIELDS: {"author": "Hanff", "year": "2017", "article-title": "Simultaneous GC-ECNICI-MS measurement of nitrite, nitrate and creatinine in human urine and plasma in clinical settings", "journal-title": "Advances in Mass Spectrometry-based Applications", "volume": "1047", "first-page": "207"}
+  early stop 18: 18 author_title 0680853603 10.1016/j.jchromb.2016.07.027 [TO JUDGE]
+     Simultaneous Pentafluorobenzyl Derivatization And GC-ECNICI-MS Measurement Of Nitrite And Malondialdehyde In Human Urine: Close Positive Correlation Between These Disparate Oxidative Stress Biomarkers | Hanff, Erik; Eisenga, Michele F.; Beckmann, Bibiana | 2017-02 | Journal Of Chromatography B | v.1043 p.167-175 | journal article
+  best candidate 18: 30 author_title 0680853807 10.1016/j.jchromb.2016.03.034 [correct]
+     Simultaneous GC-ECNICI-MS Measurement Of Nitrite, Nitrate And Creatinine In Human Urine And Plasma In Clinical Settings | Hanff, Erik; Lützow, Moritz; Kayacelebi, Arslan Arinc | 2017-03 | Journal Of Chromatography B | v.1047 p.207-214 | journal article
+
+== sample_0005/ref_40, thresholds where the two modes differ: [18]
+  TEXT: 6. Makransky, G. and Petersen, G. (2019), "Immersive virtual reality and learning: A meta-analysis", Educational Psychology Review, Vol. 31, pp. 1-29, DOI: https://doi.org/10.1007/s10648-019-09470-5.
+  early stop 18: 18 author_title 06020697390 N/A [TO JUDGE]
+     Adding Immersive Virtual Reality To A Science Lab Simulation Causes More Presence But Less Learning | Makransky, G; Terkildsen, T S; Mayer, R E | 2019 | Learning And Instruc- Tion | v.60 p.225-236 | journal article
+  best candidate 18: 20 author_title 06220662240 10.1016/j.compedu.2019.103603 [wrong]
+     Investigating The Effect Of Pre-Training When Learning Through Immersive Virtual Reality And Video: A Media And Methods Experiment | Meyer, Oliver A.; Omdahl, Magnus K.; Makransky, Guido | 2019-10 | Computers & Education | v.140 p.103603 | journal article
+
+== sample_0005/ref_48, thresholds where the two modes differ: [20, 18]
+  TEXT: Gilbert, Margaret. 1989. On Social Facts. Princeton, NJ: Princeton University Press
+  early stop 20: 21 author_title 06019228398 N/A [TO JUDGE]
+     On Social Facts | Gilbert, Margaret | 1992 |  | v. p. | 
+  best candidate 20: 22 author_title 06019376180 no DOI [correct_record_without_doi]
+     On Social Facts | Gilbert, See Margaret | 1989 |  | v. p.154-203 | book
+
+== sample_0005/ref_59, thresholds where the two modes differ: [18]
+  FIELDS: {"author": "L. Pauling", "year": "1960", "volume-title": "The Nature of the Chemical Bond"}
+  TEXT: L. Pauling, The Nature of the Chemical Bond, 3th ed. (Ithaca: Cornell Univ. Press, 1960).
+  early stop 18: 18 author_title 06103940371 10.1107/s0365110x48000570 [TO JUDGE]
+     The Nature Of The Bonds In The Iron Silicide, FeSi, And Related Crystals | Pauling, L.; Soldate, A. M. | 1948-09-01 | Acta Crystallographica | v.1 p.212-216 | journal article
+  best candidate 18: 21 author_title 061801534796 10.1021/ja01360a004 [wrong]
+     The Nature Of The Chemical Bond. Ii. The One-Electron Bond And The Three-Electron Bond | Pauling, Linus. | 1931-09 | Journal Of The American Chemical Society | v.53 p.3225-3237 | journal article
+
+== sample_0006/ref_79, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Wakiya", "year": "1975", "article-title": "Application of bipolar coordinates to the two-dimensional creeping motion of a liquid", "volume": "39", "first-page": "1113"}
+  early stop 20: 21 author_title 062402053304 10.1143/jpsj.45.1756 [TO JUDGE]
+     Application Of Bipolar Coordinates To The Two-Dimensional Creeping Motion Of A Liquid. III. Separation In Stokes Flows | Wakiya, Shoichi | 1978-11 | Journal Of The Physical Society Of Japan | v.45 p.1756-1763 | journal article
+  best candidate 20: 33 author_title 06402455408 10.1143/jpsj.39.1113 [correct]
+     Application Of Bipolar Coordinates To The Two-Dimensional Creeping Motion Of A Liquid. I. Flow Over A Projection Or A Depression On A Wall | Wakiya, Shoichi | 1975-10 | Journal Of The Physical Society Of Japan | v.39 p.1113-1120 | journal article
+
+== sample_0007/ref_69, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Zhang", "year": "2022", "article-title": "Stochastic variance-reduced prox-linear algorithms for nonconvex composite optimization", "journal-title": "Math. Program.", "first-page": "1"}
+  early stop 20: 21 author_title 0630229978 10.1007/s10107-021-01709-z [TO JUDGE]
+     Stochastic Variance-Reduced Prox-Linear Algorithms For Nonconvex Composite Optimization | Zhang, Junyu; Xiao, Lin | 2021-10-06 | Mathematical Programming | v. p. | journal article
+  best candidate 20: 26 year_author_page 062102168602 10.1007/978-3-030-02006-4_322-1 [wrong]
+     Lohas | Zhang, Jie J. | 2022 | Encyclopedia Of Sustainable Management | v. p.1-4 | book chapter
+
+== sample_0007/ref_92, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "sayed hassen", "year": "2008", "article-title": "Frequency locking of an optical cavity using LQG integral control", "journal-title": "Proceedings of the 17th IFAC World Congress", "first-page": "1821"}
+  early stop 20: 20 author_title 061901298721 10.1088/0953-4075/42/17/175501 [TO JUDGE]
+     Frequency Locking Of An Optical Cavity Using Linear–Quadratic Gaussian Integral Control | Hassen, S Z Sayed; Heurs, M.; Huntington, E H | 2009-08-10 | Journal Of Physics B: Atomic, Molecular And Optical Physics | v.42 p.175501 | journal article
+  best candidate 20: 30 author_title 062601353581 10.3182/20080706-5-kr-1001.00311 [correct]
+     Frequency Locking Of An Optical Cavity Using LQG Integral Control | Hassen, S.Z. Sayed; Huntington, E.H.; Petersen, I.R. | 2008 | IFAC Proceedings Volumes | v.41 p.1821-1826 | journal article
+  early stop 18: 19 author_title 061502571050 10.1109/acc.2010.5531631 [TO JUDGE]
+     A Time-Varying Kalman Filter Approach To Integral LQG Frequency Locking Of An Optical Cavity | Hassen, S Z Sayed; Petersen, I R | 2010-06 | Proceedings Of The 2010 American Control Conference | v. p. | proceedings article
+
+== sample_0007/ref_94, thresholds where the two modes differ: [18]
+  FIELDS: {"author": "Satimov", "year": "1982", "article-title": "On a pursuit problem for n-person linear differential and discrete games with integral constraints", "journal-title": "Mathematics of the USSR-Sbornik", "volume": "118", "first-page": "456"}
+  early stop 18: 18 author_title 062101201904 10.1007/bf01069203 [TO JUDGE]
+     Pursuit Problems In Nonlinear Differential Games | Satimov, N. | 1975 | Cybernetics And Systems Analysis | v.9 p.469-475 | journal article
+  best candidate 18: 20 author_title 0630231608 10.1070/sm1983v046n04abeh002946 [correct]
+     ON A PURSUIT PROBLEM FORn-PERSON LINEAR DIFFERENTIAL AND DISCRETE GAMES WITH INTEGRAL CONSTRAINTS | Satimov, N; Rikhsiev, B B; Khamdamov, A A | 1983-04-30 | Mathematics Of The USSR-Sbornik | v.46 p.459-471 | journal article
+
+== sample_0008/ref_38, thresholds where the two modes differ: [18]
+  FIELDS: {"author": "Payne", "year": "2002", "article-title": "The concept of cat primary visual cortex"}
+  early stop 18: 18 author_title 06019244302 N/A [TO JUDGE]
+     The Concept Of Fascism | Payne, S G | 1980 | Who Where The Fascists | v. p.14-25 | book chapter
+  best candidate 18: 22 author_title 062303268270 10.1016/b978-012552104-8/50002-x [correct]
+     The Concept Of Cat Primary Visual Cortex | Payne, Bertram R.; Peters, Alan | 2002 | The Cat Primary Visual Cortex | v. p.1-129 | book chapter
+
+== sample_0008/ref_65, thresholds where the two modes differ: [18]
+  FIELDS: {"author": "JM Keynes", "year": "1935", "volume-title": "The General Theory of Employment, Interest and Money"}
+  TEXT: Keynes, J.M. (1935). The General Theory of Employment, Interest and Money. New York: Harcourt Brace and Company.
+  early stop 18: 18 author_title 06019152680 N/A [TO JUDGE]
+     The General Theory Of Employment (Collected Writings | Keynes, John Maynard | 1973 |  | v. p.109-123 | book
+  best candidate 18: 21 author_title 06019273289 no DOI [correct_record_without_doi]
+     The General Theory Of Employment, Interest And Money | Keynes, John | 2011 |  | v. p. | book
+
+== sample_0009/ref_29, thresholds where the two modes differ: [18]
+  TEXT: Wang, C., Liu, Z.: Graph representation learning by ensemble aggregating subgraphs via mutual information maximization. arXiv preprint arXiv:2103.13125 (2021)
+  early stop 18: 19 author_title 06012401404 10.1016/j.patrec.2025.04.006 [TO JUDGE]
+     Information Enhancement Graph Representation Learning | Wang, Jince; Peng, Jian; Huang, Feihu | 2025-07 | Pattern Recognition Letters | v.193 p.36-42 | journal article
+  best candidate 18: 22 author_title 061802913147 10.1145/3447548.3470824 [wrong]
+     Graph Representation Learning | Jin, Wei; Ma, Yao; Wang, Yiqi | 2021-08-14 | Proceedings Of The 27Th ACM SIGKDD Conference On Knowledge Discovery & | v. p. | proceedings article
+
+== sample_0010/ref_94, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Murphey, MD", "year": "2004", "article-title": "From the Archives of the AFIP: benign musculoskeletal lipomatous lesions.", "volume": "24", "first-page": "1433"}
+  TEXT: Murphey, MD, CarrollJF, FlemmingDJ, PopeTL, GannonFH, and KransdorfMJ. From the Archives of the AFIP: benign musculoskeletal lipomatous lesions.Radiographics2004. 24 (5):1433–1466.
+  early stop 20: 21 author_title 062301696824 10.1148/radiographics.22.5.g02se281191 [TO JUDGE]
+     From The Archives Of The AFIP | Smith, Stacy E.; Murphey, Mark D.; Motamedi, Kambiz | 2002-09 | RadioGraphics | v.22 p.1191-1216 | journal article
+  best candidate 20: 33 author_title 062501700389 10.1148/rg.245045120 [correct]
+     From The Archives Of The AFIP | Murphey, Mark D.; Carroll, John F.; Flemming, Donald J. | 2004-09 | RadioGraphics | v.24 p.1433-1466 | journal article
+  early stop 18: 18 author_title 062201694043 10.1148/radiographics.14.4.7938770 [TO JUDGE]
+     From The Archives Of The AFIP. Musculoskeletal Malignant Fibrous Histiocytoma: Radiologic-Pathologic Correlation. | Murphey, M D; Gross, T M; Rosenthal, H G | 1994-07 | RadioGraphics | v.14 p.807-826 | journal article
+
+== sample_0011/ref_34, thresholds where the two modes differ: [26, 24, 22, 20, 18]
+  FIELDS: {"author": "Freeman", "year": "1995", "article-title": "The ’national system of innovation’ in historical perspective", "journal-title": "Camb. J. Econ.", "volume": "19", "first-page": "5"}
+  early stop 26: 29 year_author_page 06020317736 N/A [correct_record_without_doi]
+     The National Systems Of Innovation In A Historic Perspective | Freeman, C | 1995 | Cambridge Journal Of Economics | v.18 p.5-24 | journal article
+  best candidate 26: 33 year_author_page 062601283369 10.1093/oxfordjournals.cje.a035309 [TO JUDGE]
+     The ‘National System Of Innovation’ In Historical Perspective | Freeman, C | 1995-02 | Cambridge Journal Of Economics | v.19 p.5-24 | journal article
+
+== sample_0011/ref_45, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Zhang", "year": "2019", "article-title": "Roles of microRNAs in establishing and modulating stem cell potential", "journal-title": "Int J Mol Sci", "volume": "20", "first-page": "2643"}
+  early stop 20: 21 author_title 061801420336 10.3390/ijms21113894 [TO JUDGE]
+     Correction: Zhang, Z.; Et Al. Roles Of MicroRNAs In Establishing And Modulating Stem Cell Potential. Int. J. Mol. Sci. 2019, 20, 3643 | Zhang, Zhenwu; Zhuang, Lili; Lin, Chao-Po | 2020-05-29 | International Journal Of Molecular Sciences | v.21 p.3894 | journal article
+  best candidate 20: 25 author_title 062501417664 10.3390/ijms20153643 [correct]
+     Roles Of MicroRNAs In Establishing And Modulating Stem Cell Potential | Zhang, Zhenwu; Zhuang, Lili; Lin, Chao-Po | 2019-07-25 | International Journal Of Molecular Sciences | v.20 p.3643 | journal article
+
+== sample_0012/ref_38, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "sarabandi", "year": "2008", "article-title": "Miniaturized-element frequency selective surfaces", "journal-title": "Proc Int Union Radio Sci Gen Assem", "first-page": "220"}
+  early stop 20: 21 author_title 06160695243 10.1109/tap.2013.2291236 [TO JUDGE]
+     Wideband, Wide Angle, Polarization Independent RCS Reduction Using Nonabsorptive Miniaturized-Element Frequency Selective Surfaces | Edalati, Arezou; Sarabandi, Kamal | 2014-02 | IEEE Transactions On Antennas And Propagation | v.62 p.747-754 | journal article
+  best candidate 20: 22 author_title 062103143737 10.1109/aps.2008.4620043 [wrong]
+     Multi-layer Miniaturized-Element Frequency Selective Surfaces | Bayatpur, F.; Sarabandi, K. | 2008-07 | 2008 IEEE Antennas And Propagation Society International Symposium | v. p. | proceedings article
+
+== sample_0013/ref_68, thresholds where the two modes differ: [20, 18]
+  TEXT: Anderson N. R., Gasteiger R. M. (2008). Innovation and creativity in organisations: Individual and work team research findings and implications for government policy . In: B. Nooteboom, E. Stam (eds.). Micro‑foundations for innovation policy. Amsterdam: Amsterdam University Press, рр. 249—271.
+  early stop 20: 20 author_title 06120965287 10.1177/0149206314527128 [TO JUDGE]
+     Innovation And Creativity In Organizations | Anderson, Neil; Potočnik, Kristina; Zhou, Jing | 2014-03-17 | Journal Of Management | v.40 p.1297-1333 | journal article
+  best candidate 20: 22 author_title 06402695411 10.1515/9789048501304-012 [correct]
+     9. Innovation And Creativity In Organisations: Individual And Work Team Research Findings And Implications For Government Policy | Anderson, Neil R.; Gasteiger, Rosina M. | 2008-12-31 | Micro-Foundations For Innovation Policy | v. p.249-272 | book chapter
+
+== sample_0013/ref_85, thresholds where the two modes differ: [22, 20, 18]
+  FIELDS: {"author": "Feng", "year": "2020", "article-title": "A Statistical Learning Approach to Modal Regression", "journal-title": "Journal of Machine Learning Research", "volume": "21", "first-page": "1"}
+  early stop 22: 22 author_title 06022296173 N/A [TO JUDGE]
+     A Statistical Learning Approach To Modal Regression | Feng, Yunlong; Fan, Jun; Suykens, Johan A. K. | 2020 |  | v. p. | preprint
+  best candidate 22: 25 author_title 061101993152 10.1155/2021/5576480 [wrong]
+     The Rock Burst Hazard Evaluation Using Statistical Learning Approaches | Chen, Jie; Gao, Jingkuan; Pu, Yuanyuan | 2021-04-05 | Shock And Vibration | v.2021 p.1-11 | journal article
+
+== sample_0014/ref_18, thresholds where the two modes differ: [18]
+  FIELDS: {"author": "LD Zhu", "year": "2012", "journal-title": "J Northeast Univ", "volume": "33", "first-page": "111"}
+  TEXT: Zhu LD, Li H, Yang JY (2012) Research on theoretical modeling of 3D chip of orthogonal turn-milling (in Chinese). J Northeast Univ 33(1):111–115
+  early stop 18: 18 year_author_page 061602020936 10.3343/alm.2013.33.2.111 [TO JUDGE]
+     Surveillance Of Antimicrobial Susceptibility Patterns Among Shigella Species Isolated In China During The 7-Year Period Of 2005-2011 | Yang, Haifei; Chen, Guosheng; Zhu, Yulin | 2013-03-01 | Annals Of Laboratory Medicine | v.33 p.111-115 | journal article
+  best candidate 18: 19 year_author_page 06240417038 10.3233/jad-2012-129033 [wrong]
+     Amyloid-β Peptide: Dr. Jekyll Or Mr. Hyde? | Puzzo, Daniela; Arancio, Ottavio | 2012-12-27 | Journal Of Alzheimer's Disease | v.33 p.111-120 | journal article
+
+== sample_0014/ref_3, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "A Gramberg", "year": "1923", "volume-title": "Berlin"}
+  TEXT: Gramberg, A.: Technische Messungen, 5. Aufl. Berlin 1923.
+  early stop 20: 21 author_title 0617053168 10.1007/978-3-662-36255-6 [TO JUDGE]
+     Technische Messungen Bei Maschinenuntersuchungen Und Zur Betriebskontrolle | Gramberg, A. | 1920 |  | v. p. | book
+  best candidate 20: 22 author_title 0622053103 10.1007/978-3-662-02026-5 [correct]
+     Technische Messungen Bei Maschinenuntersuchungen Und Zur Betriebskontrolle | Gramberg, Anton | 1923 |  | v. p. | book
+
+== sample_0014/ref_34, thresholds where the two modes differ: [20, 18]
+  TEXT: Mazzoleni, Gianpietro. “The Media and the Growth of Neo-Populism in Contemporary Democracies.” In The Media and Neo-Populism: A Contemporary Comparative Analysis, edited by Gianpetro Mazzoleni, Julianne Stewart, and Bruce Horsfield, 1–20. Westport, CT: Praeger, 2003.
+  early stop 20: 21 author_title 06019283544 N/A [TO JUDGE]
+     The Media And The Growth Of Neo- Populism In Contemporary Democracies | Mazzoleni, G | 2003 | The Media And Neo-Populism: A Contemporary Comparative Analysis | v. p.1-20 | book chapter
+  best candidate 20: 22 author_title 06020091698 no DOI [correct_record_without_doi]
+     The Media And The Growth Of Neo-Populism In Contemporary Democracies | Mazzoleni, G | 2003 | The Media And Neo-Populism. A Comparative Analysis | v. p.1-20 | book chapter
+  early stop 18: 18 author_title 06019202405 N/A [TO JUDGE]
+     The Media And Neo-populism. A Contemporary Comparative Analysis | Mazzoleni, G; Stewart, J; Horsfield, B | 2003 |  | v. p. | book
+
+== sample_0014/ref_79, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "bertinetto", "year": "0", "article-title": "Fully-convolutional siamese networks for object tracking", "journal-title": "Proc Comput Vision &#x2013; ECCV 2016 Workshops", "first-page": "850"}
+  early stop 20: 21 author_title 06022288229 N/A [TO JUDGE]
+     Fully-Convolutional Siamese Networks For Object Tracking | Bertinetto, Luca; Valmadre, Jack; Henriques, João F. | 2021 |  | v. p. | preprint
+  best candidate 20: 29 author_title 06302789408 10.1007/978-3-319-48881-3_56 [correct]
+     Fully-Convolutional Siamese Networks For Object Tracking | Bertinetto, Luca; Valmadre, Jack; Henriques, João F. | 2016 | Journal On Data Semantics | v. p.850-865 | book chapter
+
+== sample_0015/ref_60, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Lin", "year": "2013", "article-title": "Network in network", "journal-title": "arXiv preprint arXiv:13124400"}
+  early stop 20: 21 author_title 06010640318 10.1016/j.inpsyc.2025.100092 [TO JUDGE]
+     Neural Network Disruptions Between Default Mode Network And Salience Network In Mild Cognitive Impairment With Neuropsychiatric Symptoms | Pan, Chenxi; Li, Renren; Yuan, Xiao | 2025-05 | International Psychogeriatrics | v. p.100092 | journal article
+  best candidate 20: 22 author_title 06020126590 no DOI [correct_record_without_doi]
+     Network In Network | Lin, M; Chen, Q; Yan, S | 2013 | Computing Research Repository | v. p. | proceedings article
+  early stop 18: 18 author_title 06010239698 10.1007/s11707-025-1148-z [TO JUDGE]
+     Structural Resilience Analysis Of Rural Networks Based On Complex Network Theory | Tang, Xiaofei; Cao, Yifan; Lin, Wenhui | 2025-04-12 | Frontiers Of Earth Science | v.19 p.291-303 | journal article
+
+== sample_0016/ref_24, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "Gao", "year": "2024", "article-title": "Performance investigation of solar-assisted supercritical compressed carbon dioxide energy storage systems", "journal-title": "J. Storage Mater.", "volume": "79"}
+  early stop 20: 20 author_title 0605748354 10.1016/j.est.2024.115096 [TO JUDGE]
+     Performance Investigation Of Solar-Assisted Supercritical Liquid Carbon Dioxide Energy Storage Systems | Gao, Chao | 2025-02 | Journal Of Energy Storage | v.108 p.115096 | journal article
+  best candidate 20: 22 author_title 06504668951 10.1016/j.est.2023.110179 [correct]
+     Performance Investigation Of Solar-Assisted Supercritical Compressed Carbon Dioxide Energy Storage Systems | Gao, Chao | 2024-02 | Journal Of Energy Storage | v.79 p.110179 | journal article
+
+== sample_0017/ref_44, thresholds where the two modes differ: [18]
+  FIELDS: {"author": "C.M. Kim", "year": "1992", "journal-title": "Oncogene", "volume": "7", "first-page": "1525"}
+  TEXT: Kim CM, Vogel J, Jay G, et al. The HIV tat gene transforms human keratinocytes. Oncogene 1992;7:1525–1529.
+  early stop 18: 18 author_title 061601132214 10.1111/j.1467-2494.2004.00244_2.x [TO JUDGE]
+     20-O-beta-D-Glucopyranosyl-20 (S)-protopanaxadiol (Compound K) Induces Expression Of Hyaluronan Synthase 2 Gene In Transformed Human Keratinocytes And Fibroblasts And Increases Hyaluronan In Hairless Mouse Skin | Kim, S.; Kang, B. Y.; Cho, S. Y. | 2004-12 | Pediatric Allergy And Immunology | v.26 p.317-318 | journal article
+  best candidate 18: 21 author_title 061703168349 10.1016/b978-1-4160-0236-9.00110-3 [wrong]
+     Gene | Parvizi, Javad; Kim, Gregory K. | 2010 | High Yield Orthopaedics | v. p.205-207 | book chapter
+
+== sample_0018/ref_6, thresholds where the two modes differ: [18]
+  FIELDS: {"author": "hung", "year": "2013", "article-title": "Profitability of Applying Simple MovingAverage Trading Rules for the Vietnamese Stock Market", "journal-title": "Journal of Business Management", "volume": "2", "first-page": "22"}
+  early stop 18: 19 year_author_page 06102527518 10.4103/2277-9183.113209 [TO JUDGE]
+     A Review On Wastewater Disinfection | Hashemi, Hassan; Bovini, AmirMohammadi; Hung, YungTse | 2013 | International Journal Of Environmental Health Engineering | v.2 p.22 | journal article
+  best candidate 18: 25 year_volume_page 062201943447 10.12735/jbm.v2i3p22 [correct]
+     Profitability Of Applying Simple Moving Average Trading Rules For The Vietnamese Stock Market | Nguyen, Hoang Hung; Department Of Finance And Banking Industrial University Of Ho Chi Minh City Vietnam | 2013-09-28 | Journal Of Business And Management | v.2 p.22-31 | journal article
+
+== sample_0019/ref_97, thresholds where the two modes differ: [20, 18]
+  FIELDS: {"author": "MB Steger", "year": "2017", "volume-title": "Globalization: a very short introduction"}
+  TEXT: Steger MB (2017) Globalization: a very short introduction, vol 86. Oxford University Press
+  early stop 20: 20 author_title 06019528934 10.1136/sbmj.0307258 [TO JUDGE]
+     Globalization: A Very Short Introduc- Tion | Steger, M B | 2003 |  | v. p. | book
+  best candidate 20: 22 author_title 06302592680 10.1093/actrade/9780198779551.001.0001 [correct]
+     Globalization: A Very Short Introduction (4Th Edn) | Steger, Manfred B. | 2017-04 |  | v. p. | book
+

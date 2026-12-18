@@ -1,0 +1,20 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b2,2012,,,Deonna,,The emotions: A philosophical introduction,,,,,0,,,No,,No,Yes,0
+b4,2014,,,Dreier,Can reasons fundamentalism answer the normative question?,,,,,,0,,,No,,No,Yes,0
+b5,2014,,155,Dreier,Another world,,,,,21,21,,21,No,,No,Yes,0
+b7,2011,,,Enoch,,Taking morality seriously,,,,,0,,,No,,No,Yes,0
+b8,1990,,,Gibbard,,"Wise choices, apt feelings",,,,,0,,,No,,No,Yes,0
+b9,2003,,,Gibbard,,Thinking how to live,,,,,0,,,No,,No,Yes,0
+b10,1992,,,Green,,The emotions: A philosophical theory,,,,,0,,,No,,No,Yes,0
+b11,1996,,,Korsgaard,,Sources of normativity,,,,,0,,,No,,No,Yes,0
+b12,2008,,,Korsgaard,Realism and constructivism in twentieth century moral philosophy,,,,,,0,,,No,,No,Yes,0
+b15,2001,,,Nussbaum,,Upheavals of thought,,,,,0,,,No,,No,Yes,0
+b16,2011,,,Parfit,,On what matters,,,,,0,,,No,,No,Yes,0
+b17,2013,,,Roberts,,Emotions in the moral life,,,,,0,,,No,,No,Yes,0
+b18,1998,,,Scanlon,,What we owe to each other,,,,,0,,,No,,No,Yes,0
+b19,2014,,,Scanlon,,Being realistic about reasons,,,,,0,,,No,,No,Yes,0
+b21,2003,,,Shafer-Landau,,Moral realism: A defense,,,,,0,,,No,,No,Yes,0
+b22,1994,,,Smith,,The moral problem,,,,,0,,,No,,No,Yes,0
+b23,2006,1,235,Tanenbaum,Direction of fit and motivational cognitivism,,,,,7,7,,7,No,,No,Yes,0
+b24,1979,,,Williams,Internal and external reasons,,,,,,0,,,No,,No,Yes,0
+b26,1998,91,173,Zangwill,Directions of fit and normative functionalism,,,,,19,19,,,No,,No,Yes,0

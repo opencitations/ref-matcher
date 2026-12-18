@@ -1,0 +1,94 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,2003,,,J.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_2,2001,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,,,,,,,,,Le Gros Clark W. E. The Antecedents of Man (1959).,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,2021,,,T,,,,,"Clark T, Foster L, Bryman A, et al. (2021) Bryman's Social Research Methods. Oxford: Oxford University Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,1857,103,218,Wöhler,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,,,,,,,,,"Garrido, A. (2016). Modelització i models en la formació inicial de mestres de primària des de la perspectiva de la pràctica científica [Modeling and models in the initial training of primary school teachers from the perspective of scientific practice]. Doctoral thesis. Universitat Autònoma de Barcelona.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,1999,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,,,,,,,,,The National Archives (2021d) Project Omega. https://www.nationalarchives.gov.uk/about/our-role/plans-policies-performance-and-projects/our-plans/our-digital-cataloguing-practices/project-omega/. Accessed 15 June 2021d,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,1992,311,,C.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,2020,,,J.,,,,,"Juan J. Casafranca, Gabriel Cirio, Alejandro Rodríguez, Eder Miguel, and Miguel A. Otaduy. 2020. Mixing Yarns and Triangles in Cloth Simulation. Computer Graphics Forum 39, 2 (2020).",3,3,N/A,N/A,No,,No,Yes,0
+ref_11,,,,,,,,,"Stanley MA, Averill PM: Strategies for treating generalized anxiety in the eldery, in Handbook of Counseling and Psychotherapy With Older Adults. Edited by Duffy M. Chichester, UK, Wiley, 1999, pp 511–525",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,2010,,39,Kondrat,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,1983,,140,Dunbar,,,,,"Dunbar, B. S., 1983, Morphological, biochemical and immunochemical characterization of the mammalian zona pellucida, in: Mechanism and Control of Mammalian Fertilization ( J. F. Hartmann, ed.), Academic Press, New York, pp. 140–177.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,1991,40,1,M.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,1916,,,Keyserling,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,1981,,,WT,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,1939,11,657,Gurjanowa,,,,,"Gurjanowa, E. N., u. J. K. Syrkin: Acta Physicochim. USSR. 11 (1939) 657.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_19,1972,,,Bear,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,2009,27,197,Filippucci,Ultrasound imaging for the rheumatologist. XX. Sonographic assessment of hand and wrist joint involvement in rheumatoid arthritis: comparison between two- and three-dimensional ultrasonography,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_21,2011,,,Kline,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,1985,,,Ripley,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,1979,,4,Rhoades,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,2002,,221,Wunsch,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,1992,3,5,Heng,Dong zhi men (Winter’s gate),,,,,10,10,N/A,N/A,No,,No,Yes,0
+ref_26,2000,18,293,Varga,,,,,"Varga I, von Bohlen A, Záray G, Klockenkämper R (2000) J Trace Microprobe Tech 18:293–302",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,2017,,,Goldsborough,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,1970,24,1287,M.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,1985,61,265,I,Interferon‐γ induces HLA‐DR expression by thyroid epithelium,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,2020,20,220,M,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,1988,,,T.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,2010,33,1419,G,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,,,,,,,,,"Toloza A. C. . 2010. Bioactividad y toxicidad de componentes de aceites esenciales vegetales, en Pediculus humanus capitis (Phthiraptera: Pediculidae) resistentes a insecticidas piretroides. Ph.D., Universidad de Buenos Aires (UBA), Buenos Aires, Argentina.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,,,,,,,,,"Laurent, S. 2013. “Adoption et mariage homosexuel: Les faits pour comprendre.” Le Monde, January 30.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,1994,,,W.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,,,,,,,,,Van BogartJ(2000)Motion analysis technologies.Pediatric Gait IEEE CNF,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,2004,78,203,Li,"Helium and argon isotope systematic in fluid inclusion of the gold deposits along the Daduhe River, Sichuan province, South-Western China",,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_38,2008,,220,sarabandi,Miniaturized-element frequency selective surfaces,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_39,,18,60,D.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_40,,,,,,,,,"Sander S. P., Golden D. M., Kurylo M. J., Moortgat G. K., Wine P. H., Ravishankara A. R., Kolb C. E., Molina M. J., Finlayson-Pitts B. J., Huie R. E. and Orkin V. L. (2006). Chemical Kinetics and Photochemical Data for Use in Atmospheric Studies Evaluation Number 15. JPL Publication 06–2. Pasadena, CA, Jet Propulsion Laboratory, California Institute of Technology.",11,11,N/A,N/A,No,,No,Yes,0
+ref_41,,,,,,,,,"Tiersch, T.R., Yang, H., Jenkins, J.A. and Dong, Q. (2007) Sperm Cryopreservation in Fish and Shellfish. Society for Reproduction and Fertility, 65, 493-508.",19,19,N/A,N/A,No,,No,Yes,0
+ref_43,,,,BRECHT,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,1956,76,976,Rose,,,,,"A. Rose and N. Strassburg:Stahl Eisen, 1956, vol. 76, p. 976.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,2005,,,recasens,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,2006,44,1006,C,Phage typing of indigenous soybean rhizobia and relationship of a phage group strains for their asymbiotic and symbiotic nitrogen fixation,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_47,1994,,,ML,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_48,1993,,,NJ,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,2008,,,Oosten,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,2002,,,Wang,The Prospect of Anti–Monopoly Law in China,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_51,2018,,,EPPO,,,,,"EPPO (2018a) Chrysomphalus aonidum (CHRYFI). EPPO Global Database. European and Mediterranean Plant Protection Organization, Paris, France. Available at: https://gd.eppo.int/taxon/CHRYFI",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,2002,37,441,Wolak,Close online relationships in a national sample of adolescents,,,,,7,7,N/A,N/A,No,,No,Yes,0
+ref_53,2008,,,Erica,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,2000,,,Margo,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,2012,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,2016,5,126,Collins,Resistance training and co-supplementation with creatine and protein in older subjects with frailty,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_57,1992,,,Bergson,,,,,"“Communist Economic Efficiency Revisited,” American Economic Review, May 1992.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,,,,,,,,,"Ederer, I., and Stark, A. (2021, November 12). Molds Produced in a 3D Metal Printer. Available online: https://www.spotlightmetal.com/molds-produced-in-a-3d-metal-printer-a-786600/.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,2014,38,71,Neamatollahi,,,,,"Neamatollahi H, Mehrabkhani M, Ghafarpour S, Ghasemi A. Evaluation of Mashhad Dental School Students’ motives and viewpoints on their Career choices in 2010. J Mashhad Dent Sch. 2014;38(1):71–84.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_60,2013,,,J,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,1980,20,157,JD,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,1983,24,19,orzech,U.S. Navy Saturation Diving Aids Oceanographic Research,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,,,,,,,,,"Klein, S.A. and Tyler, C.W. (1981) Phase discrimination using single and compound gratings, Invest. ophthal. Visual Science, Suppl. 20, 124.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,,,,,,,,,"—— (1997) To Speak or Not to Speak: The Rights of Persons Belonging to Linguistic Minorities; 〈http://www.unesco.org/most/ln2pol3.htm〉 accessed August 25, 2011.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,1983,,63,Irikura,Semi-empirical estimation of strong ground motions during large earthquakes,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,2006,346,201,Kuspa,,,,,Kuspa A (2006) Restriction enzyme-mediated integration (REMI) mutagenesis. Methods Mol Biol 346:201–209,11,11,N/A,N/A,No,,No,Yes,0
+ref_68,2012,1,172,Medudhula,"Analysis of water quality using physicochemical parameters in lower manair reservoir of Karinagar district, Andhra Pradesh",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_69,2018,,,,Root contrastiveness and V2: a supra-informational status. The case of two north-eastern Italian dialects.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,1995,,,,"Chronicon Helveticum. Aegidius Tschudi, Bernard Stettler.",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,,,,,,,,,"See, e.g., Supreme Court 11 April 2006, NJ (2006) p. 393, annotated by Y. Buruma.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,,,,,,,,,"(6). Mendenhall W, Reinmuth J. Estadística para administración y economía 4a ed. New York: wadsworth internacional iberoame-ricana; 2009. p. 418 -422.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_73,,,,,,,,,"K.T. Liu, J.G. Duh, J. Non-crys. Solids, in revision.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,,,,,,,,,"Chinese Herbal Medicine Company (1994). The Chinese Traditional Medicine Resource Records; Science Press: Beijing, China. pp. 1241-1243.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,1980,,,Jaeger,,,,,"Jaeger W (1980) Mechanical behavior of hot mix asphalt specimens (Mechanisches Verhalten von Asphaltprobekörpern). Publication of the Institute of Road and Railway Engineering, University of Karlsruhe, Germany",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,1982,Vol. 2,170,Davies,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_78,,,,,,,,,"Van der Heijden, P. G. M. 2007. Training on fisheries management for staff of South Indian Federation of Fishermen Societies (SIFFS), 26 November - 4 December 2007, Trivandrum, Kerala, India, Wageningen International: 16. http://edepot.wur.nl/3684",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_79,1960,13,265,N.,,,,,"N. N., Wäschereitechnik und -chemie 13, 265 (1960).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_80,2011,,,H.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_81,,,,,,,,,"Jahed HA, Arasteh HR, Jaafari P, [Explaining of Individual Factors Influencing Commercialization of Research Results; The Case of Islamic Azad University of Science and Research Branch]. Journal of Science and Technology Policy 2011; 4 (1):1- 16. [Persian]",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,2004,d70,72002,acosta,The underlying event in hard interactions at the Tevatron pp collider,,,,,20,20,N/A,N/A,No,,No,Yes,0
+ref_83,1999,,,,Assessment in the Arts: Elementary-Aged Students as Qualitative Assessors of Their Own and Peers Musical Compositions.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,1998,,98,Murthy,A finite volume method for radiative heat transfer using nstructured Meshes,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_85,2012,27,,Kashif,An improved particle swarm optimization (PSO)-based MPPT for PV with reduced Steady-State oscillation,,,,,10,10,N/A,N/A,No,,No,Yes,0
+ref_86,1999,1,285,hu,Document image layout comparison and classification,,,,,16,16,N/A,N/A,No,,No,Yes,0
+ref_87,2012,,27,Liebe,Überlebensfähigkeit von Clavibacter michiganensis ssp. sepedonicus,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,,,,B,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,1983,12,34,H.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_90,,,,,,,,,"Chem. Abstr., 79, 19737y (1973).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_91,2011,,,,The Moral Person of the State: Emer de Vattel and the Foundations of International Legal Order,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_92,2000,14,941,Eatock,Special issue on Marine Hydroelasticity—Foreword/editorial,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_95,2011,,47,Shiau,Analytical optimal hedging with explicit incorporation of reservoir release and carryover storage targets,,,,,22,22,N/A,N/A,No,,No,Yes,0
+ref_96,,,,,,,,,Emory Univ (1993) US 5 210 085 USA‐prior. 1990.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_97,2009,,,Frankema,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,2001,,,Hu,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,2012,202,45,Guangnan,IoT (Internet of Things) control system facing rehabilitation training of hemiplegic patients,,,,,11,11,N/A,N/A,No,,No,Yes,0

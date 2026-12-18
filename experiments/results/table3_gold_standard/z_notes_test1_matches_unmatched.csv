@@ -1,0 +1,8 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2018,,,Carlson,America’s War on Standards,,,,,,0,,,No,,No,Yes,0
+b1,2004,,,Sowell,,Affirmative Action Around the World: An Empirical Study,,,,,0,,,No,,No,Yes,0
+b2,2017,,,Eilperin,Trump Administration Plans to Minimize Civil Rights Efforts in Agencies,,,,,,0,,,No,,No,Yes,0
+b4,1991,29,1603,Donahue,Continuous Versus Episodic Change: The Impact of Civil Rights Policy on the Economic Status of Blacks,,,,,12,12,,,No,,No,Yes,0
+b5,2013,,,,,Federal Contractor Compliance Manual,,,,,0,,,No,,No,Yes,0
+b10,1996,86,298,Anderson,The Ebb and Flow of Enforcing Executive Order 11246,,,,,15,15,,,No,,No,Yes,0
+b12,2003,,,Pincus,,Reverse Discrimination: Dismantling the Myth,,,,,0,,,No,,No,Yes,0

@@ -1,0 +1,19 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,1970,,,,,,,,,,0,,,No,,No,Yes,0
+b1,2018,,,,,,,,,,0,,,No,,No,Yes,0
+b2,2018,,,,,,,,,,0,,,No,,No,Yes,0
+b5,2002,,,Conover,,,,,,,0,,,No,,No,Yes,0
+b7,1991,79,197,Ebbinge,The impact of hunting on mortality rates and spatial distribution of geese wintering in the Western Palearctic,,,,,12,12,,,No,,No,Yes,0
+b14,2018,,,Jensen,"AEWA International Species Management Plan for the Barnacle Goose (Branta leucopsis) - Russia/ Germany  & Netherlands population, East Greenland/Scotland & Ireland population, Svalbard/South-west Scotland population",,,,,,0,,,No,,No,Yes,0
+b16,2005,,,Lundin,"Cranes -where, when and why?",,,,,,0,,,No,,No,Yes,0
+b17,2012,,,Madsen,,International Species Management Plan for the Svalbard population of the pink‐footed goose Anser brachyrhynchus,,,,,0,,,No,,No,Yes,0
+b20,2011,,,Månsson,,Besiktnng av viltskador på gröda – med inriktning på fre‐ dade fåglar,,,,,0,,,No,,No,Yes,0
+b25,2019,,,Montràs-Janer,,Data from: Relating national levels of crop damage to the abundance of large grazing birds: Implications for management,,,,,0,,,No,,No,Yes,0
+b27,2016,,,Nilsson,,Common cranes in agricultural landscapes – linking space use and foraging patterns to conservation and damage prevention,,,,,0,,,No,,No,Yes,0
+b28,2016,,,Nilsson,,International counts of staging and winter‐ ing waterbirds and geese in Sweden,,,,,0,,,No,,No,Yes,0
+b29,2012,,,Ottosson,,Fåglarna i Sverige -Antal och förekomst,,,,,0,,,No,,No,Yes,0
+b32,2018,,,Powolny,AEWA International Single Species Management Plan for the greylag goose (Anser anser) -Northwest/ Southwest European population,,,,,,0,,,No,,No,Yes,0
+b33,2017,,,,,R: A language and environment for statistical comput‐ ing,,,,,0,,,No,,No,Yes,0
+b36,2018,,,Shah,Artportalen (Swedish species observation system),,,,,,0,,,No,,No,Yes,0
+b37,2014,,,Simpson,,,,,,,0,,,No,,No,Yes,0
+b42,2017,,,Zuur,,"Beginner’s guide to spa‐ tial, temporal and spatio‐temporal ecological data analysis with R‐INLA. Vol. I: Using GLM and GLMM",,,,,0,,,No,,No,Yes,0

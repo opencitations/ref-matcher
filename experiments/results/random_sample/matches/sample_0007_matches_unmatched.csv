@@ -1,0 +1,95 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,,,,,,,,,"Goodman, D. J. (2013). Cultural competency for social justice. Retrieved from https://acpacsje.wordpress.com/2013/02/05/cultural-competency-for-social-justice-by-diane-j-goodman-ed-d/",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_2,2020,19,84,Bonnette,A Technical report on the development of a real-time visual biofeedback system to optimize motor learning and movement deficit correction.,,,,,10,10,N/A,N/A,No,,No,Yes,0
+ref_4,,,,Id,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_5,2008,,,Lindstrom,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_6,2018,26,868,Eidenmüller,,,,,Eidenmüller H (2018b) Collateral damage: Brexit’s negative effects on regulatory competition and legal innovation in private law. Zeitschrift für Europäisches Privatrecht 26:868–891,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,2020,395,,Ting,,,,,"C. Ting, L.J. Bu, Chem. Eng. J. 395, 125134 (2020)",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,2002,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,,,,,,,,,"Eilers W. Iranische Beamtennamen in der keilschriftliche Überlieferung. Leipzig, 1940.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_10,,,,,,,,,"Lowenthal, David. 2003[1985].The Past is a Foreign Country. New York: Cambridge University Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_11,1987,77,680,Fama,The information in long maturity forward rates,,,,,11,11,N/A,N/A,No,,No,Yes,0
+ref_12,2016,19,258,Amara,,,,,"Amara, S., Macedo, J., Bendella, F., & Santos, A. (2016). Group formation in mobile computer supported collaborative learning contexts: A systematic literature review. Educational Technology & Society,
+                           19(2), 258–273.",19,19,N/A,N/A,No,,No,Yes,0
+ref_13,1998,,,Y.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_14,2009,,50,Christian,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,2023,9,015,K.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,,,,,,,,,"Campenhausen, H. von The Formation of the Christian Bible. English translation of Die Entstehung der christlichen Bibel (Tübingen: Mohr, 1968) by J. A. Baker (Philadelphia: Fortress, 1972).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_18,1975,,,International.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_20,,,,,,,,,Autres,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,,,,,,,,,"Raíces, Eduardo. “Prensa política para los nuevos tiempos: los inicios del semanario El Periodista de Buenos Aires en la inmediata posdictadura (1984)”. Sudamérica: Revista de Ciencias Sociales 7, no. 14 (2021): 261-292. https://fh.mdp.edu.ar/revistas/index.php/sudamerica/article/view/4542",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,1900,29,378,Schepowalnikov,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_24,1995,151,a617,Silvestri,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,1966,25,1773,JH,Fine structures of capillary and endocapillary layer as revealed by ruthenium red,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,2009,,,E.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,1990,,,Jones,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,,,,,,,,,"Farinacci, A., Köylüoğlu, M., 1985. Antalyna korayi n. sp. in the phyletic lineage of the Nezzazatidae (Foraminifera). Revue de Micropaléontologie, 28 (2): 103-108.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_29,1981,80–114,24,Prince,"Use of flow-duration curves to evaluate effects of urbanization on streamflow patterns on Long Island, New York",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,1998,27,520,Hughes,,,,,"Hughes K, Chua LH, Ong CN. Serum selenium in the general population of Singapore, 1993 to 1995. Ann Acad Med Singapore. 1998;27:520–3.",12,12,N/A,N/A,No,,No,Yes,0
+ref_31,0,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_32,2016,,,Toshihiro,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_33,2006,,,D5321,,,,,"ASTM D5321 (2006) Standard test method for determining the coefficient of soil and geosynthetic or geosynthetic and geosynthetic friction by the direct shear method. ASTM International, West Conshohocken",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,,,,,,,,,"Jones and associates (2020) 'Security Flaws in Smart Parking Systems: Manchester Teaches Us', Proceedings of The International Conference on Cybersecurity (ICC), 2020.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_35,2014,,CD008509,Campschroer,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_36,2017,,475,morozov,Assessment of corrosion under insulation and engineered temporary wraps using pulsed eddy-current techniques,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,2006,,,V.,,,,,"Gapeyev , V. , Garillot , F. , and Pierce , B. C . 2006. Statically typed document transformation: An Xtatic experience . In Proceedings of the International Workshop on Programming Language Technologies for XML (PLAN-X 2006 ). BRICS Notes Series NS-05-6, BRICS, Aarhus, Denmark, 2--13. Gapeyev, V., Garillot, F., and Pierce, B. C. 2006. Statically typed document transformation: An Xtatic experience. In Proceedings of the International Workshop on Programming Language Technologies for XML (PLAN-X 2006). BRICS Notes Series NS-05-6, BRICS, Aarhus, Denmark, 2--13.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_38,1997,,,Aretxaga,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_39,1944,,,Von,,,,,"Von Neuman, J., and Morgenstern, O. Theory of Games and Economic Behavior. Princeton: Princeton University Press, 1944.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_40,1988,8,,Ni,‘Therapeutic effect of berberine on 60 patients with type II diabetes mellitus and experimental research.’,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_41,2016,,,,Thermodynamics and structure of macromolecules from flat-histogram Monte Carlo simulations.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_42,1978,,,Reimers,,,,,"Reimers, N.F. and Shtil’mark, F.R., Osobo okhranyaemye prirodnye territorii (Special Protected Natural Areas), Moscow: Mysl’, 1978.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_43,1983,,,D.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_44,2018,,,Ali,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,,,,,,,,,"郭衎, 曹一鸣. 综合与实践: 从主题活动到项目学习[J]. 数学教育学报, 2022, 31(5): 9-13.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_46,,,,,,,,,"Verma T, Pearl J (1990) Equivalence and synthesis of causal models. In: Proceedings of the sixth annual conference on uncertainty in artificial intelligence table of contents. Elsevier Science Inc. New York, pp 255–270",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,1992,,,Messner,,,,,"Messner, M. A. (1992). Power at play: Sports and the problem on masculinity. Boston: Beacon Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_48,1989,,,Alexander,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,2008,,141,Stephen.,,,,,"Tierney Stephen. “Giving with one hand: Scottish devolution within a Unitary State,” in Sujit Choudhry (ed.), Constitutional Design for Divided Societies: Integration or Accommodation? (Oxford: Oxford University Press, 2008), pp. 141–172.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_50,1974,32,207,Serjeant,The Ports of Aden and Shihr,,,,,12,12,N/A,N/A,No,,No,Yes,0
+ref_51,2017,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_52,1957,106,221,R,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_53,1964,,,̀res,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_54,,,,,,,,,"Biagiaretti Liberi. Un'amicizia difficile, Milano, Bompiani, 1945.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_55,,,,,,,,,"Mandal S., red. 2013. Journeys: Indian Travel Writing, Creative Books, New Delhi.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_56,1964,19,960,Dzyaloshinskii,,,,,"Dzyaloshinskii, I. Theory of helicoidal structures in antiferromagnets. 1. Nonmetals. Sov. Phys. JETP 19, 960–971 (1964).",12,12,N/A,N/A,No,,No,Yes,0
+ref_57,2024,,,Klooster,A trend-based analysis of packaging material amounts per capita per day,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_58,,,,,,,,,"Kynge, J. (2002). Pyramid of power behind numbers game. Financial Times, February 27",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_59,2002,28,115,Antonen,,,,,"Antonen, E.G., Meigal, A.Yu., Gerasimova, L.I., and Lupandin, Yu.V., Electromyographic Parameters of Muscle Fatigue in Patients with Parkinsonism, Fiziol. Chel., 2002, vol. 28, no. 4, p. 115.",11,11,N/A,N/A,No,,No,Yes,0
+ref_60,,,,,,,,,"Bentley JT , Adamson R . Gender differences in the careers of academic scientists and engineers: A literature review. Special Report. 2003;",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_61,2004,,,,Le projet de traité établissant une Constitution pour l’Europe,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_62,1967,8,231,B.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_63,,,,,,,,,"Favez G. Lung diseases due to atypical mycobacteria. Schweiz. Med. Wochenschr., 1975, vol. 105, no. 31, pp. 987–991.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_64,1938,148,290,Sturzo,Possession and Power,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_65,2023,35,48,Luo,Defining and measuring core collaborators in scientific research cooperation: a measurement method based on the H-index,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_66,,,,,,,,,Pubchem/NCBI n.d. https://pubchem.ncbi.nlm.nih.gov/source/hsdb/838#section=Human-Toxicity-Excerpts-(Complete) (Accessed 31 may 2021).,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_67,,,,,,,,,Australian Register of Therapeutic Goods . ARTG ID 128332 – public ARTG summary (2017). http://search.tga.gov.au/s/search.html?collection=tga-artg&profile=record&meta_i=128332.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_68,,,,,,,,,"Kvale, S., and Brinkmann, S. (2009). Interviews: Learning the Craft of Qualitative Research Interviewing, Sage.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_70,,,,,,,,,VDI-Nachrichten: Nr. 3 (17.1.1997). S. 16; Nr. 9 (28.2.1997). S. 15,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_71,1940,,,Hammett,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_72,1963,6,23,Kaye,"The interpretation of the Mesozoic ostracod genera of the Family Cytherideidae Sars, 1925",,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_73,1986,11,169,Carisson,,,,,"D. Carisson, Polym. News,11, 169 (1986).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_74,1858,,,,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_75,1993,7,158,H.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_76,,,,,,,,,"Rancière, Jacques, Disagreement. Politics and Philosophy [1995], Minneapolis, University of Minnesota Press, 2004.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_77,,,,,,,,,"Raskin A, Eschrich G, Dejou J, About I. In vitro microleakage of Biodentine as a dentin substitute compared to Fuji II LC in cervical lining restorations. J Adhes Dent 2012 Dec;14(6):535-542.",10,10,N/A,N/A,No,,No,Yes,0
+ref_78,,,,,,,,,"IEEE 80211 Working Group (2012). Part 11: wireless LAN medium access control (MAC) and physical layer (PHY) specifications. In IEEE standard for information technology–telecommunications and information exchange between systems local and metropolitan area networks–specific requirements, (pp. 1–2793).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_79,1977,9,1003,Hamilton,,,,,"( 1977). Late Holocene (Neoglacial) environmental changes in central Alaska. Abstracts of the Geological Society of America Annual Meetings, Seattle, Washington, 9, 1003.",12,12,N/A,N/A,No,,No,Yes,0
+ref_80,2015,16,64,S.,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_82,,,,,,,,, ,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_83,,2,1290,Queshi,Cyclophosphamide therapy and sterility,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_84,2006,,222,Pepin,Relative impact of browsing by red deer on mixed coniferous and broad - leaved seedlings An enclosure - based experiment,,,,,15,15,N/A,N/A,No,,No,Yes,0
+ref_85,2021,,,mansori,An Enhanced DBSCAN Clustering Algorithm: Determination of Optimal Epsilon (Eps) Value,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_86,,,,,,,,,"VersionOne.com (2017), “The 11th annual state of agile report”, available at: www.versionone.com (accessed 6 April 2017).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_87,1998,15,123,Miller,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_88,,,,,,,,,"Borysenko, K. (2019). How Much Are Your Disengaged Employees Costing You? Retrieved 24 March 2024, from https://www.forbes.com/sites/karlynborysenko/2019/05/02/how-much-are-your-disengaged-employees-costing-you/?sh=70c779603437",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_89,2000,,2199,xiao,control with random communication delays via a discrete-time jump system approach,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_90,1961,,,,Early Mesozoic wind patterns as suggested by dune bedding in botucatú sandstone of Brazil and Uruguay,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_91,1987,,,Lachs,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_93,,,,,,,,,"Guissou, B. L. (1996). Le Burkina Faso au-delà de l’ajustement structurel. Africa Development/Afrique et Développement, 21(2/3), 159-183.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_94,1982,118,456,Satimov,On a pursuit problem for n-person linear differential and discrete games with integral constraints,,,,,20,20,N/A,N/A,No,,No,Yes,0
+ref_95,2017,808-8694,30150,Acar,Computed tomography evaluation of the morphometry and variations of the infraorbital canal relating to endoscopic surgery,,,,,7,7,N/A,N/A,No,,No,Yes,0
+ref_96,1984,,915,Perl,,,,,"Perl, E. R. in The Nervous System. (ed. Darian-Smith, I.) 915–975; Series, Handbook of Physiology (eds Brookhart, J. M. & Mountcastle, V. B.) (American Physiological Society, Bethesda, Maryland, 1984).",16,16,N/A,N/A,No,,No,Yes,0
+ref_97,,,,,,,,,"Assmann, J. (2011). Cultural Memory and Western Civilization: Functions, Media, Archives, Cambridge University Press.",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_98,,,,,,,,,Para. 1.69 OECD Guidelines.,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_99,2006,28,149,Winsor,,,,,Winsor M (2006) The creation of the essentialism story: an exercise in metahistory. Hist Philos Life Sci 28:149–174,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_100,2015,,,Cardinal,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

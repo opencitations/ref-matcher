@@ -1,0 +1,7 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_7,2011,31,41,Chen,Improvement of sequential cluster analysis method for extracting turning point of time series (in Chinese with English abstract),,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_12,2006,,,Geisser,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,2013,,,IPCC,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,1999,,,Kendall,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_31,2016,,,McCuen,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,2006,,,Raghunath,"Hydrology: principles, analysis and design",,,,,N/A,N/A,N/A,N/A,No,,No,No,0

@@ -1,0 +1,7 @@
+precision (any record of the right work) on the first random sample, without the rules of rules.py
+threshold  records that differ  best candidate  early stop
+       26                    1  138/141 97.9% [93.9-99.3]     138/141 97.9% [93.9-99.3]
+       24                    1  219/230 95.2% [91.6-97.3]     219/230 95.2% [91.6-97.3]
+       22                    2  274/321 85.4% [81.1-88.8]     275/321 85.7% [81.4-89.1]
+       20                   22  285/353 80.7% [76.3-84.5]     275/353 77.9% [73.3-81.9]
+       18                   32  285/360 79.2% [74.7-83.0]     268/360 74.4% [69.7-78.7]

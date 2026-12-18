@@ -1,0 +1,7 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b1,2016,,1,,,Triennial Central Bank Survey,,,,,0,,,No,,No,Yes,0
+b5,2007,,,Cheng,,7 Winning Strategies for Trading Forex,,,,,0,,,No,,No,Yes,0
+b6,2018,,,Colacito,,Business cycles and the cross-section of currency returns,,,,,0,,,No,,No,Yes,0
+b14,2004,,,Jeucken,,Sustainability in Finance: Banking on the Planet,,,,,0,,,No,,No,Yes,0
+b21,1993,,,Macandrew,,Environmental Psychology,,,,,0,,,No,,No,Yes,0
+b25,1993,83,1337,Saunders,Stock prices and Wall Street weather,,,,,11,11,,,No,,No,Yes,0

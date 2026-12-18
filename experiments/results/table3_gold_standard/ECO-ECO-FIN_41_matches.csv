@@ -1,0 +1,22 @@
+reference_id,article_title,matched_title,score,matched_doi,meta_id,query_type
+b4,Selling Cookies,Selling Cookies,29,10.2139/ssrn.2349692,https://w3id.org/oc/meta/br/06140305687,author_title
+b7,When Are Signals Complements or Substitutes?,When Are Signals Complements Or Substitutes?,33,10.1016/j.jet.2012.12.012,https://w3id.org/oc/meta/br/06220328875,author_title
+b8,The Relaxation Method of Finding the Common Points of Convex Sets and Its Application to the Solution of Problems in Convex Programming,The Relaxation Method Of Finding The Common Point Of Convex Sets And Its Application To The Solution Of Problems In Convex Programming,32,10.1016/0041-5553(67)90040-7,https://w3id.org/oc/meta/br/06180407839,author_title
+b9,Verification of Forecasts Expressed in Terms of Probability,Verification Of Forecasts Expressed In Terms Of Probability,33,10.1175/1520-0493(1950)078<0001:vofeit>2.0.co;2,https://w3id.org/oc/meta/br/06220945537,author_title
+b10,Optimal Expectations,Optimal Expectations,29,N/A,https://w3id.org/oc/meta/br/06019185354,author_title
+b11,Entropy and the Value of Information for Investors,Entropy And The Value Of Information For Investors,33,10.1257/aer.103.1.360,https://w3id.org/oc/meta/br/061801185936,author_title
+b14,Psychological Expected Utility Theory and Anticipatory Feelings,Psychological Expected Utility Theory And Anticipatory Feelings,33,10.1162/003355301556347,https://w3id.org/oc/meta/br/062603519426,author_title
+b17,Axiomatic Characterizations of Information Measures,Axiomatic Characterizations Of Information Measures,33,10.3390/e10030261,https://w3id.org/oc/meta/br/061701679289,author_title
+b19,Suspense and Surprise,Suspense And Surprise,33,10.1086/677350,https://w3id.org/oc/meta/br/06603166929,author_title
+b21,Costly Persuasion,Costly Persuasion,33,10.1257/aer.104.5.457,https://w3id.org/oc/meta/br/062401162147,author_title
+b22,Bayesian Persuasion with Multiple Senders and Rich Signal Spaces,Bayesian Persuasion With Multiple Senders And Rich Signal Spaces,30,10.1016/j.geb.2017.05.004,https://w3id.org/oc/meta/br/06901367849,author_title
+b23,"Strictly Proper Scoring Rules, Prediction, and Estimation","Strictly Proper Scoring Rules, Prediction, And Estimation",33,10.1198/016214506000001437,https://w3id.org/oc/meta/br/062601514181,author_title
+b24,Rational Decisions,Rational Decisions,33,10.1111/j.2517-6161.1952.tb00104.x,https://w3id.org/oc/meta/br/062301316649,author_title
+b25,On the Cost of Misperception: General Results and Behavioral Applications,On The Cost Of Misperception: General Results And Behavioral Applications,30,10.1016/j.jet.2018.08.003,https://w3id.org/oc/meta/br/06210334838,author_title
+b28,Bayesian Persuasion,Bayesian Persuasion,33,10.1257/aer.101.6.2590,https://w3id.org/oc/meta/br/06301198821,author_title
+b29,A New Interpretation of Information Rate,A New Interpretation Of Information Rate,33,10.1002/j.1538-7305.1956.tb03809.x,https://w3id.org/oc/meta/br/062302694405,author_title
+b30,Comparing Location Experiments,Comparing Location Experiments,25,10.1214/aos/1176350818,https://w3id.org/oc/meta/br/062201357123,author_title
+b34,Information Acquisition in Auctions,Information Acquisition In Auctions,33,10.1111/1468-0262.00096,https://w3id.org/oc/meta/br/061801565682,author_title
+b36,A General Method for Comparing Probability Assessors,A General Method For Comparing Probability Assessors,25,10.1214/aos/1176347398,https://w3id.org/oc/meta/br/062301365030,author_title
+b37,Implications of Rational Inattention,Implications Of Rational Inattention,33,10.1016/s0304-3932(03)00029-1,https://w3id.org/oc/meta/br/062202851708,author_title
+b38,Rational Inattention Dynamics: Inertia and Delay in Decision-Making,Rational Inattention Dynamics: Inertia And Delay In Decision-Making,33,10.3982/ecta13636,https://w3id.org/oc/meta/br/06701566228,author_title

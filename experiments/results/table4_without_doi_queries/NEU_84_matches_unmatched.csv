@@ -1,0 +1,5 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_6,1994,16,141,Cacabelos,Brain interleukin-1β in Alzheimer’s disease and vascular dementia.,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_8,2017,9,,Chang,Tumor necrosis factor alpha inhibition for Alzheimer’s disease.,,,10.1177/1179573517709278,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_28,,38,674,Guillot-Sestier,Innate immunity fights Alzheimer’s disease.,,,10.1016/j.tins.2015.08.008,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_37,2018,39,239,Kim,omega3-polyunsaturated fatty acids induce cell death through apoptosis and autophagy in glioblastoma cells: in vitro and in vivo.,,,10.3892/or.2017.6101,,N/A,N/A,N/A,N/A,No,,No,No,0

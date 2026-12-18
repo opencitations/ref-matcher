@@ -1,0 +1,3 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b25,1986,64,1191,Ammosov,Tunnel Ionization Of Complex Atoms And Atomic Ions In Electromagnetic Field,,,,,22,22,,21,No,,No,Yes,0
+b26,1964,47,1945,Keldysh,Ionization in the field of a strong electromagnetic wave,,,,,21,21,,21,No,,No,Yes,0

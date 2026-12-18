@@ -1,0 +1,16 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,2010,57,403,Andradottir,,,,10.1002/nav.20408,"Andradottir S, Kim SH (2010) Fully sequential procedures for comparing constrained systems via simulation. Nav Res Logist 57(5):403–421",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_3,2007,161,1663,Beume,,,,,"Beume N, Naujoks B, Emmerich M (2007) SMS-EMOA: multiobjective selection based on dominated hypervolume. Eur J Oper Res 161(3):1663–1669",22,22,N/A,N/A,No,,No,Yes,0
+ref_6,,,,,,,,10.1109/WSC.2005.1574312,"Branke J, Chick S, Schmidt C (2005) New developments in ranking and selection: an empirical comparison of the three main approaches. In: Winter simulation conference. IEEE, pp 708–717",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,,,,,,,,,"Branke J, Gamer J (2007) Efficient sampling in interactive multi-criteria selection. In: INFORMS simulation society research workshop, pp 42–46",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_9,,,,,,,,,"Branke J, Zhang W, Tao Y (2016) Multiobjective ranking and selection based on hypervolume. In: Winter simulation conference. IEEE, pp 859–870",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,2010,,,Chen,,,,10.1142/7437,"Chen CH, Lee LH (2010) Stochastic simulation optimization: an optimal computing budget allocation. World Scientific, New York",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_17,2005,,,DeGroot,,,,,"DeGroot M (2005) Optimal statistical decisions, vol 82. Wiley, New York",21,21,N/A,N/A,No,,No,Yes,0
+ref_19,,,,,,,,,"Feldman G, Hunter SR, Pasupathy R (2015) Multi-objective simulation optimization on finite sets: optimal allocation via scalarization. In: Winter simulation conference. IEEE, pp 3610–3621",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_25,2011,,,Gittins,,,,10.1002/9780470980033,"Gittins J, Glazebrook K (2011) Multi-armed bandit allocation indices. Wiley, New York",21,21,N/A,N/A,No,,No,Yes,0
+ref_27,,,,,,,,,"Hunter SR, Feldman G (2015) Optimal sampling laws for bi-objective simulation optimization on finite sets. In: Winter simulation conference. IEEE, pp 3749–3757",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_30,1993,,,Keeney,,,,10.1017/CBO9781139174084,"Keeney RL, Raiffa H (1993) Decisions with multiple objectives: preferences and value trade-offs. Cambridge University Press, Cambridge",21,21,N/A,N/A,No,,No,Yes,0
+ref_31,,,,,,,,,"Kim SH, Nelson BL (2006) Chapter 17 Selecting the best system. In: Henderson SG, Nelson BL (eds) Handbooks in operations research and management science, vol 13. Elsevier, pp 501–534",22,22,N/A,N/A,No,,No,Yes,0
+ref_38,,,,,,,,10.1109/WSC.1998.745056,"Morrice D, Butler J, Mullarkey P (1998) An approach to ranking and selection for multiple performance measures. In: Winter simulation conference, pp 719–726",17,17,N/A,N/A,No,,No,Yes,0
+ref_45,,,,,,,,,"Wan W, Wang H (2017) Sequential probability ratio testing for multiple-objective ranking and selection. In: Winter simulation conference. IEEE, pp 1998–2009",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,,,,,,,,10.1145/2463372.2463561,"Zhang T, Georgiopoulos M, Anagnostopoulos G (2013) S-race: a multi-objective racing algorithm. In: Genetic and evolutionary computation conference. ACM, pp 1565–1572",N/A,N/A,N/A,N/A,No,,No,No,0

@@ -1,0 +1,17 @@
+2000 references; precision (any record of the right work), projection on 779,472,572
+  24 best candidate     199/210  94.8% [90.9-97.1]  right 77.6M, wrong 4.3M
+  24 rules              195/202  96.5% [93.0-98.3]  right 76.0M, wrong 2.7M
+  24 rules + fallback   195/202  96.5% [93.0-98.3]  right 76.0M, wrong 2.7M
+     the fallback finds a match for 0 references the rules leave without one: 0 right, 0 wrong
+  22 best candidate     235/278  84.5% [79.8-88.3]  right 91.6M, wrong 16.8M
+  22 rules              229/245  93.5% [89.7-95.9]  right 89.2M, wrong 6.2M
+  22 rules + fallback   230/247  93.1% [89.3-95.7]  right 89.6M, wrong 6.6M
+     the fallback finds a match for 2 references the rules leave without one: 1 right, 1 wrong
+  20 best candidate     242/310  78.1% [73.1-82.3]  right 94.3M, wrong 26.5M
+  20 rules              233/249  93.6% [89.8-96.0]  right 90.8M, wrong 6.2M
+  20 rules + fallback   236/253  93.3% [89.5-95.8]  right 92.0M, wrong 6.6M
+     the fallback finds a match for 4 references the rules leave without one: 3 right, 1 wrong
+  18 best candidate     242/315  76.8% [71.9-81.1]  right 94.3M, wrong 28.5M
+  18 rules              233/249  93.6% [89.8-96.0]  right 90.8M, wrong 6.2M
+  18 rules + fallback   236/253  93.3% [89.5-95.8]  right 92.0M, wrong 6.6M
+     the fallback finds a match for 4 references the rules leave without one: 3 right, 1 wrong

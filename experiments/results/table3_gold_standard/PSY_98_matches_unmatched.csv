@@ -1,0 +1,13 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b6,2005,19,847,Beedie,Distinguishing mood from emotion,,,,,19,19,,,No,,No,Yes,0
+b14,2001,45,321,Chrobot-Mason,Sexual identity management strategies: An exploration of antecedents and consequences,,,,,21,21,,21,No,,No,Yes,0
+b21,1986,,,Frijda,,The emotions,,,,,0,,,No,,No,Yes,0
+b24,1963,,,Goffman,,Stigma: Notes on the management of spoiled identity,,,,,0,,,No,,No,Yes,0
+b39,2018,52,527,McNeish,"Thanks coefficient alpha, we’ll take it from here",,,,,22,22,,21,No,,No,Yes,0
+b41,2012,,151,Mohr,"Work, career, and sexual orientation",,,,,15,15,,,No,,No,Yes,0
+b43,,,,Muthén,,Mplususer’s guide,,,,,0,,,No,,No,Yes,0
+b50,2008,,,Selig,,Monte Carlo method for assessing mediation: An interactive tool for creating confidence intervals for indirect effects,,,,,0,,,No,,No,Yes,0
+b51,2000,,220,Smart,The hidden costs of hidden stigma,,,,,,0,,,No,,No,Yes,0
+b56,1994,,,Watson,,The PANAS-X: Manual for the Positive and Negative Affect Schedule-Expanded Form,,,,,0,,,No,,No,Yes,0
+b57,1996,,1,Weiss,"Affective events theory: A theoretical discussion of the structure, causes and consequences of affective experiences at work",,,,,,0,,,No,,No,Yes,0
+b58,1994,,,Woods,,The corporate closet: The professional lives of gay men in America,,,,,0,,,No,,No,Yes,0

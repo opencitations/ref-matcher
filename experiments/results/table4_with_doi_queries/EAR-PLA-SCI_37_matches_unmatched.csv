@@ -1,0 +1,16 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_1,,,,,,,,,"Akima, H., and Gebhardt, A., 2015, akima: Interpolation of irregularly and regularly spaced data: R package, version 0.5-12: https://CRAN.R-project.org/package=akima (accessed January 2019).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_4,2019,,639,Bretschneider,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_7,1976,,134,Butzer,Early Hydraulic Civilization in Egypt: A Study in Cultural Ecology,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_8,1966,,77,Carpenter,Discontinuity in Greek Civilization,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_13,1971,,312,Donlay,Analysis of the winter climate pattern at the time of the Mycenaean decline [Ph.D. thesis],,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_15,1989,,340,Faegri,Textbook of Pollen Analysis,,,,,21,21,N/A,N/A,No,,No,Yes,0
+ref_17,2006–2007,27–28,209,Gilboa,"Fragmenting the Sea Peoples, with an emphasis on Cyprus, Syria and Egypt: A Tel Dor perspective",,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_21,1973,,206,Jalas,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_22,1979,,71,Jalas,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_23,1980,,119,Jalas,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_34,2013,,772,Killebrew,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_45,,,,,,,,,"Ooms, J., James, D., DebRoy, S., Wickham, H., and Horner, J., 2016, RMySQL: Database interface and “MySQL” driver for R: R package, version 0.10.9, https://CRAN.R-project.org/package=RMySQL (accessed January 2019).",N/A,N/A,N/A,N/A,No,,No,No,0
+ref_47,2014,,,Team,A language and environment for statistical computing,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_49,2000,,544,Shaw,,,,10.1093/oso/9780198150343.001.0001,,16,16,N/A,N/A,No,,No,Yes,0
+ref_57,2006,,200,Yon,The City of Ugarit at Tell Ras Shamra,,,,,22,22,N/A,N/A,No,,No,Yes,0

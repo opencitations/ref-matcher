@@ -1,0 +1,11 @@
+reference_id,article_title,matched_title,score,matched_doi,meta_id,query_type
+b3,Small,Developing Spindlin1 Small-Molecule Inhibitors By Using Protein Microarrays,25,10.1038/nchembio.2377,https://w3id.org/oc/meta/br/06102154081,author_title
+b10,Nanoscale,Substrate-morphology Driven Tunable Nanoscale Artificial Synapse,24,10.1080/21870764.2021.1943156,https://w3id.org/oc/meta/br/061901888837,author_title
+b15,Appl. Catal.,Ni-Co-MoS Ball-In-Ball Hollow Nanospheres As Pt-free Bifunctional Catalysts For High-Performance Solar Cells And Hydrogen Evolution Reactions,26,10.1016/j.cej.2019.02.179,https://w3id.org/oc/meta/br/061601882917,year_author_page
+b18,J. Energy Chem.,"Solar Energy Conversion On g-C3N4 Photocatalyst: Light Harvesting, Charge Separation, And Surface Kinetics",29,10.1016/j.jechem.2018.02.018,https://w3id.org/oc/meta/br/0620748237,year_author_page
+b19,Appl. Catal.,"Application Of Multiboost-KELM Algorithm To Alleviate The Collinearity Of Log Curves For Evaluating The Abundance Of Organic Matter In Marine Mud Shale Reservoirs: A Case Study In Sichuan Basin, China",26,10.1007/s11600-018-0180-8,https://w3id.org/oc/meta/br/06203186188,year_author_page
+b32,Mater. Res. Bull.,Mac,25,10.1145/3328913,https://w3id.org/oc/meta/br/06301402809,year_author_page
+b35,Adv. Mater.,Memory Devices: Eliminating Negative-SET Behavior By Suppressing Nanofilament Overgrowth In Cation-Based Memory (Adv. Mater. 48/2016),25,10.1002/adma.201670340,https://w3id.org/oc/meta/br/06403024730,author_title
+b39,Small,Polymer-Lipid Hybrid Theranostic Nanoparticles Co-Delivering Ultrasmall Superparamagnetic Iron Oxide And Paclitaxel For Targeted Magnetic Resonance Imaging And Therapy In Atherosclerotic Plaque,25,10.1166/jbn.2016.2239,https://w3id.org/oc/meta/br/061201179009,author_title
+b40,Carbon,Impact Of Carbon Diffusion Induced Stress On The Properties Of Diamond/GaN Heterojunctions,29,10.3390/nano16040241,https://w3id.org/oc/meta/br/06014519246,author_title
+b44,Adv. Funct. Mater.,1‐Nm Si Patterning: Patterning Si At The 1 Nm Length Scale With Aberration‐Corrected Electron‐Beam Lithography: Tuning Of Plasmonic Properties By Design (Adv. Funct. Mater. 52/2019),24,10.1002/adfm.201970353,https://w3id.org/oc/meta/br/061702850686,author_title

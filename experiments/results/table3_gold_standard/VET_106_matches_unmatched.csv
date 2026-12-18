@@ -1,0 +1,4 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2013,,1477,Stiles,Feline ophthalmology,,,,,15,15,,,No,,No,Yes,0
+b10,2011,2011,,Hendrix,An investigation comparing the efficacy of topical ocular application of tacrolimus and cyclosporine in dogs,,,,,22,22,,21,No,,No,Yes,0
+b11,2003,116,427,Wagner,A comparison of corneal sensitivity between healthy cats and cats with corneal sequestra,,,,,16,16,,,No,,No,Yes,0

@@ -1,0 +1,4 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b9,2015,10,628,Gonzalo-Skok,Relationships between functional movement tests and performance tests in young elite male basketball players,,,,,11,11,,,No,,No,Yes,0
+b12,2011,10,130,Zamunér,Assessment of subjective perceived exertion at the anaerobic threshold with the Borg CR-10 scale,,,,,,0,,,No,,No,Yes,0
+b17,2009,,,Portney,,Foundations of clinical research. Application to practice,,,,,0,,,No,,No,Yes,0

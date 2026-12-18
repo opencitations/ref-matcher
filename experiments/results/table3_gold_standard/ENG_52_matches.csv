@@ -1,0 +1,5 @@
+reference_id,article_title,matched_title,score,matched_doi,meta_id,query_type
+b0,Revealing the bacterial profile of an anoxic-aerobic moving-bed biofilm reactor system treating a chemical industry wastewater,Revealing The Bacterial Profile Of An Anoxic-Aerobic Moving-Bed Biofilm Reactor System Treating A Chemical Industry Wastewater,30,10.1016/j.ibiod.2017.01.036,https://w3id.org/oc/meta/br/0620640974,author_title
+b1,Support-vector networks,Support-vector Networks,33,10.1007/bf00994018,https://w3id.org/oc/meta/br/061503305834,author_title
+b4,Efficient optimization of support vector machine learning parameters for unbalanced datasets,Efficient Optimization Of Support Vector Machine Learning Parameters For Unbalanced Datasets,33,10.1016/j.cam.2005.09.009,https://w3id.org/oc/meta/br/06220218298,author_title
+b8,Thalassospira sp. isolated from the oligotrophic eastern mediterranean sea exhibits chemotaxis toward inorganic phosphate during starvation,Thalassospira Sp. Isolated From The Oligotrophic Eastern Mediterranean Sea Exhibits Chemotaxis Toward Inorganic Phosphate During Starvation,26,10.1128/aem.00490-11,https://w3id.org/oc/meta/br/0670269040,year_volume_page

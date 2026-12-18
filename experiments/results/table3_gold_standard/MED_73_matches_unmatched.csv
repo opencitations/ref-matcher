@@ -1,0 +1,5 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2004,82,887,Kingman,Glaucoma is second leading cause of blindness globally,,,,,11,11,,,No,,No,Yes,0
+b3,2019,82,887,Thompson,"Short-term safety evaluation of a multi-pressure dial: a prospective, open-label, non- randomized study",,,,,21,21,,20,No,,No,Yes,0
+b11,1980,19,137,Quigley,Chronic experimental glaucoma in pri- mates. II. Effect of extended intraocular pressure elevation on optic nerve head and axonal transport,,,,,19,19,,19,No,,No,Yes,0
+b12,1976,15,606,Quigley,The dynamics and location of axonal transport blockade by acute intraocular pressure elevation in primate optic nerve,,,,,12,12,,,No,,No,Yes,0

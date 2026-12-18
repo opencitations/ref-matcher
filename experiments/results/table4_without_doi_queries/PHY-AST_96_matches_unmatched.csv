@@ -1,0 +1,5 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+ref_14,2013,110,023001,Veltheim,,,,10.1103/PhysRevLett.110.023001,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_16,2013,414,012015,Azarm,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_26,1986,64,1191,Ammosov,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0
+ref_27,1964,47,1945,Keldysh,,,,,,N/A,N/A,N/A,N/A,No,,No,No,0

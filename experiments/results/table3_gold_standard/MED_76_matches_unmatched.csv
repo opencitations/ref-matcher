@@ -1,0 +1,4 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b4,2016,27,v1,Novello,"ESMO Guidelines Committee. Metastatic non-small-cell lung cancer: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up",,,,,11,11,,,No,,No,Yes,0
+b15,2014,,,Little,,Statistical Analysis with Missing Data,,,,,0,,,No,,No,Yes,0
+b18,2003,9,1009,Liu,Interethnic difference in the allelic distribution of human epidermal growth factor receptor intron 1 polymorphism,,,,,16,16,,7,No,,No,Yes,0

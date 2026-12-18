@@ -1,0 +1,52 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,2015,,,Abadi,,TensorFlow: Large-Scale Machine Learning on Heterogeneous Systems,,,,,0,,,No,,No,Yes,0
+b1,2016,,,Anderson,Jump: Virtual Reality Video,,,,,,0,,,No,,No,Yes,0
+b2,2001,,,Buehler,Unstructured Lumigraph Rendering,,,,,,0,,,No,,No,Yes,0
+b3,2000,,,Chai,Plenoptic Sampling,,,,,,0,,,No,,No,Yes,0
+b4,2013,,,Chaurasia,Depth Synthesis and Local Warps for Plausible Image-based Navigation,,,,,,0,,,No,,No,Yes,0
+b5,2017,,,Chen,Photographic Image Synthesis With Cascaded Refinement Networks,,,,,,0,,,No,,No,Yes,0
+b6,1993,,,Shenchang,View Interpolation for Image Synthesis,,,,,,0,,,No,,No,Yes,0
+b7,2012,,,Davis,Unstructured Light Fields,,,,,,0,,,No,,No,Yes,0
+b8,1996,,,Debevec,Modeling and Rendering Architecture from Photographs: A Hybrid Geometry-and Image-Based Approach,,,,,,0,,,No,,No,Yes,0
+b9,2013,,,Didyk,3DTV at Home: Eulerian-Lagrangian Stereo-to-Multiview Conversion,,,,,,0,,,No,,No,Yes,0
+b10,2016,,,Flynn,DeepStereo: Learning to Predict New Views From the World's Imagery,,,,,,0,,,No,,No,Yes,0
+b11,1996,,,Gortler,The Lumigraph,,,,,,0,,,No,,No,Yes,0
+b12,2017,,,Hedman,Casual 3D Photography,,,,,,0,,,No,,No,Yes,0
+b13,2018,,,Hedman,Instant 3D Photography,,,,,,0,,,No,,No,Yes,0
+b14,2018,,,Hedman,Deep Blending for Free-Viewpoint Image-Based Rendering,,,,,,0,,,No,,No,Yes,0
+b15,2016,,,Hedman,Scalable Inside-Out Image-Based Rendering,,,,,,0,,,No,,No,Yes,0
+b16,2018,,,Huang,DeepMVS: Learning Multi-View Stereopsis,,,,,,0,,,No,,No,Yes,0
+b17,2016,,,Khademi Kalantari,Learning-Based View Synthesis for Light Field Cameras,,,,,,0,,,No,,No,Yes,0
+b18,2013,,,Kazhdan,Screened Poisson Surface Reconstruction,,,,,,0,,,No,,No,Yes,0
+b19,2017,,,Kellnhofer,3DTV at Home: Eulerian-Lagrangian Stereo-to-Multiview Conversion,,,,,,0,,,No,,No,Yes,0
+b20,2017,,,Kendall,End-to-End Learning of Geometry and Context for Deep Stereo Regression,,,,,,0,,,No,,No,Yes,0
+b21,2015,,,Kingma,Adam: A Method for Stochastic Optimization,,,,,,0,,,No,,No,Yes,0
+b22,2013,,,Kopf,Image-Based Rendering in the Gradient Domain,,,,,,0,,,No,,No,Yes,0
+b23,1994,,,Lacroute,Fast Volume Rendering Using a Shear-Warp Factorization of the Viewing Transformation,,,,,,0,,,No,,No,Yes,0
+b24,2008,,,Lanman,Shield Fields: Modeling and Capturing 3D Occluders,,,,,,0,,,No,,No,Yes,0
+b25,2016,,,Lei Ba,Layer Normalization,,,,,,0,,,No,,No,Yes,0
+b26,1996,,,Levoy,Light Field Rendering,,,,,,0,,,No,,No,Yes,0
+b27,1995,,,McMillan,Plenoptic Modeling: An Image-Based Rendering System,,,,,,0,,,No,,No,Yes,0
+b28,2015,,,Ortiz-Cayon,A Bayesian Approach for Selective Image-Based Rendering using Superpixels,,,,,,0,,,No,,No,Yes,0
+b29,2018,,,Overbeck,"A System for Acquiring, Processing, and Rendering Panoramic Light Field Stills for Virtual Reality",,,,,,0,,,No,,No,Yes,0
+b30,2017,,,Penner,Soft 3D Reconstruction for View Synthesis,,,,,,0,,,No,,No,Yes,0
+b31,1984,,,Porter,Compositing Digital Images,,,,,,0,,,No,,No,Yes,0
+b32,2017,,,Qiu,UnrealCV: Virtual Worlds for Computer Vision,,,,,,0,,,No,,No,Yes,0
+b33,2016,,,Lutz Schönberger,Structure-from-Motion Revisited,,,,,,0,,,No,,No,Yes,0
+b34,2016,,,Lutz Schönberger,Pixelwise View Selection for Unstructured Multi-View Stereo,,,,,,0,,,No,,No,Yes,0
+b35,1998,,,Shade,Layered depth images,,,,,,0,,,No,,No,Yes,0
+b36,2000,,,Shum,A Review of Image-Based Rendering Techniques,,,,,,0,,,No,,No,Yes,0
+b37,2012,,,Sinha,Image-Based Rendering for Scenes with Reflections,,,,,,0,,,No,,No,Yes,0
+b38,2017,,,Song,Semantic Scene Completion from a Single Depth Image,,,,,,0,,,No,,No,Yes,0
+b39,2017,,,Srinivasan,Learning to Synthesize a 4D RGBD Light Field from a Single Image,,,,,,0,,,No,,No,Yes,0
+b40,2002,,,Swaminathan,On the Motion and Appearance of Specularities in Image Sequences,,,,,,0,,,No,,No,Yes,0
+b41,2011,,,Wetzstein,Layered 3D: Tomographic Image Synthesis for Attenuation-based Light Field and High Dynamic Range Displays,,,,,,0,,,No,,No,Yes,0
+b42,2012,,,Wetzstein,Tensor Displays: Compressive Light Field Synthesis using Multilayer Displays with Directional Backlighting,,,,,,0,,,No,,No,Yes,0
+b43,2005,,,Wilburn,High Performance Imaging Using Large Camera Arrays,,,,,,0,,,No,,No,Yes,0
+b44,2000,,,Wood,Surface Light Fields for 3D Photography,,,,,,0,,,No,,No,Yes,0
+b45,2017,,,Wu,Light Field Reconstruction Using Deep Convolutional Network on EPI,,,,,,0,,,No,,No,Yes,0
+b46,2018,,,Wing Fung Yeung,Fast Light Field Reconstruction with Deep Coarse-to-Fine Modeling of Spatial-Angular Clues,,,,,,0,,,No,,No,Yes,0
+b47,2003,,,Zhang,Spectral Analysis for Sampling Image-Based Rendering Data,,,,,,0,,,No,,No,Yes,0
+b48,2018,,,Zhang,The Unreasonable Effectiveness of Deep Features as a Perceptual Metric,,,,,,0,,,No,,No,Yes,0
+b49,2015,,,Zhang,Light Field from Micro-Baseline Image Pair,,,,,,0,,,No,,No,Yes,0
+b50,2018,,,Zhou,Stereo Magnification: Learning View Synthesis using Multiplane Images,,,,,,0,,,No,,No,Yes,0

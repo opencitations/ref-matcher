@@ -1,0 +1,21 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b0,1971,,,Arrow,,Essays in the Theory of Risk-Bearing,,,,,0,,,No,,No,Yes,0
+b1,2018,,,Augenblick,,"Belief Movement, Uncertainty Reduction, and Rational Updating",,,,,0,,,No,,No,Yes,0
+b2,2012,,92,Babaioff,Optimal Mechanisms for Selling Information,,,,,22,22,,21,No,,No,Yes,0
+b3,2005,6,1705,Banerjee,Clustering with Bregman Divergences,,,,,21,21,,21,No,,No,Yes,0
+b5,2019,,,Bergemann,Markets for Information: An Introduction,,,,,,0,,,No,,No,Yes,0
+b6,1951,,93,Blackwell,Comparison of Experiments,,,,,20,20,,20,No,,No,Yes,0
+b12,2013,,,Caplin,,The Behavioral Implications of Rational Inattention with Shannon Entropy,,,,,0,,,No,,No,Yes,0
+b13,2017,,,Caplin,,Rationally Inattentive Behavior: Characterizing and Generalizing Shannon Entropy,,,,,0,,,No,,No,Yes,0
+b15,2012,,,Cover,,Elements of Information Theory,,,,,0,,,No,,No,Yes,0
+b16,2019,,,Cripps,,Divisible Updating,,,,,0,,,No,,No,Yes,0
+b18,2017,,,De Lara,,An Instrumental Approach to the Value of Information,,,,,0,,,No,,No,Yes,0
+b20,2018,,,Frankel,,Which Findings Should Be Published?,,,,,0,,,No,,No,Yes,0
+b26,1978,,,Green,,Two Representations of Information Structures and Their Comparisons,,,,,0,,,No,,No,Yes,0
+b27,2017,,,Hébert,,Rational Inattention with Sequential Information Sampling,,,,,0,,,No,,No,Yes,0
+b31,2018,,,Mensch,,Bayesian Learning by Polling,,,,,0,,,No,,No,Yes,0
+b32,2018,,,Mensch,,Cardinal Representations of Information,,,,,0,,,No,,No,Yes,0
+b33,2017,,,Morris,,The Wald Problem and the Equivalence of Sequential Sampling and Static Information Costs,,,,,0,,,No,,No,Yes,0
+b35,2019,,,Pomatto,,The Cost of Information,,,,,0,,,No,,No,Yes,0
+b39,2016,,,Yoder,,Designing Incentives for Academic Research,,,,,0,,,No,,No,Yes,0
+b40,2017,,,Zanardo,,How to Measure Disagreement,,,,,0,,,No,,No,Yes,0

@@ -1,0 +1,54 @@
+#1 sample_0001/ref_85 score 21 author_title (rank 4 of 5; fallback 18, fallback 20, fallback 22)
+  FIELDS: {"author": "Young", "year": "1905", "article-title": "The early diagnosis and radical cure of carcinoma of the prostate: being a study of 40 cases and presentation of a radical operation which was carried out in four cases", "journal-title": "Bull Johns Hopkins Hosp", "volume": "16", "first-page": "
+  META: The Early Diagnosis And Radical Cure Of Carcinoma Of The Prostate.: Being A Study Of 40 Cases And Presentation Of A Radical Operation Which  | Young, Hugh H. | 2002-09 | Journal Of Urology | v.168 p.914-921 | journal article | 10.1016/s0022-5347(05)64542-9
+  rejected: 21 The Early Diagnosis And Radical Cure Of Carcinoma Of The Prostate | journal article | rules B [reprint_record]
+  rejected: 21 The Early Diagnosis And Radical Cure Of Carcinoma Of The Prostate | journal article | rules B [?]
+  rejected: 21 The Early Diagnosis And Radical Cure Of Carcinoma Of The Prostate. | journal article | rules B [?]
+
+#2 sample_0004/ref_45 score 21 author_title (rank 2 of 5; fallback 18, fallback 20, fallback 22)
+  FIELDS: {"author": "Stein", "year": "1979", "article-title": "Arteriovenous malformations of the brain and spinal cord"}
+  META: Treatment Of Arteriovenous Malformations Of The Brain And Spinal Cord | Stein, B. M. | 1988 | Advanced Technology In Neurosurgery | v. p.35-43 | book chapter | 10.1007/978-3-642-83123-2_4
+  rejected: 21 Arteriovenous Malformations Of The Brain | journal article | rules B [wrong]
+
+#3 sample_0007/ref_10 score 21 author_title (rank 3 of 5; fallback 18, fallback 20, fallback 22)
+  TEXT: Lowenthal, David. 2003[1985].The Past is a Foreign Country. New York: Cambridge University Press.
+  META: David Lowenthal, The Past Is A Foreign Country | Lowenthal, | 2015 | Francis Picabia: Der Kopf Ist Rund, Damit Das Denken Die Ric | v. p.206-223 | book chapter | no DOI
+  rejected: 21 The Past Is A Foreign Country -Revisited |  | rules A [wrong]
+  rejected: 21 The Past Is Aforeign Country | book | rules C [?]
+
+#4 sample_0008/ref_97 score 21 author_title (rank 2 of 5; fallback 18, fallback 20, fallback 22)
+  TEXT: Jung, Carl Gustav. Modern Man In Search Of A Soul. New York: Harcourt, 1933.
+  META: Modern Man In Search Of A Soul | Jung, C.G. | 2014-12-18 |  | v. p. | book | 10.4324/9780203991701
+  rejected: 21 Modern Man In Search Of A Soul | journal article | rules A [wrong]
+
+#5 sample_0009/ref_66 score 21 author_title (rank 3 of 4; fallback 18, fallback 20, fallback 22)
+  TEXT: Alberts B., Johnson A., Lewis J., Morgan D., Raff M., Roberts K., & Walter, P. (2015). Molecular biology of the cell (6th ed.). Garland Science and Taylor & Francis.
+  META: Molecular Biology Of The Cell | Alberts, Bruce; Johnson, Alexander; Lewis, Julian | 2007-12-31 |  | v. p. | book | 10.1201/9780203833445
+  rejected: 22 Visualizing Cells«, In Molecular Biology Of The Cell, 6. Auflage, 529-564 | book | rules C [wrong]
+  rejected: 21 Molecular Biology Of The Cell« | journal article | rules A [?]
+
+#6 sample_0009/ref_98 score 20 author_title (rank 2 of 2; fallback 18, fallback 20, fallback 22)
+  TEXT: M.J. Daigle, A qualitative event-based approach to fault diagnosis of hybrid systems. PhD thesis, Vanderbilt University, 2008
+  META: A Qualitative Event-Based Approach To Continuous Systems Diagnosis | Daigle, Matthew; Koutsoukos, X.D.; Biswas, G. | 2009-07 | IEEE Transactions On Control Systems Technology | v.17 p.780-793 | journal article | 10.1109/tcst.2008.2011648
+  rejected: 20 A Qualitative Event-Based Approach To Multiple Fault Diagnosis In Continuous Systems Using | journal article | rules C [wrong]
+
+#7 sample_0011/ref_34 score 33 year_author_page (rank 1 of 5; best 18, best 20, best 22, best 24, fallback 18, fallback 20, fallback 22, fallback 24, rules 18, rules 20, rules 22, rules 24)
+  FIELDS: {"author": "Freeman", "year": "1995", "article-title": "The ’national system of innovation’ in historical perspective", "journal-title": "Camb. J. Econ.", "volume": "19", "first-page": "5"}
+  META: The ‘National System Of Innovation’ In Historical Perspective | Freeman, C | 1995-02 | Cambridge Journal Of Economics | v.19 p.5-24 | journal article | 10.1093/oxfordjournals.cje.a035309
+
+#8 sample_0011/ref_93 score 21 author_title (rank 2 of 5; fallback 18, fallback 20, fallback 22)
+  TEXT: Reid, Thomas. An Inquiry into the Human Mind. Ed. Timothy Duggan. Chicago: The University of Chicago Press, 1970 [1764].
+  META: An Inquiry Into The Human Mind | Reid, Thomas | 1764 | Hunter And Macalpine 431-33. Excerpt From An Inquiry Into Th | v. p. | book chapter | no DOI
+  rejected: 21 Thomas: An Inquiry Into The Human Mind On The Princples Of Common Sense |  | rules A [wrong]
+
+#9 sample_0013/ref_97 score 19 author_title (rank 2 of 4; fallback 18, fallback 20)
+  TEXT: Iwarsson S, Slaug B (2001) The housing enabler: an instrument for assessing and analysing accessibility problems in housing. Nävlinge & Staffanstorp: Veten & Skapen HB & Slaug Data Management
+  META: The Housing Enabler: An Objective Tool For Assessing Accessibility | Iwarsson, Susanne | 1999-11 | British Journal Of Occupational Therapy | v.62 p.491-497 | journal article | 10.1177/030802269906201104
+  rejected: 20 The Revised Version Of The Housing Enabler: An Instrument For Assessing And Analyzing Acce | book | rules C [related_record]
+
+#10 sample_0018/ref_75 score 21 author_title (rank 2 of 2; fallback 18, fallback 20, fallback 22)
+  FIELDS: {"author": "S G Krein", "year": "1978", "volume-title": "Interpolation of Linear Operators"}
+  TEXT: S. G. Krein, Yu. I. Petunin, and E. M. Semenov, Interpolation of Linear Operators (Nauka, Moscow, 1978).
+  META: Interpolation Of Linear Operators | Krein, S.; Petunin, Ju.; Semenov, E. | 2002-10-21 | Translations Of Mathematical Monographs | v. p. | book | 10.1090/mmono/054
+  rejected: 21 Interpolation Of Linear Operators | journal article | rules A [wrong]
+

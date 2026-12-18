@@ -1,0 +1,15 @@
+reference_id,year,volume,first_page,first_author_lastname,article_title,volume_title,journal_title,doi,unstructured,best_score,score_original,score_after_grobid,score_without_year,grobid_attempted,grobid_fields,grobid_scored,threshold_failed,queries_failed
+b8,2010,64,88,Dalrymple,Understanding angler and hunter annual spending in North Carolina,,,,,,0,,,No,,No,Yes,0
+b10,1984,84,,Decker,,"Antecedents to hunting participation: an exploratory study of the social–psychological determinants of initiation, continuation, and desertion in hunting",,,,10,10,,,No,,No,Yes,0
+b11,2014,,,Dillman,,"Internet, phone, mail, and mixed‐mode surveys: the tailored design method",,,,,0,,,No,,No,Yes,0
+b17,2010,,,Gehrt,,"Urban carnivores: ecology, conflict, and conservation",,,,,0,,,No,,No,Yes,0
+b20,1979,6,65,Holm,A simple sequentially rejective multiple test procedure,,,,,10,10,,,No,,No,Yes,0
+b21,2015,,,Inglehart,,The silent revolution: changing values and political styles among western publics,,,,,0,,,No,,No,Yes,0
+b24,1978,43,412,Kellert,Attitudes and characteristics of hunters and anti-hunters,,,,,12,12,,,No,,No,Yes,0
+b27,1987,15,363,Kellert,"Attitudes, knowledge, and behaviors toward wildlife as affected by gender",,,,,10,10,,,No,,No,Yes,0
+b30,1949,,,Leopold,,A Sand County almanac,,,,,0,,,No,,No,Yes,0
+b35,2009,63,47,Peterson,Hunting and non‐hunting college student’s perceptions of wildlife and each other,,,,,16,16,,,No,,No,Yes,0
+b37,1986,86,,Purdy,,A longitudinal investigation of social–psychological influences on hunting participation in New York,,,,,0,,,No,,No,Yes,0
+b40,2014,,,,,World Urbanization Prospects: The 2014 Revision,,,,,0,,,No,,No,Yes,0
+b41,2014,,,,,American community survey 5‐year estimate; using American FactFinder,,,,,0,,,No,,No,Yes,0
+b42,1999,11,193,Zeiler,Attitudes of Austrian hunters and Vienna residents toward bear and lynx in Austria,,,,,,0,,,No,,No,Yes,0

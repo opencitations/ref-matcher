@@ -23,7 +23,7 @@ This initial step of the project processes unstructured citations from a `.json.
       ./gradlew clean install
       ./gradlew run
 
- By default, the service will run on http://localhost:8070.
+ By default, the service runs on http://localhost:8070. This repository's `config.json` points to http://localhost:8080, as on the OpenCitations server: either set `grobid_server` to your port, or run GROBID with Docker mapping it to 8080 (`docker run -d -p 8080:8070 grobid/grobid:0.9.1-full`).
 
 ### Step 2: Install the Grobid Python Client
 

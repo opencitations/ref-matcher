@@ -95,8 +95,7 @@ python index_check.py summary             # 34 of the 137 correct matches alread
 
 `tables.py` queries Meta only for one row of Table 5 (cited DOIs absent from Meta; by default the public
 endpoint, which on 30 November 2026 gave the paper's table). With `SKIP_META=1` it sends no query, and that
-reference is counted among "no query can be formulated". `data/results/goldstandard_tool_nuovo/` is an
-incomplete run (84 of the 112 files), not the run of Table 3.
+reference is counted among "no query can be formulated".
 
 The commands below need the services or the dump:
 

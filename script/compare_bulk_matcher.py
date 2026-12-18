@@ -4,13 +4,13 @@ compare_bulk_matcher.py — confronto tra il matcher (--dump) e la modalità bul
 (--bulk --bulk-same-as) sullo STESSO insieme di work, riferimento per riferimento.
 
 Uso:
-  1) il matcher ha già prodotto una cartella, es. /srv/fs/MATTEO/dumptime5000
+  1) il matcher ha già prodotto una cartella, es. /path/to/matcher_run
   2) si lancia il bulk sugli stessi work:
        uv run script/ReferenceMatchingTool.py DUMP.tar.gz --bulk \
-           --bulk-same-as /srv/fs/MATTEO/dumptime5000 -o /srv/fs/MATTEO/bulk_same
+           --bulk-same-as /path/to/matcher_run -o /path/to/bulk_run
   3) si confrontano:
        uv run script/compare_bulk_matcher.py \
-           --matcher-dir /srv/fs/MATTEO/dumptime5000 --bulk-dir /srv/fs/MATTEO/bulk_same
+           --matcher-dir /path/to/matcher_run --bulk-dir /path/to/bulk_run
 
 Output (in --out, di default la cartella del bulk):
   confronto_per_riferimento.csv.gz  una riga per riferimento con i due esiti

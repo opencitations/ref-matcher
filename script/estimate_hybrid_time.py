@@ -19,7 +19,7 @@ i work, rate più alto), sul campione e proiettato sull'intero dump.
 
 Uso:
   uv run script/estimate_hybrid_time.py \
-      --matcher-dir /srv/fs/MATTEO/dumptime5000 --bulk-dir /srv/fs/MATTEO/bulk_same
+      --matcher-dir /path/to/matcher_run --bulk-dir /path/to/bulk_run
 """
 
 import argparse

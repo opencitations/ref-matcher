@@ -254,7 +254,7 @@ class MatcherConfig:
     # Name of a QLever materialized view (columns name, br) holding the chain
     # foaf:familyName <- pro:isHeldBy <- pro:isDocumentContextFor, built once with
     # SELECT ?name ?br WHERE { ?a foaf:familyName ?name . ?role pro:isHeldBy ?a .
-    # ?br pro:isDocumentContextFor ?role . } (esperimenti_revisione/prova_vista.sh).
+    # ?br pro:isDocumentContextFor ?role . }.
     # The author queries then read the surname's block of the view instead of
     # walking the chain: same candidates, 2-6x faster on common surnames.
     # Empty = plain triples (any endpoint).
